@@ -1,0 +1,4 @@
+# tFPDF font caches: generated on first PDF, contain absolute paths of the machine that made them
+*.cw.dat
+*.cw127.php
+*.mtx.php
