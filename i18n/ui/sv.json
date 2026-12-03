@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Språk",
+    "sure_logo_alt": "SURE-projektet",
+    "eu_logo_alt": "Medfinansieras av Europeiska unionen",
+    "eu_disclaimer": "Finansieras av Europeiska unionen. De åsikter som uttrycks är endast upphovspersonens/upphovspersonernas och återspeglar inte nödvändigtvis Europeiska unionens eller Genomförandeorganet för utbildning och kulturs (EACEA) åsikter. Varken Europeiska unionen eller EACEA kan hållas ansvariga för dem.",
+    "competency": {
+      "SOCIAL SUPPORT": "Socialt stöd",
+      "COACHING": "Tränarskap",
+      "PARTICIPATION": "Deltagande",
+      "FINANCIAL STABILITY": "Ekonomisk stabilitet",
+      "GOVERNANCE": "Styrning",
+      "FACILITIES": "Anläggningar",
+      "COOPERATION": "Samarbete"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Förberedelse inför kris",
+      "RESPONSE TO CRISIS": "Hantering av kris"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Naturkatastrofer",
+      "CONFLICT": "Konflikt",
+      "PANDEMICS": "Pandemier",
+      "ECONOMIC CRISIS": "Ekonomisk kris",
+      "ECONOMIC CRISES": "Ekonomiska kriser"
+    },
+    "target_group": {
+      "CHILDREN": "Barn",
+      "WOMEN": "Kvinnor",
+      "LOW-INCOME": "Låginkomsttagare",
+      "LOW INCOME": "Låginkomsttagare",
+      "REFUGEES AND MIGRANTS": "Flyktingar och migranter"
+    }
+  },
+  "eval": {
+    "page_title": "Självutvärderingsverktyg",
+    "intro_trigger": "Så fungerar frågeformuläret",
+    "intro_html": "<p>Det här frågeformuläret hjälper idrottsföreningar och deras personal att förstå föreningens nuvarande motståndskraft och krisberedskap.</p><p>Läs och <strong>besvara alla frågor ärligt</strong> på en skala från 1 till 5, där 1 = Instämmer inte alls och 5 = Instämmer helt. Frågorna visas i slumpmässig ordning.</p><p>När du har besvarat alla frågor får du en rapport över vilka delar av föreningen som är mest motståndskraftiga och vilka som behöver stärkas. Klicka på ”Ladda ner” för att kunna gå tillbaka till resultaten senare.</p><p>Via länkarna i rapporten hittar du praktiska rekommendationer och åtgärder i <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Guiden för krisresiliens</a>.</p><p class=\"mb-0\">Observera: verktyget sparar inte dina svar eller hur långt du har kommit.</p>",
+    "heading": "SURE UTVÄRDERINGSVERKTYG",
+    "track_label": "Fråga {n} av {total}",
+    "all_answered": "Alla frågor besvarade",
+    "percent_complete": "{pct} % klart",
+    "progress_aria": "Hur långt du har kommit",
+    "pip_current": "Fråga {n}, aktuell",
+    "pip_done": "Fråga {n}, besvarad, tryck för att granska",
+    "pip_locked": "Fråga {n}, inte nådd ännu",
+    "scale_low": "Instämmer inte alls",
+    "scale_high": "Instämmer helt",
+    "results_eyebrow": "Dina resultat",
+    "results_title": "Föreningens resiliensprofil",
+    "download": "Ladda ner resultaten",
+    "restart": "Börja om utvärderingen",
+    "breakdown_eyebrow": "Fullständig genomgång",
+    "breakdown_title": "Resultat per kompetensområde",
+    "breakdown_intro": "Varje område får högst 5 poäng och färgmarkeras rött/gult/grönt för svagt/måttligt/starkt.",
+    "based_on": {
+      "one": "Baserat på {n} fråga",
+      "other": "Baserat på {n} frågor"
+    },
+    "explore_all": "Fler rekommendationer om att utveckla området {competency} i Guiden för krisresiliens",
+    "chart_series": "Ditt resultat",
+    "tier": {
+      "priority": {
+        "label": "Prioriterat område",
+        "copy": "Kräver riktad uppmärksamhet – ett prioriterat område för krisberedskapen.",
+        "actions": "Börja här"
+      },
+      "building": {
+        "label": "Under uppbyggnad",
+        "copy": "En stabil grund finns på plats. Fortsätt att bygga vidare på den.",
+        "actions": "Utforska nästa steg"
+      },
+      "strong": {
+        "label": "Fungerar väl",
+        "copy": "En verklig styrka – väl förberedd för en kris.",
+        "actions": "Gå vidare"
+      }
+    },
+    "verdict": {
+      "priority": "Just nu skulle områdena {list} ha svårt att hålla under verklig press. Det är ingen dom – det är en utgångspunkt. Arbeta med de områdena först; de gör mest för att skydda föreningen när det verkligen gäller.",
+      "building_with_priority": "Föreningen har en verklig grund att stå på, men områdena {list} behöver fortfarande riktad uppmärksamhet innan ni kan kalla er krisberedda. Börja där.",
+      "building": "Föreningen har en verklig grund att stå på, men motståndskraften är fortfarande ojämn – områdena {list} skulle må bra av lite mer förstärkning för att bli mer jämna.",
+      "strong": "Föreningen står stark inför en kris. Håll ett öga på områdena {list} så att dagens styrkor inte tyst nöts ner med tiden."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Just nu saknar personal och tränare kanske ett tydligt och tryggt sätt att märka när en deltagare mår dåligt och att veta vem de ska vända sig till. Det är en lucka som spelar störst roll just när det blir svårt – att bygga upp detta nu gör att färre faller mellan stolarna senare.",
+        "building": "En del av den medvetenhet och de externa samarbeten som ger människor stöd finns redan, men det är inte konsekvent ännu. En tydligare rutin för hänvisning och närmare kontakt med lokala tjänster skulle göra goda avsikter till ett pålitligt skyddsnät.",
+        "strong": "Föreningen vet redan hur den tar hand om sina människor – personalen är lyhörd och ni har verkliga samarbeten att luta er mot. Värt att stämma av regelbundet, eftersom den här typen av beredskap kan försvagas obemärkt om den inte underhålls."
+      },
+      "COACHING": {
+        "priority": "Tränarna är oftast de första att märka när något är fel, men era tränare har kanske ännu inte utbildningen eller stödet för att agera. Att investera här lönar sig överallt – trygga tränare gör hela föreningen stabilare.",
+        "building": "Era tränare har en del av det de behöver, men utbildning och kollegialt stöd är ännu inte rutin. Lite mer struktur – regelbundna avstämningar, en tydlig väg för att lyfta problem – skulle göra god magkänsla till en pålitlig praxis.",
+        "strong": "Era tränare är välutbildade och har gott stöd, och de vet exakt vem de ska vända sig till när något händer. Det är en verklig styrka – de bär inte bördan ensamma."
+      },
+      "PARTICIPATION": {
+        "priority": "Det är svårt att se föreningen fungera smidigt om de vanliga rutinerna störs – andra platser, andra kanaler, andra behov. Det är precis det scenario en kris skapar, och därför är det här ett område värt att prioritera.",
+        "building": "Ni når och engagerar redan de flesta deltagare, bara inte ännu i alla situationer ni kan ställas inför. Lite mer flexibilitet i hur och var ni ordnar verksamheten skulle täppa till den luckan.",
+        "strong": "Föreningen når sina människor var de än är – i närområdet, på nätet, på plats – och har relationerna som bär det. Just den flexibiliteten håller deltagandet vid liv när något stör."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Föreningen förlitar sig i dag på mycket få inkomstkällor, vilket är en sårbar position om någon av dem försvinner. Det är ofta den enskilda faktor som avgör om en förening klarar en verklig chock – värt att ta tag i tidigt.",
+        "building": "Det finns en viss ekonomisk motståndskraft, men inte tillräckligt spridd för att klara ett hårt slag. En bredare blandning av finansiering och partner skulle minska trycket på varje enskild källa.",
+        "strong": "Finansieringen är verkligt diversifierad, så att förlora en sponsor eller ett bidrag skulle inte sänka er. Fortsätt bara att bevaka det – spridningen har en tendens att krympa obemärkt om ingen följer upp."
+      },
+      "GOVERNANCE": {
+        "priority": "Besluten ligger kanske i dag hos för få personer, med begränsade strukturer för att lyssna på de medlemmar ni finns till för. I en kris är det just då olika perspektiv och extern ansvarsskyldighet betyder mest – värt att ta itu med innan ni behöver det.",
+        "building": "Det finns en stabil grund av god styrning, men deltagarnas röst och extern ansvarsskyldighet är ännu inte helt inbyggda. Att stärka det gör era beslut mer hållbara när trycket ökar.",
+        "strong": "Ledningen speglar den gemenskap ni finns till för, med verkliga strukturer för att lyssna och ta ansvar. Det är en verklig fördel när snabba beslut med förtroende behövs som mest."
+      },
+      "FACILITIES": {
+        "priority": "Om er vanliga anläggning blev otillgänglig i morgon är det ännu inte säkert att föreningen kunde fortsätta. Det är ett vanligt krisscenario, så att bygga verkliga alternativ – på distans, utomhus, i lånade lokaler – förtjänar uppmärksamhet inom kort.",
+        "building": "Ni har en del erfarenhet av att ordna verksamhet utanför era vanliga ramar, men det sitter inte i ryggmärgen ännu. Lite mer övning och några fler samarbetsanläggningar skulle göra det betydligt mer pålitligt.",
+        "strong": "Föreningen vet redan hur den kan fortsätta utan sina vanliga anläggningar – på distans, utomhus eller hos samarbetspartner. Den anpassningsförmågan är en verklig tillgång när det oväntade inträffar."
+      },
+      "COOPERATION": {
+        "priority": "Just nu klarar sig föreningen i stort sett på egen hand – få av de samarbeten som skulle låta er luta er mot andra i en kris finns på plats ännu. Att bygga externa relationer nu betyder att ni inte börjar från noll när ni behöver hjälp som mest.",
+        "building": "Föreningen har vissa externa samarbeten, men de är ännu inte tillräckligt spridda i samhället för att kunna förlita sig på. Ett bredare nätverk – skolor, finansiärer, andra föreningar, förbund – skulle ge er mer att falla tillbaka på under press.",
+        "strong": "Föreningen är verkligt välkopplad – samarbeten med skolor, finansiärer, andra föreningar och förbund ger er ett brett nätverk att ta hjälp av. Det är en verklig tillgång när föreningen snabbt behöver hjälp utifrån."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Guiden för krisresiliens",
+    "intro_trigger": "Så fungerar guiden",
+    "intro_html": "<p>En <strong>digital karta</strong> över rekommenderade åtgärder som hjälper idrottsföreningar att förbli motståndskraftiga i kristider. Idrottsföreningar behöver vara motståndskraftiga i kriser för att kunna erbjuda idrott, kontinuitet och socialt stöd till sin gemenskap under svåra tider och/eller när krisen är över.</p><p>Filtrera guiden nedan genom att välja den målgrupp och/eller kris som är relevant för din förening och utforska de rekommenderade åtgärderna.</p><p class=\"mb-0\">Du kan också först fylla i <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">självutvärderingsverktyget</a>. När du vet vilket område i föreningen som behöver stärkas kan du utforska verktyget nedan för rekommenderade åtgärder.</p>",
+    "heading": "GUIDEN FÖR KRISRESILIENS",
+    "search_placeholder": "Sök goda exempel …",
+    "filter_stage": "Krisfas",
+    "filter_dev": "Utvecklingsområde",
+    "filter_crisis": "Typ av kris",
+    "filter_target": "Målgrupp",
+    "image_coming_soon": "Bild kommer snart",
+    "download_pdf": "Ladda ner PDF",
+    "overview": "Översikt",
+    "guidelines": "Riktlinjer",
+    "cooperation_guidance": "Tips för samarbete",
+    "case_example": "Exempel från verkligheten",
+    "case_pending_lead": "Kommer snart",
+    "case_pending_text": "Vi samlar in verkliga exempel från SURE-projektets partner för den här rekommendationen. Har din organisation tillämpat detta i praktiken? Vi vill gärna höra om det.",
+    "sources": "Källor och resurser",
+    "close": "Stäng"
+  },
+  "pdf": {
+    "page": "Sida {n}",
+    "no_data": "Inga uppgifter att visa.",
+    "guide_header": "GUIDEN FÖR KRISRESILIENS",
+    "untitled": "Åtgärd utan titel",
+    "meta_stage": "Krisfas",
+    "meta_dev": "Utvecklingsområde",
+    "meta_crisis": "Typ av kris",
+    "meta_target": "Målgrupp",
+    "overview": "Översikt",
+    "guidelines": "Riktlinjer",
+    "cooperation_guidance": "Tips för samarbete",
+    "case_example": "Exempel från verkligheten",
+    "case_pending": "Kommer snart – vi samlar in verkliga exempel från SURE-projektets partner för den här rekommendationen.",
+    "sources": "Källor och resurser",
+    "results_title": "SURE utvärderingsverktyg – resultat",
+    "generated": "Skapad",
+    "competency_summary": "Sammanfattning per kompetensområde",
+    "col_competency": "Kompetensområde",
+    "col_score": "Poäng",
+    "col_status": "Status",
+    "col_questions": "Frågor",
+    "question_details": "Frågor i detalj",
+    "answer": "Svar",
+    "not_answered": "Inte besvarad"
+  }
+}
