@@ -1,6 +1,8 @@
-const { createApp, ref, nextTick } = Vue;
+const { createApp, nextTick } = Vue;
+const I18N = window.SURE_I18N;
 
-createApp({
+// Translations load first so the questionnaire never flashes English text.
+I18N.init("eval").then(() => createApp({
   data() {
     return {
       questions: [],
@@ -8,71 +10,6 @@ createApp({
       currentStep: 0,
       maxStepReached: 0,
       reviewReturnStep: null,
-      // Personalised, per-competency verdict copy for each score tier. Keyed
-      // by the uppercase competency name. Falls back to the generic
-      // tierInfo() copy if a competency is ever missing here.
-      competencyCopy: {
-        "SOCIAL SUPPORT": {
-          priority:
-            "Right now, staff and coaches may not have a clear, confident way to spot when a participant is struggling or know who to bring them to. That's a gap that matters most exactly when things get hard — building it now means fewer people fall through the cracks later.",
-          building:
-            "You've got some of the awareness and outside partnerships that keep people supported, but it isn't consistent yet. A clearer referral routine and closer ties with local services would turn good intentions into a dependable safety net.",
-          strong:
-            "Your club already knows how to look after its people — staff are tuned in, and you've got real partnerships to lean on. Worth a periodic check-in, since this kind of readiness can quietly slip if it's not maintained.",
-        },
-        COACHING: {
-          priority:
-            "Coaches are usually the first to notice when something's wrong, but yours may not yet have the training or the backup to act on it. Investing here pays off everywhere else too — confident coaches make every other part of the club steadier.",
-          building:
-            "Your coaches have some of what they need, but training and peer support aren't routine yet. A bit more structure — regular check-ins, a clear escalation path — would make good instincts a reliable practice.",
-          strong:
-            "Your coaches are well-trained and well-supported, and they know exactly who to turn to when something comes up. That's a real strength — they're not carrying it alone.",
-        },
-        PARTICIPATION: {
-          priority:
-            "It's hard to picture your club running smoothly if your usual routines were disrupted — different spaces, different channels, different needs. That's precisely the scenario a crisis creates, which makes this an area worth prioritising.",
-          building:
-            "You can already reach and engage most participants, just not yet in every situation you might face. A little more flexibility in how and where you run things would close that gap.",
-          strong:
-            "Your club can reach its people wherever they are — in the community, online, in person — and has the relationships to back it up. That flexibility is exactly what keeps participation alive through disruption.",
-        },
-        "FINANCIAL STABILITY": {
-          priority:
-            "Your club is currently leaning on very few sources of income, which is a fragile place to stand if one of them disappears. This is often the single factor that decides whether a club survives a real shock — worth tackling early.",
-          building:
-            "There's some financial resilience here, but not enough spread to absorb a serious hit. Widening your mix of funding and partners would take the pressure off any one source.",
-          strong:
-            "Your funding is genuinely diversified, so losing one sponsor or grant wouldn't sink you. Just keep watching it — diversification has a way of narrowing quietly if no one's tracking it.",
-        },
-        GOVERNANCE: {
-          priority:
-            "Decisions may currently sit with too few people, with limited structure for hearing from the members you serve. In a crisis, that's exactly when diverse input and outside accountability matter most — worth addressing before you need it.",
-          building:
-            "There's a solid foundation of good governance here, but participant voice and outside accountability aren't fully built in yet. Strengthening that will make your decisions more resilient once things get pressured.",
-          strong:
-            "Your leadership reflects the community you serve, with real structures for listening and accountability. That's a genuine advantage when fast, trusted decisions matter most.",
-        },
-        FACILITIES: {
-          priority:
-            "If your usual venue became unavailable tomorrow, it's not yet clear your club could keep going. That's a common crisis scenario, so building real alternatives — remote, outdoor, borrowed space — deserves near-term attention.",
-          building:
-            "You've got some experience running things outside your normal setup, but it's not second nature yet. A bit more practice and a few more partner venues would make this far more dependable.",
-          strong:
-            "Your club already knows how to keep going without its usual facilities — remotely, outdoors, or through partner venues. That adaptability is a real asset when the unexpected happens.",
-        },
-        // Cooperation isn't asked about directly — it's built from the
-        // partnership question already answered within each of the other six
-        // competencies (see the Secondary_Competency tag in questions.json),
-        // so its copy speaks to the club's external network as a whole.
-        COOPERATION: {
-          priority:
-            "Right now, your club is largely going it alone — few of the partnerships that would let you lean on others in a crisis are in place yet. Building outside relationships now means you won't be starting from scratch when you need help most.",
-          building:
-            "Your club has some external partnerships in place, but they're not yet spread across enough of the community to rely on. Broadening that network — schools, funders, other clubs, governing bodies — would give you more to draw on under pressure.",
-          strong:
-            "Your club is genuinely well-connected — partnerships across schools, funders, other clubs and governing bodies give you a wide network to draw on. That's a real asset when your club needs outside help fast.",
-        },
-      },
     };
   },
   computed: {
@@ -86,8 +23,8 @@ createApp({
     },
     trackLabel() {
       if (!this.questions.length) return "";
-      if (this.currentStep >= this.questions.length) return "All questions answered";
-      return `Question ${this.currentStep + 1} of ${this.questions.length}`;
+      if (this.currentStep >= this.questions.length) return this.t("eval.all_answered");
+      return this.t("eval.track_label", { n: this.currentStep + 1, total: this.questions.length });
     },
     categoryAverages() {
       if (!this.questions.length) return [];
@@ -143,35 +80,40 @@ createApp({
     // A dynamic overall verdict that names the visitor's own weakest (or, if
     // all strong, still-improvable) competencies, so the headline reads as
     // a response to their specific answers rather than a generic verdict.
+    // The sentence templates live in i18n/ui/{lang}.json (eval.verdict).
     overallVerdictText() {
       const tier = this.overallTier;
-      const priorityCats = this.allCategoryAverages.filter((c) => c.average < 2.5).map((c) => c.competency);
-      const buildingCats = this.allCategoryAverages
-        .filter((c) => c.average >= 2.5 && c.average < 4)
-        .map((c) => c.competency);
+      const name = (c) => this.label("competency", c.competency);
+      const priorityCats = this.allCategoryAverages.filter((c) => c.average < 2.5).map(name);
+      const buildingCats = this.allCategoryAverages.filter((c) => c.average >= 2.5 && c.average < 4).map(name);
 
       if (tier.className === "is-priority") {
         const list = this.formatList(priorityCats.length ? priorityCats : buildingCats);
-        return `Right now, ${list} would struggle to hold up under real pressure. That's not a verdict — it's a starting point. Work through those areas first; they'll do the most to protect your club when it matters.`;
+        return this.t("eval.verdict.priority", { list });
       }
       if (tier.className === "is-building") {
         if (priorityCats.length) {
-          return `Your club has real foundations in place, but ${this.formatList(priorityCats)} still need focused attention before you can call yourselves crisis-ready. Start there.`;
+          return this.t("eval.verdict.building_with_priority", { list: this.formatList(priorityCats) });
         }
-        return `Your club has real foundations in place, but resilience is still uneven — ${this.formatList(buildingCats)} would benefit from a bit more reinforcement to make it consistent.`;
+        return this.t("eval.verdict.building", { list: this.formatList(buildingCats) });
       }
-      const watchList = buildingCats.length ? buildingCats : this.allCategoryAverages.map((c) => c.competency);
-      return `Your club is in a strong position to weather a crisis. Keep an eye on ${this.formatList(watchList)} so today's strengths don't quietly erode over time.`;
+      const watchList = buildingCats.length ? buildingCats : this.allCategoryAverages.map(name);
+      return this.t("eval.verdict.strong", { list: this.formatList(watchList) });
     },
   },
   async created() {
     await Promise.all([this.loadQuestions(), this.loadActions()]);
   },
   methods: {
+    t: I18N.t,
+    label: I18N.label,
+    escapeHTML(str) {
+      return String(str ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
+    },
     async loadActions() {
       try {
         const response = await fetch("./actions.json");
-        this.actions = await response.json();
+        this.actions = I18N.applyActions(await response.json());
       } catch (error) {
         console.error("Error loading actions:", error);
       }
@@ -196,44 +138,32 @@ createApp({
       if (tierClassName === "is-building") return "#e0a800";
       return "#198754";
     },
+    // Joins names with the language's own "and" (Intl.ListFormat).
     formatList(items) {
-      if (!items.length) return "";
-      if (items.length === 1) return items[0];
-      if (items.length === 2) return `${items[0]} and ${items[1]}`;
-      return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+      return I18N.formatList(items);
     },
     // Personalised per-competency verdict, falling back to the generic
     // tier copy if this competency has no bespoke text.
     competencyMessage(competency, avg) {
       const tier = this.tierInfo(avg);
-      const tierKey = tier.className === "is-priority" ? "priority" : tier.className === "is-building" ? "building" : "strong";
-      const entry = this.competencyCopy[competency?.toUpperCase()];
-      return (entry && entry[tierKey]) || tier.copy;
+      const key = `eval.competency_copy.${competency?.toUpperCase()}.${tier.key}`;
+      const text = this.t(key);
+      return text === key ? tier.copy : text;
     },
     actionPillHTML(action) {
-      return `<a href="good.html?action=${encodeURIComponent(action.id)}" target="_blank" rel="noopener" class="result-action-pill">${action.title}</a>`;
+      const href = I18N.withLang(`good.html?action=${encodeURIComponent(action.id)}`);
+      return `<a href="${href}" target="_blank" rel="noopener" class="result-action-pill">${this.escapeHTML(action.title)}</a>`;
     },
     // Single source of truth for the three score tiers, shared by the
     // overall headline score and every per-competency card below it.
     tierInfo(avg) {
-      if (avg < 2.5) {
-        return {
-          className: "is-priority",
-          label: "Priority focus",
-          copy: "Needs focused attention — a priority area for crisis readiness.",
-        };
-      }
-      if (avg < 4) {
-        return {
-          className: "is-building",
-          label: "Building strength",
-          copy: "Solid groundwork is in place. Keep reinforcing it.",
-        };
-      }
+      const key = avg < 2.5 ? "priority" : avg < 4 ? "building" : "strong";
       return {
-        className: "is-strong",
-        label: "Performing well",
-        copy: "A genuine strength — well prepared for a crisis.",
+        key,
+        className: "is-" + key,
+        label: this.t(`eval.tier.${key}.label`),
+        copy: this.t(`eval.tier.${key}.copy`),
+        actionsLabel: this.t(`eval.tier.${key}.actions`),
       };
     },
     async loadQuestions() {
@@ -242,7 +172,7 @@ createApp({
         const data = await response.json();
 
         // 1. Get the array from the JSON
-        let fetchedQuestions = data.questions;
+        let fetchedQuestions = I18N.applyQuestions(data.questions);
 
         // 2. Fisher-Yates Shuffle Algorithm
         for (let i = fetchedQuestions.length - 1; i > 0; i--) {
@@ -335,7 +265,7 @@ createApp({
       }
     },
     renderSpiderChart() {
-      const categories = this.allCategoryAverages.map((c) => c.competency.toUpperCase());
+      const categories = this.allCategoryAverages.map((c) => I18N.upper(this.label("competency", c.competency)));
       const resultData = this.allCategoryAverages.map((c) => c.average);
 
       Highcharts.chart("container", {
@@ -388,7 +318,7 @@ createApp({
         },
         series: [
           {
-            name: "Your score",
+            name: this.t("eval.chart_series"),
             data: resultData,
             pointPlacement: "on",
             color: "#eab53c",
@@ -415,9 +345,9 @@ createApp({
     renderResultSummary() {
       let html = `<div class="results-breakdown">
         <div class="results-breakdown-head">
-          <span class="results-eyebrow">Full breakdown</span>
-          <h3>Competency Breakdown</h3>
-          <p>Each area is scored out of 5, colour-coded red/amber/green for weak/moderate/strong.</p>
+          <span class="results-eyebrow">${this.t("eval.breakdown_eyebrow")}</span>
+          <h3>${this.t("eval.breakdown_title")}</h3>
+          <p>${this.t("eval.breakdown_intro")}</p>
         </div>
         <div class="results-list">`;
 
@@ -426,14 +356,15 @@ createApp({
         const tier = this.tierInfo(avg);
         const ragColor = this.tierColor(tier.className);
         const primary = this.actionsForCompetency(cat);
-        const primaryLabel = tier.className === "is-priority" ? "Start here" : tier.className === "is-building" ? "Explore next steps" : "Go further";
+        const catName = this.escapeHTML(this.label("competency", cat));
 
         let actionsHTML = "";
         if (primary.length) {
-          actionsHTML += `<div class="result-actions-label">${primaryLabel}</div>
+          actionsHTML += `<div class="result-actions-label">${tier.actionsLabel}</div>
           <div class="result-actions">${primary.slice(0, 2).map((a) => this.actionPillHTML(a)).join("")}</div>`;
         }
-        actionsHTML += `<a href="good.html?category=${encodeURIComponent(cat)}" target="_blank" rel="noopener" class="result-explore-all">See more recommendations on developing ${cat} in the Crisis Resilience Guide &rarr;</a>`;
+        const exploreHref = I18N.withLang(`good.html?category=${encodeURIComponent(cat)}`);
+        actionsHTML += `<a href="${exploreHref}" target="_blank" rel="noopener" class="result-explore-all">${this.escapeHTML(this.t("eval.explore_all", { competency: this.label("competency", cat) }))} &rarr;</a>`;
 
         html += `
       <article class="result-row" style="--cat-color:${ragColor}">
@@ -442,8 +373,8 @@ createApp({
         </div>
         <div class="result-row-body">
           <span class="result-status-chip ${tier.className}">${tier.label}</span>
-          <h4 class="result-row-heading">${cat}</h4>
-          <span class="result-card-basis">Based on ${count} question${count === 1 ? "" : "s"}</span>
+          <h4 class="result-row-heading">${catName}</h4>
+          <span class="result-card-basis">${I18N.plural("eval.based_on", count)}</span>
           <p class="result-card-copy">${this.competencyMessage(cat, avg)}</p>
           ${actionsHTML}
         </div>
@@ -460,7 +391,7 @@ createApp({
         const tier = this.tierInfo(avg);
 
         return {
-          competency: cat,
+          competency: this.label("competency", cat),
           averageScore: avg,
           questionCount: count,
           status: tier.label,
@@ -470,10 +401,16 @@ createApp({
       });
 
       // Create the final object to download
+      // Competency names go out already translated; the PDF's own fixed
+      // labels come from i18n/ui/{lang}.json on the PHP side.
       const exportBlob = {
+        lang: I18N.lang,
         exportDate: new Date().toISOString(),
         overallResults: summaryData,
-        rawDetails: this.questions, // Optional: keeping raw data for reference
+        rawDetails: this.questions.map((q) => ({
+          ...q,
+          Competency: this.label("competency", q.Competency),
+        })),
       };
 
       // Create a hidden form to send data via POST to a new tab
@@ -501,4 +438,4 @@ createApp({
       this.reviewReturnStep = null;
     },
   },
-}).mount("#SUREapp");
+}).mount("#SUREapp"));

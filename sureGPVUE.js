@@ -1,6 +1,8 @@
 const { createApp } = Vue;
+const I18N = window.SURE_I18N;
 
-createApp({
+// Translations load first so the guide never flashes English text.
+I18N.init("guide").then(() => createApp({
   data() {
     return {
       actions: [],
@@ -101,6 +103,7 @@ createApp({
           action.title,
           action.description,
           action.category,
+          this.label("competency", action.category),
           ...(action.tags || []),
         ]
           .join(" ")
@@ -133,6 +136,12 @@ createApp({
     },
   },
   methods: {
+    t: I18N.t,
+    label: I18N.label,
+    // Filter pills, category tags and badges are shown in capitals.
+    upperLabel(group, id) {
+      return I18N.upper(I18N.label(group, id));
+    },
     getPillStyle(category) {
       const bg = this.categoryColors[category.toUpperCase()] || "#70cbff";
       return { background: bg };
@@ -159,7 +168,7 @@ createApp({
     async loadActions() {
       try {
         const response = await fetch("./actions.json");
-        this.actions = await response.json();
+        this.actions = I18N.applyActions(await response.json());
         this.openActionFromURLParam();
       } catch (error) {
         console.error("Error loading actions:", error);
@@ -184,7 +193,21 @@ createApp({
     modal_data_insert(action) {
       this.modal_data = action;
     },
+    // The action text is already translated; tag lists are swapped for their
+    // display labels here, while category stays English so the PDF can pick
+    // the category colour. Fixed PDF labels come from i18n/ui/{lang}.json.
     downloadActionPDF(action) {
+      const labels = (group, list) => (list || []).map((id) => this.label(group, id));
+      const payload = {
+        ...action,
+        lang: I18N.lang,
+        category_label: this.label("competency", action.category),
+        tags: labels("crisis_stage", action.tags),
+        development_area: labels("competency", action.development_area),
+        crysis_type: labels("crisis_type", action.crysis_type),
+        target_group: labels("target_group", action.target_group),
+      };
+
       const form = document.createElement("form");
       form.method = "POST";
       form.action = "utilities/action_pdf.php";
@@ -193,7 +216,7 @@ createApp({
       const input = document.createElement("input");
       input.type = "hidden";
       input.name = "payload";
-      input.value = JSON.stringify(action);
+      input.value = JSON.stringify(payload);
 
       form.appendChild(input);
       document.body.appendChild(form);
@@ -228,4 +251,4 @@ createApp({
       });
     },
   },
-}).mount("#SUREappGP");
+}).mount("#SUREappGP"));

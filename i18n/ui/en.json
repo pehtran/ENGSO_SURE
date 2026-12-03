@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Language",
+    "sure_logo_alt": "SURE Project",
+    "eu_logo_alt": "Co-funded by the European Union",
+    "eu_disclaimer": "Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Education and Culture Executive Agency (EACEA). Neither the European Union nor EACEA can be held responsible for them.",
+    "competency": {
+      "SOCIAL SUPPORT": "Social Support",
+      "COACHING": "Coaching",
+      "PARTICIPATION": "Participation",
+      "FINANCIAL STABILITY": "Financial Stability",
+      "GOVERNANCE": "Governance",
+      "FACILITIES": "Facilities",
+      "COOPERATION": "Cooperation"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Preparation for crisis",
+      "RESPONSE TO CRISIS": "Response to crisis"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Natural disasters",
+      "CONFLICT": "Conflict",
+      "PANDEMICS": "Pandemics",
+      "ECONOMIC CRISIS": "Economic crisis",
+      "ECONOMIC CRISES": "Economic crises"
+    },
+    "target_group": {
+      "CHILDREN": "Children",
+      "WOMEN": "Women",
+      "LOW-INCOME": "Low-income",
+      "LOW INCOME": "Low income",
+      "REFUGEES AND MIGRANTS": "Refugees and migrants"
+    }
+  },
+  "eval": {
+    "page_title": "Self-Evaluation Tool",
+    "intro_trigger": "How this questionnaire works",
+    "intro_html": "<p>This questionnaire helps sport clubs and staff understand their current resilience and preparedness for a crisis.</p><p>Read and <strong>answer all questions honestly</strong> using a scale of 1-5, where 1 = Strongly disagree and 5 = Strongly agree. Questions are presented in a random order.</p><p>Once you have completed all questions, you will get a report on which areas of the club are most resilient and which need strengthening. Click &lsquo;Download&rsquo; to refer to these results again later.</p><p>You can click on the links in the report to explore practical recommendations and actions via the <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Crisis Resilience Guide</a>.</p><p class=\"mb-0\">Please note: the tool will not save your responses or progress.</p>",
+    "heading": "SURE EVALUATION TOOL",
+    "track_label": "Question {n} of {total}",
+    "all_answered": "All questions answered",
+    "percent_complete": "{pct}% complete",
+    "progress_aria": "Question progress",
+    "pip_current": "Question {n}, current",
+    "pip_done": "Question {n}, answered, tap to review",
+    "pip_locked": "Question {n}, not yet reached",
+    "scale_low": "Strongly disagree",
+    "scale_high": "Strongly agree",
+    "results_eyebrow": "Your results",
+    "results_title": "Your Club's Resilience Profile",
+    "download": "Download results",
+    "restart": "Restart assessment",
+    "breakdown_eyebrow": "Full breakdown",
+    "breakdown_title": "Competency Breakdown",
+    "breakdown_intro": "Each area is scored out of 5, colour-coded red/amber/green for weak/moderate/strong.",
+    "based_on": {
+      "one": "Based on {n} question",
+      "other": "Based on {n} questions"
+    },
+    "explore_all": "See more recommendations on developing {competency} in the Crisis Resilience Guide",
+    "chart_series": "Your score",
+    "tier": {
+      "priority": {
+        "label": "Priority focus",
+        "copy": "Needs focused attention — a priority area for crisis readiness.",
+        "actions": "Start here"
+      },
+      "building": {
+        "label": "Building strength",
+        "copy": "Solid groundwork is in place. Keep reinforcing it.",
+        "actions": "Explore next steps"
+      },
+      "strong": {
+        "label": "Performing well",
+        "copy": "A genuine strength — well prepared for a crisis.",
+        "actions": "Go further"
+      }
+    },
+    "verdict": {
+      "priority": "Right now, {list} would struggle to hold up under real pressure. That's not a verdict — it's a starting point. Work through those areas first; they'll do the most to protect your club when it matters.",
+      "building_with_priority": "Your club has real foundations in place, but {list} still need focused attention before you can call yourselves crisis-ready. Start there.",
+      "building": "Your club has real foundations in place, but resilience is still uneven — {list} would benefit from a bit more reinforcement to make it consistent.",
+      "strong": "Your club is in a strong position to weather a crisis. Keep an eye on {list} so today's strengths don't quietly erode over time."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Right now, staff and coaches may not have a clear, confident way to spot when a participant is struggling or know who to bring them to. That's a gap that matters most exactly when things get hard — building it now means fewer people fall through the cracks later.",
+        "building": "You've got some of the awareness and outside partnerships that keep people supported, but it isn't consistent yet. A clearer referral routine and closer ties with local services would turn good intentions into a dependable safety net.",
+        "strong": "Your club already knows how to look after its people — staff are tuned in, and you've got real partnerships to lean on. Worth a periodic check-in, since this kind of readiness can quietly slip if it's not maintained."
+      },
+      "COACHING": {
+        "priority": "Coaches are usually the first to notice when something's wrong, but yours may not yet have the training or the backup to act on it. Investing here pays off everywhere else too — confident coaches make every other part of the club steadier.",
+        "building": "Your coaches have some of what they need, but training and peer support aren't routine yet. A bit more structure — regular check-ins, a clear escalation path — would make good instincts a reliable practice.",
+        "strong": "Your coaches are well-trained and well-supported, and they know exactly who to turn to when something comes up. That's a real strength — they're not carrying it alone."
+      },
+      "PARTICIPATION": {
+        "priority": "It's hard to picture your club running smoothly if your usual routines were disrupted — different spaces, different channels, different needs. That's precisely the scenario a crisis creates, which makes this an area worth prioritising.",
+        "building": "You can already reach and engage most participants, just not yet in every situation you might face. A little more flexibility in how and where you run things would close that gap.",
+        "strong": "Your club can reach its people wherever they are — in the community, online, in person — and has the relationships to back it up. That flexibility is exactly what keeps participation alive through disruption."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Your club is currently leaning on very few sources of income, which is a fragile place to stand if one of them disappears. This is often the single factor that decides whether a club survives a real shock — worth tackling early.",
+        "building": "There's some financial resilience here, but not enough spread to absorb a serious hit. Widening your mix of funding and partners would take the pressure off any one source.",
+        "strong": "Your funding is genuinely diversified, so losing one sponsor or grant wouldn't sink you. Just keep watching it — diversification has a way of narrowing quietly if no one's tracking it."
+      },
+      "GOVERNANCE": {
+        "priority": "Decisions may currently sit with too few people, with limited structure for hearing from the members you serve. In a crisis, that's exactly when diverse input and outside accountability matter most — worth addressing before you need it.",
+        "building": "There's a solid foundation of good governance here, but participant voice and outside accountability aren't fully built in yet. Strengthening that will make your decisions more resilient once things get pressured.",
+        "strong": "Your leadership reflects the community you serve, with real structures for listening and accountability. That's a genuine advantage when fast, trusted decisions matter most."
+      },
+      "FACILITIES": {
+        "priority": "If your usual venue became unavailable tomorrow, it's not yet clear your club could keep going. That's a common crisis scenario, so building real alternatives — remote, outdoor, borrowed space — deserves near-term attention.",
+        "building": "You've got some experience running things outside your normal setup, but it's not second nature yet. A bit more practice and a few more partner venues would make this far more dependable.",
+        "strong": "Your club already knows how to keep going without its usual facilities — remotely, outdoors, or through partner venues. That adaptability is a real asset when the unexpected happens."
+      },
+      "COOPERATION": {
+        "priority": "Right now, your club is largely going it alone — few of the partnerships that would let you lean on others in a crisis are in place yet. Building outside relationships now means you won't be starting from scratch when you need help most.",
+        "building": "Your club has some external partnerships in place, but they're not yet spread across enough of the community to rely on. Broadening that network — schools, funders, other clubs, governing bodies — would give you more to draw on under pressure.",
+        "strong": "Your club is genuinely well-connected — partnerships across schools, funders, other clubs and governing bodies give you a wide network to draw on. That's a real asset when your club needs outside help fast."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Crisis Resilience Guide",
+    "intro_trigger": "How this guide works",
+    "intro_html": "<p>A <strong>digital map</strong> of recommended actions for sport clubs to stay resilient in times of crisis. Sport clubs must stay resilient during times of crisis in order to provide sport, continuity and social support to their community during difficult times and/or when the crisis is over.</p><p>Filter the Crisis Resilience Guide below, by selecting the target group and/or crisis relevant for your club and explore the recommended actions.</p><p class=\"mb-0\">Alternatively, complete the <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">Self-Evaluation Tool</a> before starting. Once you know which area of your sport club you need to strengthen, explore the tool below for recommended actions.</p>",
+    "heading": "CRISIS RESILIENCE GUIDE",
+    "search_placeholder": "Search for good practices...",
+    "filter_stage": "Crisis Stage",
+    "filter_dev": "Development Area",
+    "filter_crisis": "Crisis Type",
+    "filter_target": "Target Group",
+    "image_coming_soon": "Image coming soon",
+    "download_pdf": "Download PDF",
+    "overview": "Overview",
+    "guidelines": "Guidelines",
+    "cooperation_guidance": "Cooperation Guidance",
+    "case_example": "Case Example",
+    "case_pending_lead": "Coming soon",
+    "case_pending_text": "We are gathering real examples from SURE project partners for this recommendation. Has your organisation put this into practice? We would like to hear about it.",
+    "sources": "Sources & Resources",
+    "close": "Close"
+  },
+  "pdf": {
+    "page": "Page {n}",
+    "no_data": "No data available for display.",
+    "guide_header": "CRISIS RESILIENCE GUIDE",
+    "untitled": "Untitled action",
+    "meta_stage": "Crisis stage",
+    "meta_dev": "Development area",
+    "meta_crisis": "Crisis type",
+    "meta_target": "Target group",
+    "overview": "Overview",
+    "guidelines": "Guidelines",
+    "cooperation_guidance": "Cooperation Guidance",
+    "case_example": "Case Example",
+    "case_pending": "Coming soon - we are gathering real examples from SURE project partners for this recommendation.",
+    "sources": "Sources & Resources",
+    "results_title": "SURE Evaluation Tool - Results",
+    "generated": "Generated",
+    "competency_summary": "Competency Summary",
+    "col_competency": "Competency",
+    "col_score": "Score",
+    "col_status": "Status",
+    "col_questions": "Questions",
+    "question_details": "Question Details",
+    "answer": "Answer",
+    "not_answered": "Not answered"
+  }
+}

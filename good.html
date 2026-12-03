@@ -28,126 +28,88 @@
             <details class="intro-popover">
                 <summary class="intro-popover-trigger">
                     <span class="intro-popover-icon" aria-hidden="true">i</span>
-                    How this guide works
+                    <span data-i18n="guide.intro_trigger">How this guide works</span>
                     <span class="intro-popover-chevron" aria-hidden="true"></span>
                 </summary>
-                <div class="intro-popover-panel barlow-regular">
-                    <p>A <strong>digital map</strong> of recommended actions for sport clubs to stay resilient in
-                        times of crisis. Sport clubs must stay resilient during times of crisis in order to provide
-                        sport, continuity and social support to their community during difficult times and/or when
-                        the crisis is over.</p>
-                    <p>Filter the Crisis Resilience Guide below, by selecting the target group and/or crisis relevant
-                        for your club and explore the recommended actions.</p>
-                    <p class="mb-0">Alternatively, complete the
-                        <a href="index.html" target="_blank" rel="noopener">Self-Evaluation Tool</a> before starting.
-                        Once you know which area of your sport club you need to strengthen, explore the tool below for
-                        recommended actions.</p>
-                </div>
+                <div class="intro-popover-panel barlow-regular" data-i18n-html="guide.intro_html"></div>
             </details>
 
-            <a href="https://www.engso-education.eu/sure-project/" target="_blank" rel="noopener" class="intro-bar-logo"><img src="images/SURE_LOGO.png" alt="SURE Project"></a>
+            <div class="intro-bar-end">
+                <div class="lang-switch" data-lang-switch></div>
+                <a href="https://www.engso-education.eu/sure-project/" target="_blank" rel="noopener" class="intro-bar-logo"><img src="images/SURE_LOGO.png" alt="SURE Project" data-i18n-alt="common.sure_logo_alt"></a>
+            </div>
         </div>
     </div>
     <!-- PILLS -->
     <div class="barlow-regular p-5 main-container" style="min-height: 140vh;" id="SUREappGP">
         <div class="container">
-            <h1 class="text-center fw-bold display-1 text-white mb-5">CRISIS RESILIENCE GUIDE</h1>
+            <h1 class="text-center fw-bold display-1 text-white mb-5">{{ t('guide.heading') }}</h1>
 
             <!-- text input -->
             <div class="container px-5" hidden>
                 <input type="text" class="form-control form-control-sm my-3 shadow-sm"
-                    placeholder="Search for good practices..." v-model="searchQuery">
+                    :placeholder="t('guide.search_placeholder')" v-model="searchQuery">
             </div>
             <div class="mb-5 px-5">
                 <div class="row gy-4">
                     <div class="col-sm-6 col-xl-3 text-center">
                         <div class="fw-semibold text-white small text-uppercase mb-2" style="letter-spacing: 0.08em; opacity: 0.75;">
-                            Crisis Stage
+                            {{ t('guide.filter_stage') }}
                         </div>
                         <div class="btn-group gap-2 flex-wrap" role="group" aria-label="Crisis stage filters">
                             <template v-for="c in Object.keys(crisis_stages)" :key="c">
                                 <input type="checkbox" class="btn-check" :id="'stage-' + c" :value="c"
                                     v-model="selectedCrisisStages" autocomplete="off">
                                 <label class="btn filter-pill filter-stage rounded-pill" :for="'stage-' + c">
-                                    {{ c }}
+                                    {{ upperLabel('crisis_stage', c) }}
                                 </label>
                             </template>
                         </div>
                     </div>
                     <div class="col-sm-6 col-xl-3 text-center">
                         <div class="fw-semibold text-white small text-uppercase mb-2" style="letter-spacing: 0.08em; opacity: 0.75;">
-                            Development Area
+                            {{ t('guide.filter_dev') }}
                         </div>
                         <div class="btn-group gap-2 flex-wrap" role="group" aria-label="Development area filters">
                             <template v-for="c in Object.keys(dev_areas)" :key="c">
                                 <input type="checkbox" class="btn-check" :id="'cat-' + c" :value="c"
                                     v-model="selectedDevelopmentAreas" autocomplete="off">
                                 <label class="btn filter-pill filter-dev rounded-pill" :for="'cat-' + c">
-                                    {{ c }}
+                                    {{ upperLabel('competency', c) }}
                                 </label>
                             </template>
                         </div>
                     </div>
                     <div class="col-sm-6 col-xl-3 text-center">
                         <div class="fw-semibold text-white small text-uppercase mb-2" style="letter-spacing: 0.08em; opacity: 0.75;">
-                            Crisis Type
+                            {{ t('guide.filter_crisis') }}
                         </div>
                         <div class="btn-group gap-2 flex-wrap" role="group" aria-label="Crisis type filters">
                             <template v-for="c in Object.keys(crisis_types)" :key="c">
                                 <input type="checkbox" class="btn-check" :id="'cat-' + c" :value="c"
                                     v-model="selectedCrises" autocomplete="off">
                                 <label class="btn filter-pill filter-crisis rounded-pill" :for="'cat-' + c">
-                                    {{ c }}
+                                    {{ upperLabel('crisis_type', c) }}
                                 </label>
                             </template>
                         </div>
                     </div>
                     <div class="col-sm-6 col-xl-3 text-center">
                         <div class="fw-semibold text-white small text-uppercase mb-2" style="letter-spacing: 0.08em; opacity: 0.75;">
-                            Target Group
+                            {{ t('guide.filter_target') }}
                         </div>
                         <div class="btn-group gap-2 flex-wrap" role="group" aria-label="Target group filters">
                             <template v-for="c in Object.keys(target_groups)" :key="c">
                                 <input type="checkbox" class="btn-check" :id="'cat-' + c" :value="c"
                                     v-model="selectedTargetGroups" autocomplete="off">
                                 <label class="btn filter-pill filter-target rounded-pill" :for="'cat-' + c">
-                                    {{ c }}
+                                    {{ upperLabel('target_group', c) }}
                                 </label>
                             </template>
                         </div>
                     </div>
                 </div>
             </div>
-            <!--
-            <div class="d-flex flex-wrap gap-2 px-5">
-                <input type="checkbox" class="btn-check" id="toggleTags" value="tagToggle" v-model="toggleTags"
-                    autocomplete="off" @click="toggleAllTags()">
-                <label v-if="toggleTags"
-                    class="btn btn-outline-secondary rounded-pill border-0 bg-dark-subtle text-primary px-3 py-1 fw-semibold shadow-sm"
-                    for="toggleTags">
-                    Toggle all tags
-                </label>
-                <label v-else
-                    class="btn btn-outline-secondary rounded-pill border-0 bg-light-subtle text-primary px-3 py-1 fw-semibold shadow-sm"
-                    for="toggleTags">
-                    Toggle all tags
-                </label>
-                <div v-for="(tag, index) in return_all_tags()" :key="tag">
-                    <input type="checkbox" class="btn-check" :id="'tag-' + index" :value="tag" v-model="selectedTags"
-                        autocomplete="off">
-                    <label v-if="selectedTags.includes(tag)"
-                        class="btn btn-outline-secondary rounded-pill border-0 bg-dark-subtle text-muted px-3 py-1 fw-semibold shadow-sm"
-                        :for="'tag-' + index">
-                        {{ tag }}
-                    </label>
-                    <label v-else
-                        class="btn btn-outline-secondary rounded-pill border-0 bg-light-subtle text-muted px-3 py-1 fw-semibold shadow-sm"
-                        :for="'tag-' + index">
-                        {{ tag }}
-                    </label>
-                </div>
-            </div>
-            -->
         </div>
         <div class="my-5">&nbsp;</div>
 
@@ -165,44 +127,11 @@
                              @click="modal_data_insert(action)">
                             <div class="ball">{{ action.title }}</div>
                             <span class="bubble-tag" :style="{ background: getCategoryColor(action.category) }">
-                                {{ action.category }}
+                                {{ upperLabel('competency', action.category) }}
                             </span>
                         </div>
                     </div>
                 </div>
-                <!--
-                <div class="col-12 col-lg-4 square square1" @mouseover="handleBallHover" @mouseout="handleBallLeave"
-                    @click="handleBallClick">
-                    <div class="label main_pill" :style="getPillStyle('SOCIAL SUPPORT')">SOCIAL SUPPORT</div>
-                    <div v-html="filtered_actions('SOCIAL SUPPORT')"></div>
-                </div>
-
-                <div class="col-12 col-lg-4 square square2" @mouseover="handleBallHover" @mouseout="handleBallLeave"
-                    @click="handleBallClick">
-                    <div class="label main_pill" :style="getPillStyle('COACHING')">COACHING</div>
-                    <div v-html="filtered_actions('COACHING')"></div>
-                </div>
-                <div class="col-12 col-lg-4 square square3" @mouseover="handleBallHover" @mouseout="handleBallLeave"
-                    @click="handleBallClick">
-                    <div class="label main_pill" :style="getPillStyle('GOVERNANCE')">GOVERNANCE</div>
-                    <div v-html="filtered_actions('GOVERNANCE')"></div>
-                </div>
-                <div class="col-12 col-lg-4 square square4" @mouseover="handleBallHover" @mouseout="handleBallLeave"
-                    @click="handleBallClick">
-                    <div class="label main_pill" :style="getPillStyle('ACTIVITY')">ACTIVITY</div>
-                    <div v-html="filtered_actions('ACTIVITY')"></div>
-                </div>
-                <div class="col-12 col-lg-4 square square5" @mouseover="handleBallHover" @mouseout="handleBallLeave"
-                    @click="handleBallClick">
-                    <div class="label main_pill" :style="getPillStyle('FINANCIAL STABILITY')">FINANCIAL STABILITY</div>
-                    <div v-html="filtered_actions('FINANCIAL STABILITY')"></div>
-                </div>
-                <div class="col-12 col-lg-4 square square6" @mouseover="handleBallHover" @mouseout="handleBallLeave"
-                    @click="handleBallClick">
-                    <div class="label main_pill" :style="getPillStyle('FACILITIES')">FACILITIES</div>
-                    <div v-html="filtered_actions('FACILITIES')"></div>
-                </div>
-                -->
             </div>
         </div>
 
@@ -217,7 +146,7 @@
             <div class="modal-dialog modal-dialog-centered modal-xl">
                 <div class="modal-content modal-styled">
                     <button type="button" class="btn-close modal-close-btn" data-bs-dismiss="modal"
-                        aria-label="Close"></button>
+                        :aria-label="t('guide.close')"></button>
 
                     <div v-if="modal_data" :style="{ '--hero-color': getCategoryColor(modal_data.category) }">
                         <div class="modal-hero">
@@ -230,11 +159,11 @@
                                     <circle cx="8.5" cy="8.5" r="1.6"></circle>
                                     <path d="M21 15.5l-5.2-5.2a1 1 0 0 0-1.4 0L5 19.5"></path>
                                 </svg>
-                                <span class="modal-hero-caption">Image coming soon</span>
+                                <span class="modal-hero-caption">{{ t('guide.image_coming_soon') }}</span>
                             </div>
-                            <span class="modal-hero-category">{{ modal_data.category }}</span>
+                            <span class="modal-hero-category">{{ upperLabel('competency', modal_data.category) }}</span>
                             <button type="button" class="modal-hero-download" @click="downloadActionPDF(modal_data)"
-                                aria-label="Download PDF" title="Download PDF">
+                                :aria-label="t('guide.download_pdf')" :title="t('guide.download_pdf')">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                                     aria-hidden="true">
@@ -250,7 +179,7 @@
                             <div class="mb-2">
                                 <span v-for="tag in modal_data.development_area" :key="tag"
                                     class="badge rounded-pill me-2 mb-1 modal-badge" :style="getPillStyle(tag)">
-                                    {{ tag }}
+                                    {{ upperLabel('competency', tag) }}
                                 </span>
                             </div>
                             <h2 class="modal-title mb-2">
@@ -258,13 +187,13 @@
                             </h2>
                             <div v-if="modal_data.tags && modal_data.tags.length" class="mb-4">
                                 <span v-for="tag in modal_data.tags" :key="tag" class="modal-context-tag">
-                                    {{ tag }}
+                                    {{ label('crisis_stage', tag) }}
                                 </span>
                             </div>
 
                             <!-- Overview -->
                             <div class="modal-section">
-                                <div class="modal-section-label">Overview</div>
+                                <div class="modal-section-label">{{ t('guide.overview') }}</div>
                                 <p class="text-dark"
                                     style="font-size: 1.05rem; line-height: 1.75; white-space: pre-line;">
                                     {{ modal_data.overview }}
@@ -273,7 +202,7 @@
 
                             <!-- Guidelines: grouped under the sub-headings used in the source document -->
                             <div v-if="modal_data.guidelines && modal_data.guidelines.length" class="modal-section">
-                                <div class="modal-section-label">Guidelines</div>
+                                <div class="modal-section-label">{{ t('guide.guidelines') }}</div>
                                 <div v-for="(group, gi) in modal_data.guidelines" :key="gi"
                                     class="modal-list-group">
                                     <p v-if="group.heading" class="modal-list-heading">{{ group.heading }}</p>
@@ -288,7 +217,7 @@
                             <!-- Cooperation Guidance -->
                             <div v-if="modal_data.cooperation_guidance && modal_data.cooperation_guidance.length"
                                 class="modal-section">
-                                <div class="modal-section-label">Cooperation Guidance</div>
+                                <div class="modal-section-label">{{ t('guide.cooperation_guidance') }}</div>
                                 <ul class="modal-list">
                                     <li v-for="tip in modal_data.cooperation_guidance" :key="tip">
                                         {{ tip }}
@@ -298,18 +227,14 @@
 
                             <!-- Case Example: holding place until project partners supply one -->
                             <div v-if="!hasCaseExample(modal_data.case_example)" class="modal-case-card is-pending">
-                                <div class="modal-section-label" style="color: #5a7d6a;">Case Example</div>
-                                <p class="modal-case-pending-lead">Coming soon</p>
-                                <p class="modal-case-pending-text">
-                                    We are gathering real examples from SURE project partners for this
-                                    recommendation. Has your organisation put this into practice? We would like to
-                                    hear about it.
-                                </p>
+                                <div class="modal-section-label" style="color: #5a7d6a;">{{ t('guide.case_example') }}</div>
+                                <p class="modal-case-pending-lead">{{ t('guide.case_pending_lead') }}</p>
+                                <p class="modal-case-pending-text">{{ t('guide.case_pending_text') }}</p>
                             </div>
 
                             <!-- Case Example -->
                             <div v-else class="modal-case-card">
-                                <div class="modal-section-label" style="color: #5a7d6a;">Case Example</div>
+                                <div class="modal-section-label" style="color: #5a7d6a;">{{ t('guide.case_example') }}</div>
                                 <p v-if="modal_data.case_example.organization" class="fw-semibold mb-1"
                                     style="color: #4a6358;">
                                     {{ modal_data.case_example.organization }}
@@ -342,7 +267,7 @@
                             <!-- Sources & Resources -->
                             <div v-if="modal_data.sources_and_resources && modal_data.sources_and_resources.length"
                                 class="modal-section">
-                                <div class="modal-section-label">Sources & Resources</div>
+                                <div class="modal-section-label">{{ t('guide.sources') }}</div>
                                 <ul class="modal-links">
                                     <li v-for="tip in modal_data.sources_and_resources" :key="tip.title">
                                         <a v-if="tip.url" class="modal-source-link" :href="tip.url"
@@ -366,7 +291,7 @@
 
                         <div class="modal-footer border-0 px-4 px-md-5 pb-4 pt-0 gap-2 flex-nowrap">
                             <button type="button" class="btn modal-close-footer flex-fill"
-                                data-bs-dismiss="modal">Close</button>
+                                data-bs-dismiss="modal">{{ t('guide.close') }}</button>
                             <button type="button" class="btn modal-download-btn flex-fill"
                                 @click="downloadActionPDF(modal_data)">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -376,7 +301,7 @@
                                     <path d="M7 10l5 5 5-5"></path>
                                     <path d="M5 21h14"></path>
                                 </svg>
-                                Download PDF
+                                {{ t('guide.download_pdf') }}
                             </button>
                         </div>
                     </div>
@@ -388,8 +313,8 @@
     </div>
     <div class="bg-white mt-5 py-5 d-flex justify-content-center">
         <div class="col-sm-6">
-            <img src="images/EN Co-Funded by the EU_POS.png" alt="ENGSO Logo" height="70vh">
-            <div class="text-small small text-sm text-muted fst-italic py-3">
+            <img src="images/EN Co-Funded by the EU_POS.png" alt="Co-funded by the European Union" data-i18n-alt="common.eu_logo_alt" height="70vh">
+            <div class="text-small small text-sm text-muted fst-italic py-3" data-i18n="common.eu_disclaimer">
                 Funded by the European Union. Views and opinions expressed are however those of the author(s) only and
                 do not necessarily reflect those of the European Union or the European Education and Culture Executive
                 Agency (EACEA). Neither the European Union nor EACEA can be held responsible for them.
@@ -402,7 +327,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <script src="sureGPVUE.js?v=710ddbb"></script>
+    <script src="i18n.js?v=i18n1"></script>
+    <script src="sureGPVUE.js?v=i18n1"></script>
 
     <script type="module" src="sureANIMATIONS.js"></script>
 
