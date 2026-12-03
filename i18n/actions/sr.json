@@ -1,0 +1,701 @@
+{
+  "1": {
+    "title": "Digitalno uključite učesnike",
+    "overview": "Ako članovi kluba ne mogu da koriste uobičajene sportske objekte, verovatno će se osećati odvojeno jedni od drugih i imati ograničen pristup opremi za trening. U takvim situacijama sportski klubovi mogu da koriste digitalne alternative kako bi ostali povezani, aktivni i podržavajući, nudeći prilagođene oblike treninga onlajn.\n\nTreninzi koji se prenose uživo ili su snimljeni dobra su alternativa kojom se članovi održavaju motivisanim i povezanim sa klubom i međusobno. Treneri mogu da osmisle i jednostavne fitnes izazove ili vežbe veština u kojima članovi učestvuju tako što svoje napore digitalno dele ili beleže (npr. deljenjem fotografija, rezultata ili GPS zapisa). To može da donese motivaciju i rutinu celoj grupi.\n\nPored toga, aplikacije za razmenu poruka, društvene mreže i/ili klupske aplikacije pomažu u održavanju redovne komunikacije sa svim članovima i daju osećaj pripadnosti klubu i njegovim vrednostima.\n\nU vreme krize, kada uobičajeno bavljenje sportom nije moguće, digitalni alati omogućavaju klubovima da i dalje promovišu fizičku aktivnost, dobrobit i zajedništvo na fleksibilan i inkluzivan način.",
+    "guidelines": [
+      {
+        "heading": "Obezbedite dostupnost digitalnih alata i upoznatost sa njima",
+        "items": [
+          "Počnite da koristite digitalne komunikacione alate već u redovnim okolnostima, kako bi ih osoblje i učesnici već poznavali kada nastupi kriza.",
+          "Koristite postojeće digitalne alate koji su intuitivni i/ili koje ljudi već poznaju.",
+          "Pobrinite se da alati dobro rade na mobilnom telefonu i da su za učesnike besplatni."
+        ]
+      },
+      {
+        "heading": "Stvorite jasne komunikacione prostore",
+        "items": [
+          "Stvorite jedan ili više digitalnih prostora za svakodnevnu neformalnu komunikaciju, u kojima učesnici mogu lako da dele misli, novosti, fotografije i poruke kako bi se međusobno motivisali i gradili zajednicu.",
+          "Sastanci ili treninzi uživo, npr. putem video-konferencije, mogu se koristiti za zajedničke trenutke i davanje strukture."
+        ]
+      },
+      {
+        "heading": "Postavite odgovarajuća pravila i strukturu",
+        "items": [
+          "Odredite kako učesnici mogu da se uključe putem digitalnih komunikacionih alata, na primer kratkim onlajn vodičem i kodeksom ponašanja.",
+          "Predložite stalne dane ili termine aktivnosti kako biste stvorili strukturu u periodima neizvesnosti."
+        ]
+      },
+      {
+        "heading": "Podstaknite učešće",
+        "items": [
+          "Postavite zabavne izazove u kojima su trud i učešće važniji od rezultata."
+        ]
+      },
+      {
+        "heading": "Pružite podršku i pratite učesnike",
+        "items": [
+          "Odredite osobu u timu koja će osoblju i učesnicima pružati tehničku podršku, kako bi se izbegli frustracija, isključenost ili odustajanje.",
+          "Lično se javite učesnicima koji se ne uključuju."
+        ]
+      },
+      {
+        "heading": "Obezbedite sigurnost",
+        "items": [
+          "Preduzmite mere za zaštitu bezbednosti i privatnosti osoba i njihovih podataka. Na primer, po potrebi koristite alat koji učesnicima ne prikazuje brojeve telefona drugih učesnika. Pobrinite se da linkovi ka video-snimcima nisu javno dostupni."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Pitajte druge sportske klubove i organizacije koje digitalne alate preporučuju.",
+      "Mnogi digitalni alati su besplatni ili nude popuste neprofitnim organizacijama i klubovima, pa se isplati obratiti se pružaocu alata i saznati koje su vam mogućnosti na raspolaganju."
+    ],
+    "case_example": {
+      "location": "Brisel, Belgija",
+      "context": "Minor Ndako Sport je sportski klub iz Brisela u Belgiji koji je digitalnim uključivanjem održao svoju trkačku grupu aktivnom tokom pandemije kovida 19.",
+      "quote": "[Tokom pandemije] više nismo smeli da trčimo u grupi, pa smo pokrenuli izazov od 50 km: svako je trčao sam i pokušao da tokom decembra 2020. pretrči 50 km. Posle svakog trčanja poslao si fotografiju na WhatsApp ili je objavio na Stravi.",
+      "outcome": "Ovaj pristup nam je pomogao da ostanemo motivisani, uključeni i povezani uprkos karantinima i nedostatku aktivnosti uživo.",
+      "key_approaches": [
+        "Koristili smo privatni klub na Stravi kako bi mladi izbeglice u Briselu mogli da vide tuđa trčanja, daju „kudose” i osećaju se povezano tokom pandemije kovida 19.",
+        "Postavljali smo jednostavne izazove kako bismo podstakli redovno učešće i rutinu kada grupni treninzi nisu bili mogući.",
+        "Slavili smo trud, istrajnost i lične prekretnice kako bi motivacija ostala visoka tokom perioda ograničenja i izolacije.",
+        "Delili smo rute, ideje i predložene treninge po Briselu kako bismo jedni druge inspirisali dok smo trčali sami.",
+        "Dogovorili smo virtuelne dane trčanja kako bi učesnici imali osećaj da trče zajedno, čak i kada su razdvojeni."
+      ]
+    },
+    "source_titles": [
+      "„Best Practices for Hosting Workouts Over Zoom” (maj 2020, na engleskom)",
+      "Saznajte kako da osnujete klub na Stravi",
+      "Koristite Google Health (Android) za praćenje aktivnosti na telefonu",
+      "Koristite Apple Fitness (iOS) za praćenje aktivnosti na telefonu",
+      "Kada sportski objekti više nisu dostupni, koristite javne prostore da pokrenete svoju zajednicu: vodič Placemaking Move Game",
+      "Move Game",
+      "Veb-sajt kluba Minor Ndako Sport"
+    ]
+  },
+  "2": {
+    "title": "Obučite trenere o mentalnoj dobrobiti",
+    "overview": "Spoljne krize mogu znatno da utiču na mentalno zdravlje sportista. Oni se mogu suočiti sa poremećenom svakodnevicom, izolacijom, fizičkom opasnošću, finansijskim stresom, gubitkom stabilnosti ili traumom. Zbog toga neki mogu da prestanu da se bave sportom.\n\nDa bi se to sprečilo i da bi sport ostao pozitivan prostor za mentalnu dobrobit, trenerima je potrebna stalna obuka kako bi mogli da odgovore na promenljive izazove mentalnog zdravlja. Svojim stavovima i metodama treninga oni imaju ključnu ulogu u tome da učesnici imaju koristi od sporta u podržavajućem okruženju.",
+    "guidelines": [
+      {
+        "heading": "Prihvatite podržavajuće trenerske prakse",
+        "items": [
+          "Promovišite zdrav pristup sportu, usmeren na uživanje, dobrobit i sposobnosti, a ne na pritisak rezultata ili izgled tela kao jedine i glavne pokretače.",
+          "Izgradite poverenje sa sportistima i stvorite bezbedno timsko okruženje u kome se učesnici osećaju podržano, između ostalog i kroz vršnjačku podršku."
+        ]
+      },
+      {
+        "heading": "Obezbedite trenerima pozitivno radno okruženje sa podrškom, prilikama za učenje i zdravom ravnotežom između posla i privatnog života",
+        "items": [
+          "Organizujte redovnu obuku kako bi treneri mogli da odgovore na promenljive izazove.",
+          "Pobrinite se da treneri mogu da dobiju podršku za mentalno zdravlje, u okviru organizacije ili preko spoljnih kontakata."
+        ]
+      },
+      {
+        "heading": "Po potrebi uključite spoljne stručnjake za profesionalnu pomoć",
+        "items": [
+          "Dajte trenerima resurse i strukturu kako bi ostali u okviru svojih odgovornosti i po potrebi potražili spoljnu pomoć za sportiste."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Povežite se sa pružaocima obuka o mentalnom zdravlju ili kurseva prve pomoći za mentalno zdravlje za trenere i osoblje i proverite koje obuke preporučuju i mogu da ponude.",
+      "Pronađite i kontaktirajte lokalne službe ili udruženja za mentalno zdravlje koja mogu da savetuju ili po potrebi preuzmu podršku pojedincu.",
+      "Organizujte obuku trenera zajedno sa drugim klubovima u svom kraju kako biste smanjili troškove i omogućili više termina."
+    ],
+    "source_titles": [
+      "Vodič za primenu za trenere koji promovišu zdravlje (HPSCOACH-EDU)",
+      "Razmislite o pitanjima iz ovog naučnog članka kako biste sami procenili svoje trenutne prakse u oblasti mentalnog zdravlja i dobrobiti",
+      "Preporuke za obuku trenera i upravljanje klubovima u korist mentalne dobrobiti (SPIRIT)",
+      "Priručnik evaluiranih programa obuke za pravednije treniranje u Evropi (FAIRER COACHING)",
+      "Primeri dobre prakse iz Evrope u promociji mentalnog zdravlja adolescenata kroz fizičku aktivnost (HOORAY)",
+      "Mapa primera dobre prakse u Evropi koji promovišu mentalnu dobrobit u sportskim klubovima (SPIRIT)",
+      "Završite ovaj onlajn kurs o mentalnom zdravlju i dobrobiti u sportu (SPIRIT)",
+      "Edukativni paket – materijal za trenere (FAIRER COACHING)",
+      "Onlajn kurs o mentalnoj dobrobiti i uključivanju sportista u rekreativni sport (SPIRIT)",
+      "Upotrebite „Šaku mentalnog zdravlja” da biste razmišljali i razgovarali o svakodnevnim izborima i njihovom uticaju na mentalno zdravlje",
+      "Studija o vezama između sporta, fizičke aktivnosti i mentalnog zdravlja (HOORAY)",
+      "Glasovi mladih: kako adolescenti doživljavaju fizičke aktivnosti koje podržavaju mentalno zdravlje (HOORAY)"
+    ]
+  },
+  "3": {
+    "title": "Ulažite u kapacitete volontera",
+    "overview": "Spoljne krize mogu dovesti do odlaska volontera zbog promenjenih prioriteta, stresa, nedostatka resursa, neizvesnosti ili zabrinutosti za zdravlje i bezbednost. To remeti rad i dovodi do gubitka ključnih veština i veza sa zajednicom, što slabi sposobnost organizacije da efikasno funkcioniše.\n\nUlaganje u kapacitete volontera – kroz obuku, priznanje i podršku – podstiče angažovanje i osećaj pripadnosti. To pomaže klubovima da zadrže i privuku volontere i obezbeđuje stabilnost i otpornost potrebne za prolazak kroz krize i dugoročan rast.",
+    "guidelines": [
+      {
+        "heading": "Angažovanje volontera – razvoj kompetencija",
+        "items": [
+          "Podržite volontere u razvoju veština korisnih i u klubu i van njega.",
+          "Redovno procenjujte veštine volontera kako biste uočili nedostatke u znanju ili veštinama.",
+          "Nudite dostupne prilike za učenje, kao što su radionice, vebinari, onlajn materijali i praktične sesije.",
+          "Olakšajte pristup formalnim kvalifikacijama, kao što su trenerske ili sudijske licence.",
+          "Podstičite vršnjačko učenje stvaranjem prilika u kojima volonteri dele svoje znanje i iskustvo."
+        ]
+      },
+      {
+        "heading": "Angažovanje volontera – iskazivanje zahvalnosti",
+        "items": [
+          "Redovno zahvaljujte volonterima na njihovom vremenu i doprinosu.",
+          "Javno odajte priznanje volonterima na događajima, društvenim mrežama ili malim nagradama.",
+          "Formalizujte uloge nazivima funkcija i opisima zadataka."
+        ]
+      },
+      {
+        "heading": "Angažovanje volontera – podrška uključenosti",
+        "items": [
+          "Nudite fleksibilne mogućnosti volontiranja, uključujući kratkoročne, dugoročne uloge i uloge na daljinu.",
+          "Prilagodite zadatke dostupnosti i mogućnostima volontera.",
+          "Podržite dobrobit volontera tako što ćete obraćati pažnju na stres, vremenska ograničenja i krizne situacije.",
+          "Uključite volontere u procese odlučivanja o aktivnostima kluba."
+        ]
+      },
+      {
+        "heading": "Upravljanje ulogama – strukturiranje odgovornosti",
+        "items": [
+          "Izradite jasne i jednostavne opise uloga kako bi svaki volonter razumeo svoje zadatke i odgovornosti.",
+          "Uspostavite strukturisan proces uvođenja koji uključuje dobrodošlicu novim volonterima, jednostavne vodiče ili kontrolne liste i dodelu mentora ili osobe za podršku."
+        ]
+      },
+      {
+        "heading": "Upravljanje ulogama – obezbeđivanje stabilnosti",
+        "items": [
+          "Unapred odredite i pripremite zamene za ključne uloge.",
+          "Organizujte prilike za praćenje rada kako bi novi volonteri učili od iskusnih članova.",
+          "Obezbedite pravilnu primopredaju zadataka i odgovornosti kada volonteri napuštaju svoju ulogu."
+        ]
+      },
+      {
+        "heading": "Upravljanje ulogama – upravljanje informacijama",
+        "items": [
+          "Centralizujte sve ključne informacije u zajedničkim digitalnim alatima.",
+          "Na primer, čuvajte bitna dokumenta kao što su vodiči, zapisnici sa sastanaka, odluke, liste kontakata i kalendari.",
+          "Dokumentujte važne procese kako bi drugi mogli lako da nastave zadatke.",
+          "Koristite jednostavne i jasne formate kako bi sve informacije bile lako razumljive i upotrebljive."
+        ]
+      },
+      {
+        "heading": "Komunikacija i klupska kultura – jasno deljenje informacija",
+        "items": [
+          "Jasno komunicirajte misiju, vrednosti i prioritete organizacije putem jednostavnih dokumenata i redovnih novosti.",
+          "Održavajte redovnu komunikaciju kratkim sastancima, imejlovima, biltenima ili društvenim mrežama."
+        ]
+      },
+      {
+        "heading": "Komunikacija i klupska kultura – izgradnja pozitivnog okruženja",
+        "items": [
+          "Stvorite prilike za otvoren razgovor i aktivno prikupljajte povratne informacije od volontera.",
+          "Koristite povratne informacije za unapređenje klupskih praksi i odlučivanja.",
+          "Organizujte društvene i neformalne aktivnosti kako biste ojačali odnose između članova i volontera.",
+          "Promovišite otvoreno i inkluzivno okruženje za sve učesnike."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Povežite se sa relevantnim lokalnim pružaocima obuka koji mogu da podrže razvoj veština vašeg osoblja i volontera.",
+      "Informišite se o lokalnim mrežama i platformama za privlačenje novih volontera (npr. univerzitetske mreže, mreže opština).",
+      "Organizujte obuke zajedno sa drugim klubovima u svom kraju kako biste smanjili troškove i omogućili više termina.",
+      "Gradite partnerstva sa školama, opštinama ili lokalnim organizacijama kako biste podržali privlačenje i angažovanje volontera."
+    ],
+    "source_titles": [
+      "Digitalna igra o multiplikativnom efektu sporta i inkluziji (iSPORT)",
+      "Onlajn kurs o tome kako da povećate učešće žena u vašoj organizaciji rekreativnog sporta (GAP WOMEN)",
+      "Mapa ženskih sportskih festivala i događaja u Evropi, za povezivanje i razmenu dobre prakse među organizatorima (REWSE)",
+      "Edukativni kurs o učešću mladih u sportskoj politici EU (EUYOUSPORT)",
+      "Evropski etički kodeks za menadžere sportskih volontera (UVMIS)",
+      "Preporuke za inkluzivne sportske događaje (iSPORT)",
+      "Paket alata za jačanje veština i pripremljenosti organizatorki ženskih sportskih događaja (REWSE)",
+      "Interaktivni paket alata „Gender Equality in Coaching” (SCORE)",
+      "Vodič za volontiranje na sportskim događajima (UVMIS)",
+      "Vodič o sportskom volontiranju, solidarnosti i evropskim vrednostima (UVMIS)",
+      "Vodič o ulozi menadžera sportskih volontera u podsticanju kulturno osetljivog i inkluzivnog bavljenja sportom (UVMIS)",
+      "Vodič za sprovođenje radionica o unapređenju jednakosti u sportu u Evropi (EQUIP)",
+      "Pregled najboljih politika i praksi za unapređenje jednakosti u sportu u Evropi (EQUIP)",
+      "Priručnik za razvoj kompetencija za delovanje kao multiplikator obrazovanja za ljudska prava kroz sport",
+      "Studija o učešću žena u sportu širom Evrope (Sport4CERV)",
+      "Inovativne ponude u sportu (CHAMP)",
+      "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs."
+    ]
+  },
+  "4": {
+    "title": "Diversifikujte izvore finansiranja",
+    "overview": "Spoljne krize remete izvore finansiranja sportskih klubova smanjenjem prihoda (npr. otkazani događaji, niže članarine) i finansijske podrške (npr. povučena sponzorstva, preraspodeljena javna sredstva), a istovremeno povećavaju troškove (npr. popravke, bezbednosne mere). To stvara dvostruki pritisak: manje prihoda i veće rashode.\n\nDiversifikacija izvora finansiranja može organizaciji da obezbedi veću finansijsku stabilnost u neizvesnim vremenima. Dotacije, partnerstva ili inicijative zajednice omogućavaju klubu da se oslanja na različite prihode ako jedan izvor novca nestane.",
+    "guidelines": [
+      {
+        "heading": "Procenite finansijsko stanje i odredite potrebe",
+        "items": [
+          "Sprovedite finansijsku procenu (interno ili sa spoljnim stručnjakom) kako biste pregledali izvore prihoda, strukturu troškova i finansijske rizike.",
+          "Odredite finansijske potrebe i ciljeve, uz minimalne prihode potrebne za rad i buduće rashode, kako biste postavili ciljeve prikupljanja sredstava.",
+          "Procenite pravni oblik svoje organizacije kako biste utvrdili mogućnosti prihoda dostupne u vašem regionu, zemlji ili na nacionalnom i evropskom nivou."
+        ]
+      },
+      {
+        "heading": "Koristite alate za organizaciju i optimizaciju finansijske strategije",
+        "items": [
+          "Koristite postojeće poslovne modele za mapiranje sadašnjih i mogućih izvora prihoda.",
+          "Uspostavite jasna pravila za ograničenja potrošnje, postupke odobravanja i mehanizme odgovornosti."
+        ]
+      },
+      {
+        "heading": "Pripremite se rezervnim fondom",
+        "items": [
+          "Izgradite i održavajte rezervni fond kako biste bili spremni na neočekivane finansijske manjkove."
+        ]
+      },
+      {
+        "heading": "Diversifikujte izvore prihoda",
+        "items": [
+          "Dajte prednost raznovrsnim izvorima prihoda pored članarina, kao što su događaji, sponzorstva, dotacije i izdavanje objekata.",
+          "Proširite partnerstva van svoje uobičajene mreže, npr. sa lokalnim preduzećima za sponzorstva i oglašavanje (veb-sajt, programi događaja, objekti).",
+          "Iskoristite sve svoje resurse u punoj meri, na primer izdavanjem prostora tokom svojih aktivnosti ili nuđenjem usluga spoljnim korisnicima tokom događaja ili posebnih aktivnosti."
+        ]
+      },
+      {
+        "heading": "Ojačajte finansijsku stručnost svog tima",
+        "items": [
+          "Obučite ili angažujte volontere/zaposlene sa finansijskom stručnošću kako biste ojačali nadzor i odlučivanje."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Sarađujte sa stručnjacima za finansije ili razvoj poslovanja na finansijskoj proceni i razvoju alternativnih izvora prihoda.",
+      "Privucite nove partnere i izgradite poverenje članova, sponzora i zainteresovanih strana transparentnošću i odgovornošću, kao i spoljnom komunikacijom, poput javnih kampanja ili godišnjeg izveštaja o radu.",
+      "Sarađujte sa drugim sektorima van sporta."
+    ],
+    "source_titles": [
+      "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
+      "Šablon za Business Model Canvas",
+      "Video-uputstvo za Business Model Canvas",
+      "Pregled mogućnosti finansiranja u EU i partnerskim zemljama za uključivanje novopridošlih migranata u lokalne sportske klubove (INAMOS)"
+    ]
+  },
+  "5": {
+    "title": "Koristite digitalne komunikacione alate",
+    "overview": "Spoljna kriza može da prekine aktivnosti uživo, a time i svakodnevnu komunikaciju u klubu. Razvoj otpornih komunikacionih praksi ključan je kako bi sportski klubovi efikasno prošli kroz krize, čak i kada aktivnosti miruju. Digitalni komunikacioni kanali vam omogućavaju da zadržite članstvo i zajednicu. Tako se redovne aktivnosti, kada situacija to dozvoli, mogu što pre vratiti, bez gubitka osoblja, volontera ili članova usput.\n\nMnogi klubovi već koriste digitalne alate za svakodnevnu koordinaciju osoblja, volontera i članova, a upravo ti alati mogu postati nezamenljivi u vreme poremećaja.\n\nDa bi ojačali internu komunikaciju, klubovi bi trebalo da uspostave jednostavne i dosledne kanale za deljenje informacija, umirivanje zajednice i slušanje članova.",
+    "guidelines": [
+      {
+        "heading": "Izaberite prave alate – pre nego što kriza nastupi",
+        "items": [
+          "Uskladite alat sa svrhom: neformalna obaveštenja (WhatsApp, Messenger, Slack, Teams), formalna komunikacija (imejl, bilteni, objave za zajednicu) i zajedničko planiranje (Notion, Asana, Obsidian, intranet).",
+          "Uključite dvosmerne kanale – ankete, obrasce za povratne informacije, otvorene prostore za diskusiju – kako bi članovi i volonteri mogli da iznesu zabrinutosti i osećaju se uključenim.",
+          "Dajte prednost dostupnosti: prilagođeno mobilnom telefonu, besplatno, dostupno na lokalnom jeziku i bezbedno za podatke učesnika.",
+          "Uvedite ove alate u redovnim okolnostima, koristeći platforme koje ljudi već poznaju, kako bi se svi dobro snalazili sa njima mnogo pre nego što nastupi kriza."
+        ]
+      },
+      {
+        "heading": "Dodelite jasne uloge",
+        "items": [
+          "Odredite jednu osobu ili tim odgovoran za zvaničnu komunikaciju i pojasnite ko upravlja kojim kanalom kako biste izbegli zabunu.",
+          "Osnujte manje neformalne grupe (volonteri, treneri, roditelji, pojedine ekipe) za ciljana obaveštenja."
+        ]
+      },
+      {
+        "heading": "Izgradite veštine za njihovu dobru upotrebu",
+        "items": [
+          "Organizujte kratke, praktične obuke o aplikacijama za poruke, deljenim folderima i alatima za planiranje – najbolje funkcionišu demonstracije kolega povezane sa svakodnevnim zadacima.",
+          "Pomozite osoblju da piše jasna obaveštenja prilagođena publici, koristeći jednostavne šablone za ujednačen ton.",
+          "Nastavite da jačate kapacitete tokom vremena: vršnjačka podrška, obnavljanje znanja i uputstva za višekratnu upotrebu učvršćuju te veštine kako bi komunikacija izdržala i pod pritiskom."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Pitajte druge sportske klubove i organizacije koje digitalne alate preporučuju.",
+      "Mnogi digitalni alati su besplatni ili nude popuste neprofitnim organizacijama i klubovima, pa se isplati obratiti se pružaocu alata i saznati koje su vam mogućnosti na raspolaganju."
+    ],
+    "source_titles": [
+      "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
+      "Šta su WhatsApp zajednice? Upotreba, podešavanje i grupe"
+    ]
+  },
+  "6": {
+    "title": "Izgradite strategiju",
+    "overview": "Spoljne krize mogu da poremete rad, opterete resurse i stvore neizvesnost, što sportskim organizacijama otežava prilagođavanje, inovacije i zadržavanje osoblja i volontera.\n\nStrateško planiranje pruža čvrste temelje za suočavanje sa tim izazovima: jača osećaj pripadnosti, usklađuje svakodnevni rad sa dugoročnim ciljevima i vrednostima organizacije i osnažuje timove kada su ljudski, finansijski ili materijalni kapaciteti ograničeni. Ugrađivanje otpornosti u strategiju omogućava organizacijama ne samo da prežive neizvesna vremena već i da u njima napreduju.",
+    "guidelines": [
+      {
+        "heading": "Odredite jasan strateški pravac zasnovan na analizi i redovno ga preispitujte",
+        "items": [
+          "Jasno izrazite viziju, misiju i dugoročne ciljeve koji usmeravaju razvoj kluba.",
+          "Zajedno sa osobljem i volonterima odredite konkretne ciljeve i povremeno ih preispitujte.",
+          "Sprovedite analizu snaga, slabosti, prilika i pretnji (SWOT analizu) koja obuhvata unutrašnje i spoljne faktore, kao osnovu za odluke.",
+          "U krizi zajedno sa timom ponovo definišite osnovnu svrhu i postavite strategiju za nastavak ostvarivanja ciljeva organizacije."
+        ]
+      },
+      {
+        "heading": "Ugradite inkluzivno i strukturisano strateško planiranje u procese organizacije",
+        "items": [
+          "Odvojite posebno vreme i odgovornost za strateško planiranje, odvojeno od svakodnevnog poslovanja.",
+          "Uključite strateško planiranje u postojeće strukture – sastanke osoblja, događaje, konsultacije sa zainteresovanim stranama.",
+          "Uključite ključne zainteresovane strane (osoblje, volontere, trenere, članove, roditelje, partnere iz zajednice) tokom celog procesa.",
+          "Postavite ciljeve uključivanja koji jačaju osećaj vlasništva, usklađenost i zajedničku posvećenost."
+        ]
+      },
+      {
+        "heading": "Pretočite inovativno planiranje u sprovodive planove",
+        "items": [
+          "Podstičite kreativno i fleksibilno razmišljanje tokom planiranja.",
+          "Za to koristite neformalne metode – simulacije, brejnstorming, timske aktivnosti.",
+          "Istražite nove programe, partnerstva i modele rada.",
+          "Pretočite strateške ciljeve u SMART akcione planove, odnosno konkretne, merljive, ostvarive, relevantne i vremenski određene aktivnosti."
+        ]
+      },
+      {
+        "heading": "Obezbedite efikasnu primenu i prilagođavanje jačanjem kapaciteta, praćenjem i komunikacijom",
+        "items": [
+          "Jačajte liderske i upravljačke veštine kroz obuku i vršnjačko učenje sa drugim organizacijama.",
+          "Ugradite praćenje i evaluaciju – ključne pokazatelje uspešnosti, redovne preglede – u procese upravljanja.",
+          "Jasno i dosledno predstavite strateški plan svim zainteresovanim stranama.",
+          "Odrazite vrednosti i ciljeve organizacije u spoljnoj komunikaciji, na primer prikazivanjem uključivanja ranjivih grupa."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Spoljni moderatori mogu biti dragoceni jer pomažu da se svim glasovima i idejama da pravedna težina. Iskoristite to kao priliku da pozovete lokalnu organizaciju, preduzeće ili konsultanta koji može da podrži izradu strategije, ali i da organizaciju drži odgovornom za sprovođenje planova.",
+      "Možda postoje zvanične savetodavne organizacije za poslovno ili sportsko upravljanje koje takvu podršku nude besplatno.",
+      "Kada su misija i ciljevi organizacije jasni, dobro razmislite ko joj može pomoći da ih ostvari."
+    ],
+    "source_titles": [
+      "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
+      "Preuzmite i popunite okvir za strateško usmeravanje kako biste odlučili kuda želite da stignete i kako",
+      "Alat za procenu troškova održivosti (projekat Sustainable Sport Management)",
+      "Alat za procenu troškova održivosti – prateći vodič",
+      "Nacionalni alat za proveru sportskih klubova koji promovišu zdravlje, za nacionalne sportske saveze (HPS Coach-EDU)",
+      "Paket alata „Mind the Gap / Mend the Gap” za razmišljanje o tome kako se promene dešavaju u vašem klubu (CHANGE)",
+      "Okvir za samoprocenu o mentalnom zdravlju i fizičkoj aktivnosti za zdravlje sa tinejdžerima (HOORAY)",
+      "Izveštaj sa praktičnim preporukama za uključivanje novopridošlih migranata u lokalne sportske klubove (INAMOS)",
+      "Vebinar „Keeping girls in sport” (GAP WOMEN)",
+      "Smernice za inkluzivne, održive i otvorene nacionalne sportske saveze (HPS Coach-EDU)",
+      "Preporuke klubovima o mentalnoj dobrobiti i inkluziji u rekreativnom sportu (SPIRIT)",
+      "Vodič o mentalnom zdravlju za sportske klubove (HOORAY)",
+      "Vodič za izradu akcionog plana za jednakost (EQUIP)",
+      "Smernice za inkluziju na nivou lokalnog sporta (COMEin)",
+      "Infografike za ravnopravne, pristupačne i održive sportske događaje (REWSE)",
+      "Vodič za volontiranje na sportskim događajima (UVMIS)",
+      "Smernice za inkluzivne događaje (Sport4CERV)",
+      "Evropski etički kodeks za menadžere sportskih volontera (UVMIS)",
+      "Izveštaj o inovativnim ponudama u sportu i van tradicionalnog sporta (CHAMP)",
+      "Održive smernice za promovisanje vrednosti u sportu (SPORT AS A VALUE)",
+      "Smernice koje podstiču mlade da poštuju i štite životnu sredinu dok su aktivni u prirodi (Dare2Move4Nature)",
+      "Onlajn kurs o tome kako da povećate učešće žena u vašoj organizaciji rekreativnog sporta (GAP WOMEN)",
+      "Onlajn kurs o strategiji inovacija (CHAMP)"
+    ]
+  },
+  "7": {
+    "title": "Gradite odnose u zajednici",
+    "overview": "Mreža u zajednici postaje ključan izvor podrške kada nastupi kriza, pa se klubovima rekreativnog sporta preporučuje da grade i održavaju kombinaciju formalnih i neformalnih spoljnih odnosa. Snažne veze, negovane mnogo pre poremećaja, daju klubovima nekoga kome mogu da se obrate za hitnu pomoć, brže deljenje informacija i kontinuitet kada uobičajeni kanali zakažu.\n\nLične veze u zajednici ključne su za uspostavljanje partnerstava sa sponzorima, upravljačima objekata i drugim lokalnim akterima – odnosi treba da budu aktivni, obostrano korisni i pouzdani kako bi se obezbedila dugoročna saradnja.\n\nKlubovi moraju da sarađuju i sa birokratskijim partnerima, kao što su lokalna samouprava, mediji ili regionalne sportske organizacije. Razumevanje i ispunjavanje njihovih zahteva ključno je za održavanje podrške i pristup resursima.",
+    "guidelines": [
+      {
+        "heading": "Prepoznajte, analizirajte i diversifikujte partnerstva",
+        "items": [
+          "Mapirajte moguće spoljne partnere (sponzore, upravljače objekata, lokalnu samoupravu, medije, lokalne sportske organizacije, finansijere).",
+          "Analizirajte koristi, zajednički cilj i ono što vaš klub može da ponudi zauzvrat.",
+          "Omogućite raznovrsna partnerstva, odnosno uključite i neformalne kontakte u zajednici i formalne odnose sa organizacijama.",
+          "Pobrinite se da odnosi budu uravnoteženi, odnosno izbegavajte preveliku zavisnost od jednog partnera i obezbedite da obe strane imaju koristi od odnosa."
+        ]
+      },
+      {
+        "heading": "Gradite poverenje",
+        "items": [
+          "Iskoristite lične veze za pokretanje partnerstava i izgradnju poverenja.",
+          "Razvijajte dugotrajna partnerstva prepoznavanjem zajedničkih vrednosti i strateških ciljeva.",
+          "Pozovite partnere da posete, pogledaju ili iskuse rad koji obavljate."
+        ]
+      },
+      {
+        "heading": "Dokumentujte, uključujte i procenjujte",
+        "items": [
+          "Dokumentujte ključne kontakte, dogovore i procese kako biste sačuvali institucionalno znanje u slučaju promena u osoblju.",
+          "Održavajte angažovanje redovnom komunikacijom, novostima i zajedničkim aktivnostima.",
+          "Redovno pratite i procenjujte partnerstva (npr. godišnji izveštaji ili sastanci) i prilagođavajte strategije kako biste odnose što bolje iskoristili."
+        ]
+      },
+      {
+        "heading": "Jačajte veštine i primenjujte strategije",
+        "items": [
+          "Obučite rukovodstvo kluba i/ili volontere u upravljanju partnerstvima i pregovaračkim veštinama.",
+          "Planirajte kako ćete upravljati partnerstvima sa javnim telima kako biste efikasno pristupili finansiranju i resursima.",
+          "Koristite praktične strategije, kao što je traženje malih usluga radi stvaranja dobre volje, a izbegavajte direktne finansijske zahteve."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Pronađite mreže i događaje na kojima možete da predstavite svoju organizaciju, upoznate druge rukovodioce, ali i iznesete svoje trenutne potrebe za partnerstvom.",
+      "Pozovite članove kluba da iskoriste svoju mrežu i lične veze kako bi vas podržali."
+    ],
+    "source_titles": [
+      "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
+      "Saznajte više o efektu Bendžamina Frenklina, psihološkom fenomenu u kome nam neko postaje draži nakon što mu učinimo uslugu",
+      "Onlajn kurs o tome kako da povećate učešće žena u vašoj organizaciji rekreativnog sporta (GAP WOMEN)",
+      "Inovativne ponude van tradicionalnog sporta (CHAMP)",
+      "Smernice za inkluzivne događaje (Sport4CERV)"
+    ]
+  },
+  "8": {
+    "title": "Usmerite se na roditelje kako biste dosegnuli socioekonomski ranjivu decu",
+    "overview": "Uključivanje roditelja u napore za veću dostupnost sporta ključno je jer ekonomske teškoće u krizama dovode do manjih izdataka za aktivnosti dece, što nesrazmerno pogađa porodice sa niskim prihodima i produbljuje nejednakosti u zdravlju. Klubovi moraju biti proaktivni jer se ne osećaju svi roditelji slobodno da zatraže podršku. Određivanje posebne kontakt-osobe u lokalnom sportskom klubu može pomoći roditeljima da se snađu u mogućnostima finansiranja, prate napredak i smanji odustajanje tokom postupka upućivanja.\n\nKlubovi bi trebalo da aktivno sarađuju sa organizacijama koje pružaju finansijsku pomoć kako bi pojednostavili upućivanje i učinili podršku porodicama efikasnijom i jednostavnijom za korišćenje.",
+    "guidelines": [
+      {
+        "heading": "Smanjite prepreke za ulazak",
+        "items": [
+          "Uključite finansijsku podršku u planiranje, na primer niže članarine za porodice sa niskim prihodima.",
+          "Usmerite podršku na organizovanje učešća dece u sportu, a ne na druge izazove sa kojima se roditelji ili porodice mogu suočavati – prikupljanje širih informacija može izazvati nepoverenje prema institucijama.",
+          "Rešite skrivene troškove poput prevoza i opreme rešenjima kao što su zajednički prevoz, javni prevoz ili besplatna, polovna ili iznajmljena oprema."
+        ]
+      },
+      {
+        "heading": "Učinite podršku lako dostupnom",
+        "items": [
+          "Delite pristupačne materijale (letke, onlajn sadržaje) na mestima koja roditelji redovno posećuju – u školama, društvenim centrima, zdravstvenim ustanovama.",
+          "Uspostavite jednostavne puteve upućivanja između klubova i spoljnih organizacija za podršku kako biste smanjili kašnjenja, birokratiju i zabunu.",
+          "Odredite posebnu kontakt-osobu koja će roditelje voditi kroz postupke finansijske podrške."
+        ]
+      },
+      {
+        "heading": "Gradite poverenje i smanjite stigmu",
+        "items": [
+          "Obučite osoblje i volontere da pružaju podržavajuće savetovanje bez osuđivanja, koje smanjuje rizik od stida ili nepoverenja kod roditelja.",
+          "Pokrenite komunikacione kampanje koje normalizuju finansijske prepreke i ističu da je traženje podrške uobičajeno i prihvatljivo."
+        ]
+      },
+      {
+        "heading": "Pratite rezultate",
+        "items": [
+          "Pratite rezultate učešća (npr. poređenjem početnih zahteva porodica sa stvarnim učešćem) kako biste obezbedili da intervencije smanjuju odustajanje i povećavaju uključenost ranjivih grupa."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Uspostavite formalna partnerstva ili saradnju sa organizacijama koje pružaju finansijsku pomoć kako biste svojim članovima olakšali pristup sredstvima. Takva saradnja može uključivati događaje za podizanje svesti, informativne dane ili izradu materijala o postojećim programima podrške.",
+      "Blisko sarađujte sa školama na upućivanju dece ili porodica koje bi mogle imati poteškoća sa pristupom."
+    ],
+    "case_example": {
+      "location": "Pavijon-su-Boa, Francuska",
+      "context": "Udruženje LWK osnovalo je fudbalsku ekipu majki u mestu Pavijon-su-Boa u Francuskoj. Tako je dosegnulo majke dece koja su već bila u klubu i otvorilo put u sport celoj porodici."
+    },
+    "source_titles": [
+      "Pogledajte fudbalsku ekipu majki kluba LWK u akciji",
+      "Building Resilience and Equity: A Synthesis of Evidence for Crisis Management in Grassroots Sport (sinteza dokaza o upravljanju krizama u rekreativnom sportu)",
+      "van Leeuwen, L., Ruiter, A., Visser, K., Lesscher, H. M. B., & Jonker, M. (2023). Acquiring Financial Support for Children’s Sports Participation: Co-Creating a Socially Safe Environment for Parents from Low-Income Families."
+    ]
+  },
+  "9": {
+    "title": "Organizujte promišljene aktivnosti za izbeglice",
+    "overview": "Kada kriza primora ljude da napuste svoje domove i zemlju, gostoljubivi sportski klubovi mogu da im ponude put ka oporavku. Organizacije rekreativnog sporta trebalo bi da pružaju besplatne, kulturno osetljive usluge zasnovane na razumevanju traume kako bi uklonile finansijske i društvene prepreke za marginalizovane i raseljene zajednice.\n\nProgrami bi trebalo da se osmišljavaju zajedničkim kreiranjem zasnovanim na iskustvu ciljnih učesnika, uz pažnju na kulturnu i emocionalnu bezbednost, povezanost sa zajednicom, pristupačnost, fizičku pismenost i podršku u osnovnim potrebama.\n\nStvaranje fizičkih prostora koji podstiču kulturnu i emocionalnu bezbednost – uključujući prevodioce, mogućnosti privatnosti i usluge za osnovne potrebe – može povećati učešće.",
+    "guidelines": [
+      {
+        "heading": "Pružajte kulturno osetljivu podršku zasnovanu na razumevanju traume",
+        "items": [
+          "Upoznajte kulturu, potrebe, strahove i iskustva zajednice ili zajednica koje želite da uključite.",
+          "Prilagodite postojeće aktivnosti kako bi bile bezbedne za osobe sa traumatskim iskustvima.",
+          "Obučite osoblje i volontere o interkulturalnim kompetencijama kako bi razumeli kulturu ciljne grupe, uključujući rodno uslovljena pravila.",
+          "Održavajte fizičke prostore koji podstiču kulturnu i emocionalnu bezbednost, uključujući usluge prevođenja i neobavezne elemente privatnosti (npr. zavese, prostorije za molitvu)."
+        ]
+      },
+      {
+        "heading": "Obezbedite pristupačnost",
+        "items": [
+          "Uzmite u obzir blizinu i pristupačnost objekata. Na primer, sprovodite aktivnosti tamo gde učesnici žive ili organizujte prevoz.",
+          "Obučite i podržite trenere u prilagođavanju treninga i komunikacije jezičkim barijerama. Prevedite ključna dokumenta ili obaveštenja."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Uključite zajednicu u osmišljavanje. Zajedno sa ciljnom grupom kreirajte programe i, gde je moguće, uključite porodice i lidere zajednice.",
+      "Odnosi sa organizacijama u zajednici, zdravstvenim službama i organizacijama za izbeglice važni su za poboljšanje puteva upućivanja, pružanje specijalizovane obuke i obezbeđivanje dodatnih resursa poput odeće, prevoza, prevođenja ili čuvanja dece.",
+      "Razmislite o partnerstvu sa drugim neprofitnim ili humanitarnim organizacijama za zajedničke programe koji fizičku aktivnost povezuju sa širim potrebama za podrškom."
+    ],
+    "source_titles": [
+      "Besplatna, kulturno osetljiva usluga fizičke aktivnosti zasnovana na razumevanju traume za osobe u nepovoljnom društvenom položaju u Sidneju, Australija: inicijativa „Addi Moves” (British Journal of Sports Medicine, 2025)",
+      "Saznajte više o radu, metodologiji i materijalima organizacije Centre for Healing and Justice through Sport"
+    ]
+  },
+  "10": {
+    "title": "Stvorite mreže za zagovaranje",
+    "overview": "Sportske organizacije bi trebalo da iskoriste politički kapital za jačanje otpornosti u kriznim periodima, aktivno komunicirajući sa političkim donosiocima odluka i utičući na njih. To je posebno važno jer mnogi klubovi zavise od javnih organa za finansiranje i podršku, a u pregovorima su često u slabijem položaju.\n\nKoordinisane aktivnosti, poput zajedničkih istupa sa drugim sportskim organizacijama, efikasnije su od zagovaranja pojedinačnih interesa. Zajedničkim delovanjem organizacije mogu da ojačaju svoj glas, povećaju pristup resursima i postignu bolje rezultate u kriznim vremenima.",
+    "guidelines": [
+      {
+        "heading": "Izgradite ubedljive argumente",
+        "items": [
+          "Razvijte jasne argumente zasnovane na dokazima, usmerene na uticaj na zajednicu i društvenu vrednost. Uticaj sporta je međusektorski – doprinosi ekonomiji, obrazovanju, zdravlju i drugim sektorima – pa to iskoristite za povezivanje sa akterima iz tih oblasti.",
+          "Prikupite stavove i ideje svojih članova kako biste im dali glas, obezbedili relevantnost svojih predloga i ojačali argumente.",
+          "Pobrinite se da su vaši predlozi i zagovaračke aktivnosti u skladu sa vašom strateškom svrhom i vrednostima. Zagovaranje treba da dopunjuje i podržava vaše ciljeve."
+        ]
+      },
+      {
+        "heading": "Razumite političko okruženje",
+        "items": [
+          "Prepoznajte ključne političke aktere – lokalne, regionalne i nacionalne organe koji utiču na finansiranje, propise i podršku vašem sportu.",
+          "Pratite razvoj politika, prioritete vlade i mogućnosti finansiranja relevantne za vašu oblast kako bi zagovaranje bilo usklađeno sa aktuelnom političkom agendom."
+        ]
+      },
+      {
+        "heading": "Gradite i održavajte odnose",
+        "items": [
+          "Gradite i održavajte odnose sa donosiocima odluka redovnom komunikacijom, sastancima i učešćem u relevantnim odborima ili forumima.",
+          "Dokumentujte kontakte, dogovore i obaveze sa političkim akterima kako biste sačuvali institucionalno pamćenje uprkos promenama ljudi."
+        ]
+      },
+      {
+        "heading": "Izgradite organizacione kapacitete za zagovaranje",
+        "items": [
+          "Uključite političko delovanje i zagovaranje u širu komunikacionu strategiju, upravljanje krizama i procese strateškog planiranja.",
+          "Obučite osoblje ili volontere u zagovaranju, pregovaranju i uključivanju zainteresovanih strana.",
+          "Uspostavite formalne mehanizme stalnog političkog delovanja, poput savetodavnih odbora, radnih grupa ili osoba za vezu. Redovno procenjujte efikasnost tih strategija."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Sarađujte sa drugim sportskim organizacijama na zajedničkim istupima ili predlozima kako biste povećali kredibilitet i uticaj u pregovorima i uključili se u zagovaračke kampanje.",
+      "Izgradnja snažnih odnosa sa javnim organima u redovnim okolnostima znači da će oni već znati koju vrednost vaš klub donosi, pa ćete u krizi biti u boljem položaju da zatražite pomoć ili podršku kako biste i dalje služili svojoj zajednici."
+    ],
+    "source_titles": [
+      "Marques, D. L., Martineau, J. T., Ostiguy-Coupal, S., & Brunelle, E. (2025). Sport organisations under tension: dynamic capabilities and resilience building during the COVID-19 pandemic.",
+      "Saznajte više o finansiranju iz programa Erasmus+ Sport za odgovor na društvene i sportske izazove",
+      "Pregled konteksta, politika i programa za uključivanje novopridošlih migranata u lokalne sportske klubove, sa sažetkom praktičnih preporuka (INAMOS)",
+      "Sažetak politike o osnaživanju sportskih trenera u promociji zdravlja, za nacionalne sportske saveze i univerzitete (HPSCOACH-EDU)",
+      "Smernice i preporuke za nacionalne i evropske donosioce odluka u sportu za pravednije treniranje (FAIRER COACHING)",
+      "Pregled učešća mladih u odlučivanju (EUYOUSPORT)",
+      "Preporuke o uključivanju LGBTIQ+ osoba u sport (Sport4CERV)",
+      "Dokument o stavovima o uticaju sportskih inicijativa na uključivanje i živote izbeglica (Human Rights Education through Sport)"
+    ]
+  },
+  "11": {
+    "title": "Prilagodite aktivnosti na otvorenom klimatskim promenama",
+    "overview": "Globalno zagrevanje i prirodne katastrofe povezane sa njim mogu da poremete sportske aktivnosti ili ugroze zdravlje i bezbednost učesnika. Razmislite o tome kako ćete se pripremiti i reagovati na promene temperature, vremenske nepogode i lošiji kvalitet vazduha.\n\n„Evropa ima najvišu stopu prekomerne smrtnosti na 100.000 stanovnika zbog izloženosti vrućini.” – Monash University, 2021.\n\nPostoje različiti pristupi prilagođavanju aktivnosti u slučaju prirodne katastrofe ili ekstremnih vremenskih prilika. Sportske organizacije mogu da povećaju bezbednost i udobnost građevinskim prilagođavanjima poput zasenčenih površina, izvora vode i klimatski otporne infrastrukture na sportskim objektima.\n\nSportske organizacije mogu da daju prednost fleksibilnom rasporedu aktivnosti na otvorenom i podstiču zdrave navike, uključujući dovoljan unos tečnosti i zaštitu od UV zračenja.",
+    "guidelines": [
+      {
+        "heading": "Bezbednosne smernice i raspored",
+        "items": [
+          "Izradite interne smernice o tome kada je trening bezbedan, uz razumna prilagođavanja kako bi sport bio moguć i u novim uslovima (npr. trening po kiši, prelazak u salu, kraći i češći treninzi po vrućini).",
+          "Premestite treninge i takmičenja na otvorenom u hladnije delove dana i izbegavajte vrhunce vrućine ili loš kvalitet vazduha.",
+          "Osmislite fleksibilan program koji dozvoljava promene ili otkazivanja u poslednjem trenutku na osnovu vremenskih i ekoloških upozorenja.",
+          "Uvedite praćenje kvaliteta vazduha za aktivnosti na otvorenom i jasno saopštite rizike osoblju, sportistima i učesnicima."
+        ]
+      },
+      {
+        "heading": "Prilagodite objekte i infrastrukturu",
+        "items": [
+          "Postavite ili proširite zasenčene površine, zone za rashlađivanje i pristup vodi (česme za piće, sistemi za raspršivanje vodene magle) na sportskim i igrališnim površinama; podstičite unos tečnosti i odeću i opremu sa UV zaštitom.",
+          "Gde je moguće, ugradite ili zagovarajte infrastrukturu otpornu na vrućinu i klimatske promene – npr. propusne površine za smanjenje poplava, materijale koji slabo zadržavaju toplotu i zelena rešenja poput sadnje drveća i prirodne senke pri planiranju objekata."
+        ]
+      },
+      {
+        "heading": "Podižite svest i otpornost zajednice",
+        "items": [
+          "Obučite trenere, osoblje, sportiste i porodice o klimatskim rizicima i prilagođenom ponašanju kroz obuke i programe podizanja svesti."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Obratite se organizacijama za zaštitu životne sredine radi saradnje na inicijativama i događajima za podizanje svesti o posledicama klimatskih promena.",
+      "Sarađujte sa lokalnim vlastima, partnerima i zajednicom u zagovaranju politika i urbanističkih rešenja koja podržavaju prostore zaštićene od vrućine, bolje praćenje kvaliteta vazduha i dostupna mesta za rashlađivanje.",
+      "Uključite članove, volontere i lokalno stanovništvo u oblikovanje i sprovođenje klimatske otpornosti – na primer, prikupljanjem mišljenja o tome gde su senka ili izvori vode najpotrebniji ili njihovim volontiranjem u lokalnoj sadnji drveća."
+    ],
+    "case_example": {
+      "location": "Globalno",
+      "context": "World Athletics koristi gradske maratone kao platformu za merenje zagađenja vazduha u gradovima i podizanje svesti o njemu. Sa više od milion učesnika maratona godišnje u svetu, projekat koristi postojeće trkačke zajednice kako bi podstakao pozitivne promene u gradovima i povećao svest o kvalitetu vazduha. Osobe koje često trče nesrazmerno su izložene zagađenju vazduha – provode više vremena napolju, udišu više vazduha i tokom napora češće dišu na usta, zaobilazeći prirodni filter nosa, pa više zagađujućih materija dospeva do pluća, srca i mozga.",
+      "outcome": "Ključne saradnje: Clean Air Fund (finansiranje), Kunak Technologies (oprema za praćenje kvaliteta vazduha) i Strava Metro (podaci za praćenje).",
+      "key_approaches": [
+        "World Athletics na šest meseci postavlja uređaje za praćenje kvaliteta vazduha u odabranim gradovima i prikuplja vrlo lokalne podatke koji odražavaju upravo vazduh kojem su izloženi ljudi koji vežbaju – mereno na visini od oko 2 metra, za razliku od većine postojećih senzora usmerenih na praćenje saobraćaja ili usklađenost sa propisima.",
+        "Šest meseci pre maratona nepokretni uređaj beleži kretanje pozadinskog zagađenja na lokaciji izabranoj sa lokalnim akterima i na osnovu podataka iz aplikacija za trčanje, sa naglaskom na postojeća popularna mesta za vežbanje na otvorenom poput parkova, obala reka ili šetališta.",
+        "Tokom samog maratona uređaj pričvršćen na bicikl u realnom vremenu prati stazu i beleži promene duž rute i na cilju.",
+        "Zagađujući gasovi i čestice, zajedno sa klimatskim podacima (temperatura, vlažnost, tačka rose, pravac vetra, temperatura vlažnog termometra sa globusom), pretvaraju se u indeks kvaliteta vazduha i indeks toplotnog stresa koji se uživo objavljuju onlajn za lokalne aktere."
+      ]
+    },
+    "source_titles": [
+      "Saznajte više o projektu Running for Clean Air",
+      "Lee, E-Y. et al. (2025). Ambient environmental conditions and active outdoor play in the context of climate change: a systematic review and meta-synthesis.",
+      "Najveća svetska studija o smrtnosti povezanoj sa klimom povezuje 5 miliona smrti godišnje sa neuobičajenim temperaturama (Monash University)",
+      "Alat za procenu troškova održivosti sa pratećim vodičem (projekat Sustainable Sport Management)",
+      "Primeri dobre prakse iz kampova za mlade na otvorenom širom Evrope za poštovanje i zaštitu životne sredine tokom aktivnosti u prirodi (Dare2Move4Nature)",
+      "Paket alata koji organizacijama pomaže da povežu učesnike kampova sa prirodom dok su aktivni (Dare2Move4Nature)"
+    ]
+  },
+  "12": {
+    "title": "Pripremite se za oporavak nakon katastrofe",
+    "overview": "Sportske organizacije bi trebalo da jačaju organizacionu otpornost pripremom za oporavak nakon katastrofe. Sposobnost organizacije da mobiliše članove i volontere može biti ključna za oporavak. Istraživanja oporavka nakon katastrofa u rekreativnom sportu pokazuju da bi organizacije u krizi trebalo proaktivno da traže državne dotacije i subvencije i da obezbede blagovremen pristup finansijskoj podršci, što znatno pozitivno utiče na ishode oporavka. Klubove se podstiče da obezbede odgovarajuće osiguranje, posebno za visokorizičnu imovinu poput objekata na otvorenom, jer se ta mogućnost često nedovoljno koristi. Organizacije bi trebalo da razmotre i posledice vlasništva nad objektom u odnosu na zakup, jer se klubovi odgovorni za sopstvene objekte mogu suočiti sa većim izazovima obnove. Povećanje zamenljivosti resursa – dokumentovanjem uloga, diversifikacijom izvora prihoda i pristupom zamenskim objektima – može smanjiti zavisnost od pojedinačnih slabih tačaka i podržati efikasniji oporavak.\n\nKlubovi bi takođe trebalo da nastave da komuniciraju sa svojim članovima i lokalnom zajednicom i kada aktivnosti nisu moguće, kako bi smanjili odustajanje i kako bi oporavak bio brz i neometan kada se aktivnosti ponovo pokrenu.",
+    "guidelines": [
+      {
+        "heading": "",
+        "items": [
+          "Ljudi su najkorišćeniji resurs u oporavku, a sposobnost mobilizacije članova i volontera ključna je za funkcionisanje kluba, posebno nakon katastrofa. Uspostavite komunikacione kanale za informisanje i uključivanje volontera i članova u oporavak.",
+          "Proaktivno tražite državne dotacije i subvencije u slučaju prirodne katastrofe i obezbedite odgovarajuće osiguranje, posebno za oblasti koje će verovatno biti pogođene (npr. objekte na otvorenom).",
+          "Kako biste se pripremili za moguće krize, uzmite u obzir da vlasništvo nad objektima znatno utiče na oporavak: klubovi odgovorni za sopstvene objekte mogu se suočiti sa većim izazovima jer moraju sami da upravljaju obnovom, dok objekte u vlasništvu javnih ili privatnih subjekata mogu popraviti ti subjekti.",
+          "Uzmite u obzir razlike u oporavku među sportovima. Istraživanja pokazuju da se neki sportovi nakon prirodne katastrofe mogu suočiti sa većim preprekama – primeri su moto-sportovi, konjički sport i golf, čiji se klubovi obično sporije oporavljaju.",
+          "Zavisnost od pojedinačnih resursa (ljudi, finansiranja, objekata) može oslabiti sposobnost oporavka. Povećajte zamenljivost resursa kako biste smanjili zavisnost od određenih osoba ili resursa: koristite pisane opise poslova i priručnike za ljudske resurse, diversifikujte prihode (npr. donacije, sponzorstva) za finansijske resurse i gradite odnose sa partnerima radi pristupa zamenskim objektima."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Obratite se nacionalnim ili regionalnim sportskim organizacijama i raspitajte se o dostupnoj podršci u slučaju prirodne katastrofe.",
+      "Gradite odnose sa drugim sportskim organizacijama i prostorima u zajednici radi pristupa zamenskim objektima."
+    ],
+    "case_example": {
+      "location": "Nacionalni park Kerngorms, Škotska",
+      "context": "U julu 2026. izbio je veliki šumski požar u Nacionalnom parku Kerngorms u Škotskoj, zbog čega se Glenmore Lodge – nacionalni centar za obuku za aktivnosti na otvorenom – nekoliko nedelja nalazio u zoni evakuacije. Zajedničkim delovanjem više službi sam objekat je zaštićen, a centar je zvanično ponovo otvoren uprkos gubitku drevnih šuma i predela.",
+      "key_approaches": [
+        "Sportski centar se oslonio na hitne službe umesto da samostalno donosi bezbednosne odluke. Klijentima je poručio da ne putuju u tu oblast i da slede zvanična uputstva vatrogasaca.",
+        "Zaposleni u Glenmore Lodgeu ostali su na lokaciji tokom zatvaranja kako bi pomagali hitnim službama i koordinisali komunikaciju sa klijentima.",
+        "Prihvatili su produženo zatvaranje bez određenog kraja umesto da se obavežu na fiksni datum ponovnog otvaranja, jer su bezbednosni uslovi – a ne unapred zadati raspored – određivali kada je bezbedno ponovo otvoriti.",
+        "Transparentno su obradili veliki broj otkazivanja i povraćaja novca i klijente redovno obaveštavali o razvoju situacije.",
+        "Ponovo su se otvorili tek kada je zajednička bezbednosna procena više službi potvrdila da je to bezbedno, više od tri nedelje nakon izbijanja požara.",
+        "Podržali su hitne službe i lokalnu zajednicu obezbeđivanjem smeštaja i obroka onima koji su gasili požare."
+      ]
+    },
+    "source_titles": [
+      "Glenmore Lodge ponovo otvoren nakon šumskog požara u Kerngormsu",
+      "Wicker, P., Filo, K., & Cuskelly, G. (2013). Organisational resilience of community sport clubs impacted by natural disasters. Journal of Sport Management, 27(6), 510–525."
+    ]
+  },
+  "13": {
+    "title": "Usmerite se na igru i zabavu",
+    "overview": "Pogoršanje mentalnog zdravlja i dobrobiti česta je posledica kriza. Zato je još važnije da sport bude mesto bezbednosti, predaha i zabave. I sport može postati previše ozbiljan – više usmeren na održavanje strukture, bezbednost i logistiku nego na uživanje koje ljude uopšte privlači sportu. Ipak, igra i zabava su jedan od najdirektnijih načina podrške dobrobiti kada su učesnici pod stresom. Razigrane aktivnosti bez pritiska donose olakšanje, povezanost i osećaj normalnosti upravo kada je svakodnevica poremećena.\n\nDavanje prednosti zabavi tokom krize pomaže i u održavanju učešća. Kada sport počne da deluje kao obaveza ili još jedan izvor pritiska, odustajanje se može povećati. Lagane, fleksibilne i zaista zabavne aktivnosti olakšavaju ljudima da ostanu uključeni ili da se vrate nakon pauze.",
+    "guidelines": [
+      {
+        "heading": "Prilagodite oblik aktivnosti",
+        "items": [
+          "U kriznim periodima stavite manji naglasak na takmičenje, izvedbu i rezultate; prebacite se na oblike usmerene na učešće i igru.",
+          "Uvedite raznovrsnost i novine – nove igre, neformalne oblike ili treninge sa mešovitim uzrastima i nivoima sposobnosti – kako bi sadržaj treninga ostao zanimljiv, a ne rutinski.",
+          "Omogućite fleksibilnost u načinu održavanja treninga (kraći, češći ili manje strukturisani) kako biste se prilagodili promenljivim okolnostima i nivou energije učesnika."
+        ]
+      },
+      {
+        "heading": "Osposobite trenere da vode sa razigranim pristupom",
+        "items": [
+          "Obučite trenere i volontere da prepoznaju kada grupi trebaju lakši, razigraniji treninzi. Razigrani i zabavni treninzi ne moraju biti bez strukture.",
+          "Podstaknite trenere da ličnim primerom pokazuju radost i toplinu, a ne samo disciplinu i izvedbu, posebno u stresnim periodima."
+        ]
+      },
+      {
+        "heading": "Uključite učesnike u oblikovanje aktivnosti",
+        "items": [
+          "Pitajte učesnike (uključujući decu i mlade) koje bi im se aktivnosti dopale i neke treninge osmislite prema njihovim idejama.",
+          "Stvorite prostor za igre ili neformalne aktivnosti koje vode sami učesnici, što im daje osećaj vlasništva i kontrole – nešto što se u krizi često izgubi."
+        ]
+      },
+      {
+        "heading": "Učinite učešće lako dostupnim",
+        "items": [
+          "Smanjite pritisak dolaska na svaki trening ili postizanja određenog nivoa; dočekajte učesnike bez sankcija nakon izostanaka.",
+          "Ponudite probne ili otvorene treninge koji zahtevaju manju obavezu za učešće."
+        ]
+      },
+      {
+        "heading": "Pratite dobrobit, a ne samo dolaznost",
+        "items": [
+          "Koristite kratke, neformalne razgovore (a ne formalne procene) da biste videli kako se učesnici nose sa situacijom, i tome prilagodite ton treninga.",
+          "Slavite trud, uživanje i učešće, a ne samo rezultate ili postignuća."
+        ]
+      }
+    ],
+    "cooperation_guidance": [
+      "Povežite se sa stručnjacima za igru i rad sa mladima (npr. lokalnim službama za mlade, udruženjima za igru) koji mogu trenerima ponuditi praktične alate i obuku za vođenje zanimljivih treninga bez pritiska.",
+      "Sarađujte sa drugim lokalnim klubovima na zajedničkim treninzima ili danima aktivnosti kako biste uneli novine i društvenu povezanost i podelili teret programiranja u periodu kada kapaciteti osoblja i volontera mogu biti preopterećeni.",
+      "Sarađujte sa školama i društvenim centrima koji već imaju odnose sa decom i porodicama; partnerstvo sa njima može pomoći u prepoznavanju učesnika kojima bi razigrane, otvorene aktivnosti najviše koristile i u ponovnom dosezanju onih koji su se povukli.",
+      "Uključite organizacije za mentalno zdravlje ili psihosocijalnu podršku kako biste pronašli pravu ravnotežu između aktivnosti usmerenih na zabavu i pažnje prema učesnicima kojima bi mogla biti potrebna podrška izvan onoga što sam sport može da pruži."
+    ],
+    "source_titles": [
+      "Learning through Play: sport i razvoj u ranom detinjstvu zasnovan na igri",
+      "Radikalno nova filozofija: neka sport ponovo bude zabavan (The Guardian, 2023)",
+      "Ako sport ponovo postane zabavan, više devojaka moglo bi da ostane u igri, kažu istraživači iz Sarija (University of Surrey)",
+      "Wicker, P., Filo, K., & Cuskelly, G. (2013). Organisational resilience of community sport clubs impacted by natural disasters. Journal of Sport Management, 27(6), 510–525."
+    ]
+  }
+}

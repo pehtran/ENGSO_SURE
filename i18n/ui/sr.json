@@ -1,0 +1,171 @@
+{
+  "common": {
+    "language": "Jezik",
+    "sure_logo_alt": "Projekat SURE",
+    "eu_logo_alt": "Sufinansira Evropska unija",
+    "eu_disclaimer": "Finansira Evropska unija. Izneti stavovi i mišljenja su isključivo stavovi autora i ne odražavaju nužno stavove Evropske unije ili Evropske izvršne agencije za obrazovanje i kulturu (EACEA). Ni Evropska unija ni EACEA ne mogu se smatrati odgovornim za njih.",
+    "competency": {
+      "SOCIAL SUPPORT": "Socijalna podrška",
+      "COACHING": "Trenerski rad",
+      "PARTICIPATION": "Učešće",
+      "FINANCIAL STABILITY": "Finansijska stabilnost",
+      "GOVERNANCE": "Upravljanje",
+      "FACILITIES": "Sportski objekti",
+      "COOPERATION": "Saradnja"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Priprema za krizu",
+      "RESPONSE TO CRISIS": "Odgovor na krizu"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Prirodne katastrofe",
+      "CONFLICT": "Sukobi",
+      "PANDEMICS": "Pandemije",
+      "ECONOMIC CRISIS": "Ekonomska kriza",
+      "ECONOMIC CRISES": "Ekonomske krize"
+    },
+    "target_group": {
+      "CHILDREN": "Deca",
+      "WOMEN": "Žene",
+      "LOW-INCOME": "Niski prihodi",
+      "LOW INCOME": "Niski prihodi",
+      "REFUGEES AND MIGRANTS": "Izbeglice i migranti"
+    }
+  },
+  "eval": {
+    "page_title": "Alat za samoprocenu",
+    "intro_trigger": "Kako funkcioniše upitnik",
+    "intro_html": "<p>Ovaj upitnik pomaže sportskim klubovima i njihovom osoblju da razumeju svoju trenutnu otpornost i spremnost za krizu.</p><p>Pročitajte tvrdnje i <strong>iskreno odgovorite na sva pitanja</strong> na skali od 1 do 5, gde je 1 = Uopšte se ne slažem, a 5 = U potpunosti se slažem. Pitanja se prikazuju nasumičnim redosledom.</p><p>Kada odgovorite na sva pitanja, dobićete izveštaj o tome koje su oblasti kluba najotpornije, a koje treba ojačati. Kliknite na „Preuzmi” kako biste se kasnije mogli vratiti rezultatima.</p><p>Preko linkova u izveštaju možete istražiti praktične preporuke i aktivnosti u <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Vodiču za otpornost na krize</a>.</p><p class=\"mb-0\">Napomena: alat ne čuva vaše odgovore niti napredak.</p>",
+    "heading": "SURE ALAT ZA PROCENU",
+    "track_label": "Pitanje {n} od {total}",
+    "all_answered": "Odgovoreno na sva pitanja",
+    "percent_complete": "Završeno {pct}%",
+    "progress_aria": "Napredak kroz upitnik",
+    "pip_current": "Pitanje {n}, trenutno",
+    "pip_done": "Pitanje {n}, odgovoreno, dodirnite za pregled",
+    "pip_locked": "Pitanje {n}, još nije dostupno",
+    "scale_low": "Uopšte se ne slažem",
+    "scale_high": "U potpunosti se slažem",
+    "results_eyebrow": "Vaši rezultati",
+    "results_title": "Profil otpornosti vašeg kluba",
+    "download": "Preuzmi rezultate",
+    "restart": "Ponovo pokreni procenu",
+    "breakdown_eyebrow": "Detaljan pregled",
+    "breakdown_title": "Rezultati po oblastima",
+    "breakdown_intro": "Svaka oblast se ocenjuje do 5 poena i označava crvenom/žutom/zelenom bojom za slabo/umereno/snažno.",
+    "based_on": {
+      "one": "Na osnovu {n} pitanja",
+      "few": "Na osnovu {n} pitanja",
+      "other": "Na osnovu {n} pitanja"
+    },
+    "explore_all": "Više preporuka za razvoj oblasti „{competency}” u Vodiču za otpornost na krize",
+    "chart_series": "Vaš rezultat",
+    "tier": {
+      "priority": {
+        "label": "Prioritetna oblast",
+        "copy": "Zahteva usmerenu pažnju – prioritetna oblast za spremnost na krize.",
+        "actions": "Počnite ovde"
+      },
+      "building": {
+        "label": "U razvoju",
+        "copy": "Postoje čvrsti temelji. Nastavite da ih jačate.",
+        "actions": "Istražite sledeće korake"
+      },
+      "strong": {
+        "label": "Snaga kluba",
+        "copy": "Prava snaga – dobro pripremljeni za krizu.",
+        "actions": "Idite korak dalje"
+      }
+    },
+    "verdict": {
+      "priority": "Trenutno bi sledeće oblasti teško izdržale stvaran pritisak: {list}. To nije presuda, već polazna tačka. Najpre radite na tim oblastima – one će vaš klub najbolje zaštititi kada bude važno.",
+      "building_with_priority": "Vaš klub ima stvarne temelje, ali sledeće oblasti još zahtevaju usmerenu pažnju pre nego što možete reći da ste spremni za krizu: {list}. Počnite od njih.",
+      "building": "Vaš klub ima stvarne temelje, ali otpornost je još neujednačena. Sledeće oblasti bi trebalo dodatno ojačati: {list}.",
+      "strong": "Vaš klub je u dobroj poziciji da prebrodi krizu. Pratite sledeće oblasti kako današnje snage vremenom ne bi neprimetno oslabile: {list}."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Osoblje i treneri trenutno možda nemaju jasan i siguran način da prepoznaju kada je učesniku teško, niti znaju kome da ga upute. Taj nedostatak se najviše oseti upravo kada nastupe teškoće – ako ga rešite sada, kasnije će manje ljudi ostati bez pomoći.",
+        "building": "Deo svesti i spoljnih partnerstava koja ljudima pružaju podršku već postoji, ali još nije dosledan. Jasniji postupak upućivanja i bliže veze sa lokalnim službama pretvorili bi dobre namere u pouzdanu sigurnosnu mrežu.",
+        "strong": "Vaš klub već zna kako da brine o svojim ljudima – osoblje je pažljivo, a imate i stvarna partnerstva na koja možete da se oslonite. Vredi to povremeno proveriti jer ovakva spremnost može neprimetno da oslabi ako se ne održava."
+      },
+      "COACHING": {
+        "priority": "Treneri obično prvi primete da nešto nije u redu, ali vaši možda još nemaju obuku ili podršku da reaguju. Ulaganje ovde se isplati svuda – sigurni treneri čine ceo klub stabilnijim.",
+        "building": "Vaši treneri imaju deo onoga što im je potrebno, ali obuka i podrška kolega još nisu rutina. Malo više strukture – redovni razgovori, jasan put za prijavu problema – pretvorilo bi dobar instinkt u pouzdanu praksu.",
+        "strong": "Vaši treneri su dobro obučeni i imaju podršku, a tačno znaju kome da se obrate kada se nešto desi. To je prava snaga – ne nose teret sami."
+      },
+      "PARTICIPATION": {
+        "priority": "Teško je zamisliti da bi vaš klub neometano funkcionisao kada bi uobičajene rutine bile poremećene – drugi prostori, drugi kanali, druge potrebe. Upravo takav scenario donosi kriza, pa ova oblast zaslužuje prednost.",
+        "building": "Većinu učesnika već uspevate da dosegnete i uključite, samo još ne u svakoj situaciji sa kojom se možete suočiti. Malo više fleksibilnosti u tome kako i gde sprovodite aktivnosti zatvorilo bi taj jaz.",
+        "strong": "Vaš klub dopire do svojih ljudi gde god da se nalaze – u komšiluku, onlajn, uživo – i ima odnose koji to podržavaju. Upravo ta fleksibilnost održava učešće i kada dođe do poremećaja."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Vaš klub se trenutno oslanja na vrlo malo izvora prihoda, što je krhka pozicija ako jedan od njih nestane. To je često ključni faktor koji odlučuje da li će klub preživeti pravi šok – vredi se time pozabaviti na vreme.",
+        "building": "Postoji određena finansijska otpornost, ali nije dovoljno raspoređena da bi apsorbovala ozbiljan udarac. Širi spektar izvora finansiranja i partnera smanjio bi pritisak na svaki pojedinačni izvor.",
+        "strong": "Vaše finansiranje je zaista raznovrsno, pa vas gubitak jednog sponzora ili dotacije ne bi oborio. Ipak, nastavite to da pratite – raznovrsnost ume neprimetno da se smanji ako niko ne vodi računa o njoj."
+      },
+      "GOVERNANCE": {
+        "priority": "Odluke trenutno možda donosi premalo ljudi, uz malo strukture za slušanje članova kojima služite. U krizi su upravo raznovrsnost mišljenja i spoljna odgovornost najvažniji – vredi se time pozabaviti pre nego što zatreba.",
+        "building": "Postoji čvrst temelj dobrog upravljanja, ali glas učesnika i spoljna odgovornost još nisu u potpunosti ugrađeni. Njihovo jačanje učiniće vaše odluke otpornijim kada pritisak poraste.",
+        "strong": "Vaše rukovodstvo odražava zajednicu kojoj služite, uz stvarne strukture za slušanje i odgovornost. To je prava prednost kada su potrebne brze odluke u koje se može imati poverenja."
+      },
+      "FACILITIES": {
+        "priority": "Kada vaš uobičajeni prostor sutra ne bi bio dostupan, još nije jasno da li bi klub mogao da nastavi sa radom. To je čest krizni scenario, pa izgradnja stvarnih alternativa – na daljinu, na otvorenom, u pozajmljenim prostorima – zaslužuje pažnju u kratkom roku.",
+        "building": "Imate nešto iskustva sa sprovođenjem aktivnosti van uobičajenih uslova, ali to još nije postalo prirodno. Malo više vežbe i nekoliko dodatnih partnerskih objekata učinili bi to znatno pouzdanijim.",
+        "strong": "Vaš klub već zna kako da nastavi bez uobičajenih objekata – na daljinu, na otvorenom ili kod partnera. Ta prilagodljivost je prava vrednost kada se desi nešto neočekivano."
+      },
+      "COOPERATION": {
+        "priority": "Vaš klub je trenutno uglavnom prepušten sam sebi – još postoji malo partnerstava na koja biste mogli da se oslonite u krizi. Ako sada izgradite spoljne odnose, nećete morati da počinjete od nule kada vam pomoć bude najpotrebnija.",
+        "building": "Vaš klub ima neka spoljna partnerstva, ali još nisu dovoljno raširena u zajednici da biste mogli da se oslonite na njih. Šira mreža – škole, finansijeri, drugi klubovi, savezi – dala bi vam više oslonca pod pritiskom.",
+        "strong": "Vaš klub je zaista dobro povezan – partnerstva sa školama, finansijerima, drugim klubovima i savezima daju vam široku mrežu oslonca. To je prava vrednost kada klubu brzo zatreba pomoć spolja."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Vodič za otpornost na krize",
+    "intro_trigger": "Kako funkcioniše vodič",
+    "intro_html": "<p><strong>Digitalna mapa</strong> preporučenih aktivnosti koje sportskim klubovima pomažu da ostanu otporni u vreme krize. Sportski klubovi moraju da ostanu otporni tokom kriza kako bi svojoj zajednici mogli da pružaju sport, kontinuitet i socijalnu podršku u teškim vremenima i/ili nakon što kriza prođe.</p><p>Filtrirajte vodič ispod tako što ćete izabrati ciljnu grupu i/ili krizu koja je relevantna za vaš klub i istražite preporučene aktivnosti.</p><p class=\"mb-0\">Možete i najpre popuniti <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">alat za samoprocenu</a>. Kada saznate koju oblast vašeg kluba treba ojačati, ispod istražite preporučene aktivnosti.</p>",
+    "heading": "VODIČ ZA OTPORNOST NA KRIZE",
+    "search_placeholder": "Pretražite primere dobre prakse…",
+    "filter_stage": "Faza krize",
+    "filter_dev": "Oblast razvoja",
+    "filter_crisis": "Vrsta krize",
+    "filter_target": "Ciljna grupa",
+    "image_coming_soon": "Slika uskoro",
+    "download_pdf": "Preuzmi PDF",
+    "overview": "Pregled",
+    "guidelines": "Smernice",
+    "cooperation_guidance": "Smernice za saradnju",
+    "case_example": "Primer iz prakse",
+    "case_pending_lead": "Uskoro",
+    "case_pending_text": "Prikupljamo stvarne primere od partnera projekta SURE za ovu preporuku. Da li je vaša organizacija to već sprovela u praksi? Rado bismo čuli o tome.",
+    "sources": "Izvori i materijali",
+    "close": "Zatvori"
+  },
+  "pdf": {
+    "page": "Strana {n}",
+    "no_data": "Nema podataka za prikaz.",
+    "guide_header": "VODIČ ZA OTPORNOST NA KRIZE",
+    "untitled": "Aktivnost bez naslova",
+    "meta_stage": "Faza krize",
+    "meta_dev": "Oblast razvoja",
+    "meta_crisis": "Vrsta krize",
+    "meta_target": "Ciljna grupa",
+    "overview": "Pregled",
+    "guidelines": "Smernice",
+    "cooperation_guidance": "Smernice za saradnju",
+    "case_example": "Primer iz prakse",
+    "case_pending": "Uskoro – prikupljamo stvarne primere od partnera projekta SURE za ovu preporuku.",
+    "sources": "Izvori i materijali",
+    "results_title": "SURE alat za procenu – rezultati",
+    "generated": "Kreirano",
+    "competency_summary": "Pregled po oblastima",
+    "col_competency": "Oblast",
+    "col_score": "Poeni",
+    "col_status": "Status",
+    "col_questions": "Pitanja",
+    "question_details": "Detalji pitanja",
+    "answer": "Odgovor",
+    "not_answered": "Bez odgovora"
+  }
+}
