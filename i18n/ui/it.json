@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Lingua",
+    "sure_logo_alt": "Progetto SURE",
+    "eu_logo_alt": "Cofinanziato dall’Unione europea",
+    "eu_disclaimer": "Finanziato dall’Unione europea. Le opinioni espresse appartengono, tuttavia, al solo o ai soli autori e non riflettono necessariamente le opinioni dell’Unione europea o dell’Agenzia esecutiva europea per l’istruzione e la cultura (EACEA). Né l’Unione europea né l’EACEA possono esserne ritenute responsabili.",
+    "competency": {
+      "SOCIAL SUPPORT": "Supporto sociale",
+      "COACHING": "Allenamento",
+      "PARTICIPATION": "Partecipazione",
+      "FINANCIAL STABILITY": "Stabilità finanziaria",
+      "GOVERNANCE": "Governance",
+      "FACILITIES": "Impianti",
+      "COOPERATION": "Cooperazione"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Preparazione alla crisi",
+      "RESPONSE TO CRISIS": "Risposta alla crisi"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Catastrofi naturali",
+      "CONFLICT": "Conflitti",
+      "PANDEMICS": "Pandemie",
+      "ECONOMIC CRISIS": "Crisi economica",
+      "ECONOMIC CRISES": "Crisi economiche"
+    },
+    "target_group": {
+      "CHILDREN": "Bambini",
+      "WOMEN": "Donne",
+      "LOW-INCOME": "Basso reddito",
+      "LOW INCOME": "Basso reddito",
+      "REFUGEES AND MIGRANTS": "Rifugiati e migranti"
+    }
+  },
+  "eval": {
+    "page_title": "Strumento di autovalutazione",
+    "intro_trigger": "Come funziona il questionario",
+    "intro_html": "<p>Questo questionario aiuta le società sportive e il loro staff a comprendere il proprio attuale livello di resilienza e di preparazione alle crisi.</p><p>Leggete le affermazioni e <strong>rispondete onestamente a tutte le domande</strong> su una scala da 1 a 5, dove 1 = Per niente d’accordo e 5 = Completamente d’accordo. Le domande sono presentate in ordine casuale.</p><p>Al termine riceverete un report che indica quali aree della società sono più resilienti e quali vanno rafforzate. Cliccate su “Scarica” per poter consultare di nuovo i risultati in seguito.</p><p>Tramite i link del report potete esplorare raccomandazioni e azioni pratiche nella <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Guida alla resilienza nelle crisi</a>.</p><p class=\"mb-0\">Nota bene: lo strumento non salva le vostre risposte né i vostri progressi.</p>",
+    "heading": "STRUMENTO DI VALUTAZIONE SURE",
+    "track_label": "Domanda {n} di {total}",
+    "all_answered": "Tutte le domande completate",
+    "percent_complete": "{pct}% completato",
+    "progress_aria": "Avanzamento del questionario",
+    "pip_current": "Domanda {n}, attuale",
+    "pip_done": "Domanda {n}, risposta data, tocca per rivedere",
+    "pip_locked": "Domanda {n}, non ancora raggiunta",
+    "scale_low": "Per niente d’accordo",
+    "scale_high": "Completamente d’accordo",
+    "results_eyebrow": "I vostri risultati",
+    "results_title": "Il profilo di resilienza della vostra società",
+    "download": "Scarica i risultati",
+    "restart": "Ricomincia la valutazione",
+    "breakdown_eyebrow": "Analisi completa",
+    "breakdown_title": "Risultati per area",
+    "breakdown_intro": "Ogni area ha un punteggio su 5, con codice colore rosso/giallo/verde per debole/intermedio/solido.",
+    "based_on": {
+      "one": "Basato su {n} domanda",
+      "other": "Basato su {n} domande"
+    },
+    "explore_all": "Altre raccomandazioni per sviluppare l’area «{competency}» nella Guida alla resilienza nelle crisi",
+    "chart_series": "Il vostro punteggio",
+    "tier": {
+      "priority": {
+        "label": "Area prioritaria",
+        "copy": "Richiede un’attenzione mirata: un’area prioritaria per la preparazione alle crisi.",
+        "actions": "Iniziate da qui"
+      },
+      "building": {
+        "label": "In crescita",
+        "copy": "Esistono basi solide. Continuate a rafforzarle.",
+        "actions": "Scoprite i prossimi passi"
+      },
+      "strong": {
+        "label": "Punto di forza",
+        "copy": "Un vero punto di forza: ben preparati a una crisi.",
+        "actions": "Andate oltre"
+      }
+    },
+    "verdict": {
+      "priority": "In questo momento, queste aree farebbero fatica a reggere sotto una vera pressione: {list}. Non è un giudizio, ma un punto di partenza. Lavorate prima su queste aree: sono quelle che proteggeranno di più la vostra società quando conta davvero.",
+      "building_with_priority": "La vostra società ha basi concrete, ma alcune aree richiedono ancora un’attenzione mirata prima di potervi dire pronti ad affrontare una crisi: {list}. Iniziate da lì.",
+      "building": "La vostra società ha basi concrete, ma la resilienza è ancora disomogenea. Queste aree trarrebbero vantaggio da un ulteriore rafforzamento: {list}.",
+      "strong": "La vostra società è in una buona posizione per affrontare una crisi. Tenete d’occhio queste aree, perché i punti di forza di oggi non si indeboliscano col tempo senza che ve ne accorgiate: {list}."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Al momento staff e allenatori potrebbero non avere un modo chiaro e sicuro per capire quando un partecipante è in difficoltà né sapere a chi rivolgersi. È una lacuna che pesa soprattutto quando le cose si fanno difficili: colmarla ora significa che meno persone resteranno senza aiuto in futuro.",
+        "building": "Esiste già una parte della consapevolezza e delle collaborazioni esterne che aiutano a sostenere le persone, ma non in modo costante. Una procedura di segnalazione più chiara e legami più stretti con i servizi del territorio trasformerebbero le buone intenzioni in una rete di sicurezza affidabile.",
+        "strong": "La vostra società sa già prendersi cura delle sue persone: lo staff è attento e potete contare su collaborazioni reali. Vale la pena fare il punto periodicamente, perché questa preparazione può affievolirsi senza che ce ne si accorga se non viene curata."
+      },
+      "COACHING": {
+        "priority": "Gli allenatori sono spesso i primi ad accorgersi che qualcosa non va, ma i vostri potrebbero non avere ancora la formazione o il supporto per intervenire. Investire qui ripaga ovunque: allenatori sicuri rendono più solida tutta la società.",
+        "building": "I vostri allenatori hanno una parte di ciò che serve, ma formazione e supporto tra colleghi non sono ancora una routine. Un po’ più di struttura – confronti regolari, un percorso chiaro per segnalare i problemi – trasformerebbe il buon istinto in una pratica affidabile.",
+        "strong": "I vostri allenatori sono ben formati e ben supportati, e sanno esattamente a chi rivolgersi quando succede qualcosa. È un vero punto di forza: non portano il peso da soli."
+      },
+      "PARTICIPATION": {
+        "priority": "È difficile immaginare la vostra società funzionare senza intoppi se le abitudini venissero stravolte: luoghi diversi, canali diversi, bisogni diversi. È proprio lo scenario che crea una crisi, ed è per questo che quest’area merita priorità.",
+        "building": "Riuscite già a raggiungere e coinvolgere la maggior parte dei partecipanti, ma non ancora in ogni situazione possibile. Un po’ più di flessibilità su come e dove svolgete le attività colmerebbe questo divario.",
+        "strong": "La vostra società raggiunge le persone ovunque si trovino – nel quartiere, online, in presenza – e ha le relazioni per farlo. È proprio questa flessibilità a mantenere viva la partecipazione anche nei momenti di difficoltà."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Al momento la vostra società si regge su pochissime fonti di entrata: una posizione fragile se una di esse viene meno. Spesso è il fattore che decide se una società supera un vero shock: meglio affrontarlo presto.",
+        "building": "Esiste una certa resilienza finanziaria, ma non abbastanza diversificata per assorbire un colpo serio. Ampliare il mix di finanziamenti e partner ridurrebbe la pressione su ogni singola fonte.",
+        "strong": "I vostri finanziamenti sono davvero diversificati: perdere uno sponsor o un contributo non vi metterebbe in ginocchio. Continuate comunque a monitorarli, perché la diversificazione tende a ridursi silenziosamente se nessuno la segue."
+      },
+      "GOVERNANCE": {
+        "priority": "Le decisioni potrebbero oggi dipendere da troppo poche persone, con strutture limitate per ascoltare i soci e i partecipanti. In una crisi sono proprio la pluralità di voci e la responsabilità verso l’esterno a contare di più: conviene occuparsene prima di averne bisogno.",
+        "building": "Esiste una base solida di buona governance, ma la voce dei partecipanti e la responsabilità verso l’esterno non sono ancora pienamente integrate. Rafforzarle renderà le vostre decisioni più solide quando la pressione aumenta.",
+        "strong": "La vostra dirigenza rispecchia la comunità che servite, con strutture concrete di ascolto e di responsabilità. È un vero vantaggio quando servono decisioni rapide e affidabili."
+      },
+      "FACILITIES": {
+        "priority": "Se domani il vostro impianto abituale non fosse più disponibile, non è ancora chiaro se la società potrebbe andare avanti. È uno scenario di crisi frequente: costruire alternative concrete – a distanza, all’aperto, in spazi in prestito – merita attenzione a breve.",
+        "building": "Avete un po’ di esperienza nello svolgere attività fuori dal vostro contesto abituale, ma non è ancora naturale. Un po’ più di pratica e qualche impianto partner in più renderebbero tutto molto più affidabile.",
+        "strong": "La vostra società sa già andare avanti senza i suoi impianti abituali: a distanza, all’aperto o presso partner. Questa capacità di adattamento è una vera risorsa quando accade l’imprevisto."
+      },
+      "COOPERATION": {
+        "priority": "Al momento la vostra società procede in gran parte da sola: sono ancora poche le collaborazioni che vi permetterebbero di contare sugli altri in una crisi. Costruire ora relazioni esterne significa non dover ripartire da zero quando l’aiuto servirà di più.",
+        "building": "La vostra società ha alcune collaborazioni esterne, ma non sono ancora abbastanza diffuse nella comunità per poterci contare. Ampliare questa rete – scuole, finanziatori, altre società, federazioni – vi darebbe più risorse a cui attingere sotto pressione.",
+        "strong": "La vostra società è davvero ben collegata: le collaborazioni con scuole, finanziatori, altre società e federazioni vi offrono un’ampia rete su cui contare. È una vera risorsa quando la società ha bisogno di aiuto esterno in fretta."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Guida alla resilienza nelle crisi",
+    "intro_trigger": "Come funziona la guida",
+    "intro_html": "<p>Una <strong>mappa digitale</strong> di azioni consigliate per aiutare le società sportive a restare resilienti nei periodi di crisi. Le società sportive devono restare resilienti durante le crisi per continuare a offrire sport, continuità e supporto sociale alla propria comunità nei momenti difficili e/o quando la crisi è passata.</p><p>Filtrate la guida qui sotto selezionando il gruppo di riferimento e/o la crisi rilevante per la vostra società ed esplorate le azioni consigliate.</p><p class=\"mb-0\">In alternativa, compilate prima lo <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">strumento di autovalutazione</a>. Una volta capito quale area della vostra società va rafforzata, esplorate lo strumento qui sotto per trovare le azioni consigliate.</p>",
+    "heading": "GUIDA ALLA RESILIENZA NELLE CRISI",
+    "search_placeholder": "Cerca buone pratiche…",
+    "filter_stage": "Fase della crisi",
+    "filter_dev": "Area di sviluppo",
+    "filter_crisis": "Tipo di crisi",
+    "filter_target": "Gruppo di riferimento",
+    "image_coming_soon": "Immagine in arrivo",
+    "download_pdf": "Scarica PDF",
+    "overview": "Panoramica",
+    "guidelines": "Linee guida",
+    "cooperation_guidance": "Indicazioni per la cooperazione",
+    "case_example": "Caso pratico",
+    "case_pending_lead": "In arrivo",
+    "case_pending_text": "Stiamo raccogliendo esempi reali dai partner del progetto SURE per questa raccomandazione. La vostra organizzazione l’ha messa in pratica? Ci farebbe piacere saperlo.",
+    "sources": "Fonti e risorse",
+    "close": "Chiudi"
+  },
+  "pdf": {
+    "page": "Pagina {n}",
+    "no_data": "Nessun dato da visualizzare.",
+    "guide_header": "GUIDA ALLA RESILIENZA NELLE CRISI",
+    "untitled": "Azione senza titolo",
+    "meta_stage": "Fase della crisi",
+    "meta_dev": "Area di sviluppo",
+    "meta_crisis": "Tipo di crisi",
+    "meta_target": "Gruppo di riferimento",
+    "overview": "Panoramica",
+    "guidelines": "Linee guida",
+    "cooperation_guidance": "Indicazioni per la cooperazione",
+    "case_example": "Caso pratico",
+    "case_pending": "In arrivo – stiamo raccogliendo esempi reali dai partner del progetto SURE per questa raccomandazione.",
+    "sources": "Fonti e risorse",
+    "results_title": "Strumento di valutazione SURE – Risultati",
+    "generated": "Generato il",
+    "competency_summary": "Riepilogo per area",
+    "col_competency": "Area",
+    "col_score": "Punteggio",
+    "col_status": "Stato",
+    "col_questions": "Domande",
+    "question_details": "Dettaglio delle domande",
+    "answer": "Risposta",
+    "not_answered": "Nessuna risposta"
+  }
+}
