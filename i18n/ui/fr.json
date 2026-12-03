@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Langue",
+    "sure_logo_alt": "Projet SURE",
+    "eu_logo_alt": "Cofinancé par l’Union européenne",
+    "eu_disclaimer": "Financé par l’Union européenne. Les points de vue et avis exprimés n’engagent toutefois que leur(s) auteur(s) et ne reflètent pas nécessairement ceux de l’Union européenne ou de l’Agence exécutive européenne pour l’éducation et la culture (EACEA). Ni l’Union européenne ni l’EACEA ne sauraient en être tenues pour responsables.",
+    "competency": {
+      "SOCIAL SUPPORT": "Soutien social",
+      "COACHING": "Encadrement sportif",
+      "PARTICIPATION": "Participation",
+      "FINANCIAL STABILITY": "Stabilité financière",
+      "GOVERNANCE": "Gouvernance",
+      "FACILITIES": "Infrastructures",
+      "COOPERATION": "Coopération"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Préparation à la crise",
+      "RESPONSE TO CRISIS": "Réponse à la crise"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Catastrophes naturelles",
+      "CONFLICT": "Conflits",
+      "PANDEMICS": "Pandémies",
+      "ECONOMIC CRISIS": "Crise économique",
+      "ECONOMIC CRISES": "Crises économiques"
+    },
+    "target_group": {
+      "CHILDREN": "Enfants",
+      "WOMEN": "Femmes",
+      "LOW-INCOME": "Faibles revenus",
+      "LOW INCOME": "Faibles revenus",
+      "REFUGEES AND MIGRANTS": "Personnes réfugiées et migrantes"
+    }
+  },
+  "eval": {
+    "page_title": "Outil d’autoévaluation",
+    "intro_trigger": "Comment fonctionne ce questionnaire",
+    "intro_html": "<p>Ce questionnaire aide les clubs sportifs et leur personnel à mesurer leur résilience actuelle et leur niveau de préparation face à une crise.</p><p>Lisez chaque affirmation et <strong>répondez honnêtement à toutes les questions</strong> sur une échelle de 1 à 5, où 1 = Pas du tout d’accord et 5 = Tout à fait d’accord. Les questions sont présentées dans un ordre aléatoire.</p><p>Une fois toutes les questions complétées, vous obtiendrez un rapport indiquant les domaines du club les plus résilients et ceux à renforcer. Cliquez sur « Télécharger » pour pouvoir consulter ces résultats plus tard.</p><p>Les liens du rapport vous mènent à des recommandations et actions concrètes dans le <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Guide de résilience face aux crises</a>.</p><p class=\"mb-0\">Remarque : l’outil n’enregistre ni vos réponses ni votre progression.</p>",
+    "heading": "OUTIL D’ÉVALUATION SURE",
+    "track_label": "Question {n} sur {total}",
+    "all_answered": "Toutes les questions sont complétées",
+    "percent_complete": "{pct} % terminé",
+    "progress_aria": "Progression du questionnaire",
+    "pip_current": "Question {n}, en cours",
+    "pip_done": "Question {n}, répondue, touchez pour revoir",
+    "pip_locked": "Question {n}, pas encore atteinte",
+    "scale_low": "Pas du tout d’accord",
+    "scale_high": "Tout à fait d’accord",
+    "results_eyebrow": "Vos résultats",
+    "results_title": "Le profil de résilience de votre club",
+    "download": "Télécharger les résultats",
+    "restart": "Recommencer l’évaluation",
+    "breakdown_eyebrow": "Analyse détaillée",
+    "breakdown_title": "Résultats par domaine",
+    "breakdown_intro": "Chaque domaine est noté sur 5, avec un code couleur rouge/orange/vert pour faible/moyen/solide.",
+    "based_on": {
+      "one": "Sur la base de {n} question",
+      "other": "Sur la base de {n} questions"
+    },
+    "explore_all": "Plus de recommandations pour développer le domaine « {competency} » dans le Guide de résilience face aux crises",
+    "chart_series": "Votre score",
+    "tier": {
+      "priority": {
+        "label": "Priorité",
+        "copy": "Demande une attention ciblée – un domaine prioritaire pour se préparer aux crises.",
+        "actions": "Commencer ici"
+      },
+      "building": {
+        "label": "En progression",
+        "copy": "De bonnes bases sont en place. Continuez à les renforcer.",
+        "actions": "Découvrir les prochaines étapes"
+      },
+      "strong": {
+        "label": "Point fort",
+        "copy": "Une véritable force – bien préparé à une crise.",
+        "actions": "Aller plus loin"
+      }
+    },
+    "verdict": {
+      "priority": "Aujourd’hui, les domaines suivants auraient du mal à tenir sous une réelle pression : {list}. Ce n’est pas un verdict, mais un point de départ. Commencez par ces domaines : ce sont eux qui protégeront le mieux votre club quand cela comptera.",
+      "building_with_priority": "Votre club dispose de vraies bases, mais certains domaines demandent encore une attention ciblée avant de pouvoir vous dire prêts à affronter une crise : {list}. Commencez par là.",
+      "building": "Votre club dispose de vraies bases, mais sa résilience reste inégale. Ces domaines gagneraient à être un peu renforcés pour la rendre plus homogène : {list}.",
+      "strong": "Votre club est bien placé pour traverser une crise. Gardez un œil sur ces domaines pour que vos forces actuelles ne s’érodent pas sans bruit : {list}."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Pour l’instant, le personnel et les entraîneurs n’ont peut-être pas de moyen clair et sûr de repérer un participant en difficulté ni de savoir vers qui l’orienter. C’est une lacune qui compte surtout quand les choses deviennent difficiles : la combler dès maintenant, c’est éviter que des personnes passent entre les mailles du filet plus tard.",
+        "building": "Une partie de la vigilance et des partenariats externes qui permettent de soutenir les personnes est en place, mais ce n’est pas encore systématique. Une procédure d’orientation plus claire et des liens plus étroits avec les services locaux transformeraient les bonnes intentions en un filet de sécurité fiable.",
+        "strong": "Votre club sait déjà prendre soin de ses membres : le personnel est attentif et vous pouvez compter sur de vrais partenariats. Faites le point régulièrement, car ce type de préparation peut s’affaiblir discrètement s’il n’est pas entretenu."
+      },
+      "COACHING": {
+        "priority": "Les entraîneurs sont souvent les premiers à remarquer que quelque chose ne va pas, mais les vôtres n’ont peut-être pas encore la formation ou le soutien nécessaires pour agir. Investir ici est payant partout : des entraîneurs confiants rendent tout le club plus solide.",
+        "building": "Vos entraîneurs disposent d’une partie de ce dont ils ont besoin, mais la formation et le soutien entre pairs ne sont pas encore une habitude. Un peu plus de structure – des points réguliers, une procédure claire pour signaler un problème – transformerait de bons réflexes en une pratique fiable.",
+        "strong": "Vos entraîneurs sont bien formés et bien soutenus, et ils savent exactement vers qui se tourner en cas de besoin. C’est une vraie force : ils ne portent pas tout seuls cette responsabilité."
+      },
+      "PARTICIPATION": {
+        "priority": "Il est difficile d’imaginer votre club fonctionner sans accroc si vos habitudes étaient bouleversées : autres lieux, autres canaux, autres besoins. C’est précisément ce que provoque une crise, ce qui fait de ce domaine une priorité.",
+        "building": "Vous parvenez déjà à toucher et à mobiliser la plupart des participants, mais pas encore dans toutes les situations possibles. Un peu plus de souplesse dans la manière et le lieu où vous organisez vos activités comblerait cet écart.",
+        "strong": "Votre club peut atteindre ses membres où qu’ils soient – dans le quartier, en ligne, en personne – et dispose des relations nécessaires pour le faire. C’est exactement cette souplesse qui maintient la participation en vie malgré les perturbations."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Votre club repose actuellement sur très peu de sources de revenus, une position fragile si l’une d’elles disparaît. C’est souvent le facteur qui décide si un club survit à un vrai choc : mieux vaut s’y attaquer tôt.",
+        "building": "Il existe une certaine résilience financière, mais pas assez diversifiée pour absorber un coup dur. Élargir votre éventail de financements et de partenaires allégerait la pression sur chaque source.",
+        "strong": "Vos financements sont réellement diversifiés : perdre un sponsor ou une subvention ne vous mettrait pas à terre. Continuez simplement à surveiller ce point, car la diversification a tendance à se réduire discrètement si personne ne la suit."
+      },
+      "GOVERNANCE": {
+        "priority": "Les décisions reposent peut-être aujourd’hui sur trop peu de personnes, avec peu de structures pour écouter les membres que vous servez. En temps de crise, c’est justement là que la diversité des points de vue et la redevabilité externe comptent le plus : mieux vaut s’en occuper avant d’en avoir besoin.",
+        "building": "Il existe une base solide de bonne gouvernance, mais la voix des participants et la redevabilité externe ne sont pas encore pleinement intégrées. Les renforcer rendra vos décisions plus solides lorsque la pression monte.",
+        "strong": "Votre direction reflète la communauté que vous servez, avec de vraies structures d’écoute et de redevabilité. C’est un véritable atout quand il faut prendre des décisions rapides et dignes de confiance."
+      },
+      "FACILITIES": {
+        "priority": "Si votre lieu habituel devenait indisponible demain, il n’est pas encore certain que votre club pourrait continuer. C’est un scénario de crise fréquent : développer de vraies alternatives – à distance, en plein air, dans des locaux prêtés – mérite une attention rapide.",
+        "building": "Vous avez une certaine expérience des activités en dehors de votre cadre habituel, mais ce n’est pas encore un réflexe. Un peu plus de pratique et quelques sites partenaires supplémentaires rendraient cela bien plus fiable.",
+        "strong": "Votre club sait déjà continuer sans ses infrastructures habituelles – à distance, en plein air ou chez des partenaires. Cette capacité d’adaptation est un vrai atout face à l’imprévu."
+      },
+      "COOPERATION": {
+        "priority": "Pour l’instant, votre club avance en grande partie seul : peu des partenariats qui vous permettraient de vous appuyer sur d’autres en cas de crise sont déjà en place. Construire dès maintenant des relations extérieures, c’est ne pas repartir de zéro au moment où vous aurez le plus besoin d’aide.",
+        "building": "Votre club a quelques partenariats externes, mais ils ne sont pas encore assez étendus dans la communauté pour qu’on puisse compter dessus. Élargir ce réseau – écoles, financeurs, autres clubs, fédérations – vous donnerait davantage d’appuis sous pression.",
+        "strong": "Votre club est réellement bien connecté : des partenariats avec des écoles, des financeurs, d’autres clubs et des fédérations vous offrent un large réseau sur lequel compter. C’est un vrai atout quand votre club a besoin d’une aide extérieure rapidement."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Guide de résilience face aux crises",
+    "intro_trigger": "Comment fonctionne ce guide",
+    "intro_html": "<p>Une <strong>carte numérique</strong> d’actions recommandées pour aider les clubs sportifs à rester résilients en temps de crise. Les clubs sportifs doivent rester résilients pendant les crises afin d’offrir du sport, de la continuité et un soutien social à leur communauté dans les moments difficiles et/ou une fois la crise passée.</p><p>Filtrez le guide ci-dessous en sélectionnant le public cible et/ou la crise qui concerne votre club, puis explorez les actions recommandées.</p><p class=\"mb-0\">Vous pouvez aussi compléter d’abord l’<a href=\"index.html\" target=\"_blank\" rel=\"noopener\">outil d’autoévaluation</a>. Une fois que vous savez quel domaine de votre club renforcer, explorez l’outil ci-dessous pour trouver les actions recommandées.</p>",
+    "heading": "GUIDE DE RÉSILIENCE FACE AUX CRISES",
+    "search_placeholder": "Rechercher des bonnes pratiques…",
+    "filter_stage": "Phase de crise",
+    "filter_dev": "Domaine de développement",
+    "filter_crisis": "Type de crise",
+    "filter_target": "Public cible",
+    "image_coming_soon": "Image bientôt disponible",
+    "download_pdf": "Télécharger le PDF",
+    "overview": "Présentation",
+    "guidelines": "Recommandations",
+    "cooperation_guidance": "Conseils de coopération",
+    "case_example": "Exemple concret",
+    "case_pending_lead": "Bientôt disponible",
+    "case_pending_text": "Nous recueillons des exemples concrets auprès des partenaires du projet SURE pour cette recommandation. Votre organisation l’a-t-elle mise en pratique ? Nous serions ravis d’en entendre parler.",
+    "sources": "Sources et ressources",
+    "close": "Fermer"
+  },
+  "pdf": {
+    "page": "Page {n}",
+    "no_data": "Aucune donnée à afficher.",
+    "guide_header": "GUIDE DE RÉSILIENCE FACE AUX CRISES",
+    "untitled": "Action sans titre",
+    "meta_stage": "Phase de crise",
+    "meta_dev": "Domaine de développement",
+    "meta_crisis": "Type de crise",
+    "meta_target": "Public cible",
+    "overview": "Présentation",
+    "guidelines": "Recommandations",
+    "cooperation_guidance": "Conseils de coopération",
+    "case_example": "Exemple concret",
+    "case_pending": "Bientôt disponible – nous recueillons des exemples concrets auprès des partenaires du projet SURE pour cette recommandation.",
+    "sources": "Sources et ressources",
+    "results_title": "Outil d’évaluation SURE – Résultats",
+    "generated": "Généré le",
+    "competency_summary": "Synthèse par domaine",
+    "col_competency": "Domaine",
+    "col_score": "Score",
+    "col_status": "Statut",
+    "col_questions": "Questions",
+    "question_details": "Détail des questions",
+    "answer": "Réponse",
+    "not_answered": "Sans réponse"
+  }
+}
