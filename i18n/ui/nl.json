@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Taal",
+    "sure_logo_alt": "SURE-project",
+    "eu_logo_alt": "Medegefinancierd door de Europese Unie",
+    "eu_disclaimer": "Gefinancierd door de Europese Unie. De hier geuite standpunten en meningen zijn echter uitsluitend die van de auteur(s) en weerspiegelen niet noodzakelijkerwijs die van de Europese Unie of het Europees Uitvoerend Agentschap onderwijs en cultuur (EACEA). Noch de Europese Unie, noch het EACEA kan ervoor verantwoordelijk worden gehouden.",
+    "competency": {
+      "SOCIAL SUPPORT": "Sociale steun",
+      "COACHING": "Coaching",
+      "PARTICIPATION": "Deelname",
+      "FINANCIAL STABILITY": "Financiële stabiliteit",
+      "GOVERNANCE": "Bestuur",
+      "FACILITIES": "Accommodatie",
+      "COOPERATION": "Samenwerking"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Voorbereiding op crisis",
+      "RESPONSE TO CRISIS": "Reactie op crisis"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Natuurrampen",
+      "CONFLICT": "Conflict",
+      "PANDEMICS": "Pandemieën",
+      "ECONOMIC CRISIS": "Economische crisis",
+      "ECONOMIC CRISES": "Economische crises"
+    },
+    "target_group": {
+      "CHILDREN": "Kinderen",
+      "WOMEN": "Vrouwen",
+      "LOW-INCOME": "Laag inkomen",
+      "LOW INCOME": "Laag inkomen",
+      "REFUGEES AND MIGRANTS": "Vluchtelingen en migranten"
+    }
+  },
+  "eval": {
+    "page_title": "Zelfevaluatietool",
+    "intro_trigger": "Zo werkt deze vragenlijst",
+    "intro_html": "<p>Deze vragenlijst helpt sportclubs en hun medewerkers inzicht te krijgen in hun huidige veerkracht en hun voorbereiding op een crisis.</p><p>Lees de stellingen en <strong>beantwoord alle vragen eerlijk</strong> op een schaal van 1 tot 5, waarbij 1 = Helemaal oneens en 5 = Helemaal eens. De vragen verschijnen in willekeurige volgorde.</p><p>Als u alle vragen hebt beantwoord, krijgt u een rapport over welke onderdelen van de club het meest veerkrachtig zijn en welke versterking nodig hebben. Klik op ‘Downloaden’ om de resultaten later opnieuw te bekijken.</p><p>Via de links in het rapport vindt u praktische aanbevelingen en acties in de <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Gids voor crisisbestendigheid</a>.</p><p class=\"mb-0\">Let op: de tool slaat uw antwoorden en voortgang niet op.</p>",
+    "heading": "SURE-EVALUATIETOOL",
+    "track_label": "Vraag {n} van {total}",
+    "all_answered": "Alle vragen beantwoord",
+    "percent_complete": "{pct}% voltooid",
+    "progress_aria": "Voortgang van de vragenlijst",
+    "pip_current": "Vraag {n}, huidige vraag",
+    "pip_done": "Vraag {n}, beantwoord, tik om terug te kijken",
+    "pip_locked": "Vraag {n}, nog niet bereikt",
+    "scale_low": "Helemaal oneens",
+    "scale_high": "Helemaal eens",
+    "results_eyebrow": "Uw resultaten",
+    "results_title": "Het veerkrachtprofiel van uw club",
+    "download": "Resultaten downloaden",
+    "restart": "Evaluatie opnieuw starten",
+    "breakdown_eyebrow": "Volledig overzicht",
+    "breakdown_title": "Resultaten per domein",
+    "breakdown_intro": "Elk domein krijgt een score op 5 en een kleur: rood/oranje/groen voor zwak/gemiddeld/sterk.",
+    "based_on": {
+      "one": "Gebaseerd op {n} vraag",
+      "other": "Gebaseerd op {n} vragen"
+    },
+    "explore_all": "Meer aanbevelingen om het domein ‘{competency}’ te versterken in de Gids voor crisisbestendigheid",
+    "chart_series": "Uw score",
+    "tier": {
+      "priority": {
+        "label": "Prioriteit",
+        "copy": "Vraagt gerichte aandacht – een prioriteit voor de voorbereiding op crises.",
+        "actions": "Begin hier"
+      },
+      "building": {
+        "label": "In opbouw",
+        "copy": "Er ligt een stevige basis. Blijf die versterken.",
+        "actions": "Ontdek de volgende stappen"
+      },
+      "strong": {
+        "label": "Sterk punt",
+        "copy": "Een echte sterkte – goed voorbereid op een crisis.",
+        "actions": "Ga verder"
+      }
+    },
+    "verdict": {
+      "priority": "Op dit moment zouden deze domeinen het moeilijk hebben onder echte druk: {list}. Dat is geen oordeel, maar een vertrekpunt. Werk eerst aan deze domeinen; zij beschermen uw club het meest wanneer het erop aankomt.",
+      "building_with_priority": "Uw club heeft een echte basis, maar deze domeinen vragen nog gerichte aandacht voordat u zich crisisbestendig kunt noemen: {list}. Begin daar.",
+      "building": "Uw club heeft een echte basis, maar de veerkracht is nog ongelijk verdeeld. Deze domeinen hebben baat bij wat extra versterking: {list}.",
+      "strong": "Uw club staat er goed voor om een crisis te doorstaan. Houd deze domeinen in de gaten, zodat de sterke punten van vandaag niet ongemerkt afbrokkelen: {list}."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Medewerkers en trainers hebben nu misschien geen duidelijke, zekere manier om te zien wanneer een deelnemer het moeilijk heeft, of weten niet naar wie ze die persoon kunnen doorverwijzen. Dat gat telt juist het zwaarst wanneer het moeilijk wordt – wie er nu aan werkt, zorgt dat later minder mensen tussen wal en schip raken.",
+        "building": "Een deel van de alertheid en de externe samenwerkingen die mensen steunen is er al, maar nog niet consequent. Een duidelijkere doorverwijsroutine en nauwere banden met lokale diensten maken van goede bedoelingen een betrouwbaar vangnet.",
+        "strong": "Uw club weet al hoe ze voor haar mensen zorgt – medewerkers zijn alert en u hebt echte samenwerkingen om op terug te vallen. Het loont om dit regelmatig te bekijken, want deze paraatheid kan ongemerkt verslappen als ze niet wordt onderhouden."
+      },
+      "COACHING": {
+        "priority": "Trainers merken meestal als eersten dat er iets mis is, maar die van u hebben misschien nog niet de opleiding of de ondersteuning om ernaar te handelen. Investeren in dit domein loont overal – zelfverzekerde trainers maken de hele club stabieler.",
+        "building": "Uw trainers hebben een deel van wat ze nodig hebben, maar bijscholing en collegiale steun zijn nog geen routine. Iets meer structuur – regelmatige gesprekken, een duidelijke route om zorgen te melden – maakt van een goed gevoel een betrouwbare werkwijze.",
+        "strong": "Uw trainers zijn goed opgeleid en goed ondersteund, en weten precies bij wie ze terechtkunnen als er iets speelt. Dat is een echte sterkte – ze staan er niet alleen voor."
+      },
+      "PARTICIPATION": {
+        "priority": "Het is moeilijk voor te stellen dat uw club soepel blijft draaien als de vaste routines wegvallen – andere plekken, andere kanalen, andere behoeften. Dat is precies wat een crisis veroorzaakt, en daarom verdient dit domein voorrang.",
+        "building": "U bereikt en betrekt de meeste deelnemers al, alleen nog niet in elke situatie die zich kan voordoen. Iets meer flexibiliteit in hoe en waar u activiteiten organiseert, zou dat gat dichten.",
+        "strong": "Uw club bereikt haar mensen waar ze ook zijn – in de buurt, online, ter plaatse – en heeft de relaties om dat waar te maken. Juist die flexibiliteit houdt de deelname levend bij verstoringen."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Uw club steunt nu op heel weinig inkomstenbronnen, en dat is kwetsbaar als er één wegvalt. Vaak is dit dé factor die bepaalt of een club een echte schok overleeft – het loont om er vroeg mee aan de slag te gaan.",
+        "building": "Er is enige financiële veerkracht, maar niet genoeg gespreid om een zware klap op te vangen. Een bredere mix van financiering en partners zou de druk op elke afzonderlijke bron verlichten.",
+        "strong": "Uw financiering is echt gespreid, dus het verlies van één sponsor of subsidie zou u niet ten val brengen. Blijf het wel volgen – spreiding heeft de neiging ongemerkt te krimpen als niemand erop let."
+      },
+      "GOVERNANCE": {
+        "priority": "Beslissingen liggen nu misschien bij te weinig mensen, met weinig structuur om te horen wat de leden vinden. In een crisis tellen juist diverse inbreng en externe verantwoording het zwaarst – pak dit aan voordat u het nodig hebt.",
+        "building": "Er is een stevige basis van goed bestuur, maar de stem van deelnemers en externe verantwoording zijn nog niet volledig ingebed. Dat versterken maakt uw beslissingen weerbaarder wanneer de druk toeneemt.",
+        "strong": "Uw bestuur weerspiegelt de gemeenschap die u dient, met echte structuren om te luisteren en verantwoording af te leggen. Dat is een echt voordeel wanneer snelle beslissingen waarop men kan vertrouwen het meest nodig zijn."
+      },
+      "FACILITIES": {
+        "priority": "Als uw vaste locatie morgen niet meer beschikbaar zou zijn, is het nog niet duidelijk of uw club door zou kunnen gaan. Dat is een veelvoorkomend crisisscenario, dus echte alternatieven opbouwen – op afstand, buiten, in geleende ruimtes – verdient op korte termijn aandacht.",
+        "building": "U hebt enige ervaring met activiteiten buiten uw gewone omgeving, maar het gaat nog niet vanzelf. Wat meer oefening en een paar extra partnerlocaties maken dit veel betrouwbaarder.",
+        "strong": "Uw club weet al hoe ze door kan gaan zonder haar vaste accommodatie – op afstand, buiten of bij partners. Dat aanpassingsvermogen is een echte troef wanneer het onverwachte gebeurt."
+      },
+      "COOPERATION": {
+        "priority": "Op dit moment staat uw club er grotendeels alleen voor – er zijn nog weinig samenwerkingen waarop u in een crisis kunt leunen. Wie nu externe relaties opbouwt, hoeft niet van nul te beginnen wanneer hulp het hardst nodig is.",
+        "building": "Uw club heeft enkele externe samenwerkingen, maar die zijn nog niet breed genoeg in de gemeenschap verankerd om op te kunnen bouwen. Een breder netwerk – scholen, financiers, andere clubs, sportbonden – geeft u meer houvast onder druk.",
+        "strong": "Uw club is echt goed verbonden – samenwerkingen met scholen, financiers, andere clubs en sportbonden geven u een breed netwerk om op terug te vallen. Dat is een echte troef wanneer uw club snel hulp van buitenaf nodig heeft."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Gids voor crisisbestendigheid",
+    "intro_trigger": "Zo werkt deze gids",
+    "intro_html": "<p>Een <strong>digitale kaart</strong> met aanbevolen acties om sportclubs veerkrachtig te houden in tijden van crisis. Sportclubs moeten in crisistijd veerkrachtig blijven om hun gemeenschap sport, continuïteit en sociale steun te bieden in moeilijke tijden en/of wanneer de crisis voorbij is.</p><p>Filter de gids hieronder op de doelgroep en/of de crisis die voor uw club relevant is en ontdek de aanbevolen acties.</p><p class=\"mb-0\">U kunt ook eerst de <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">zelfevaluatietool</a> invullen. Zodra u weet welk onderdeel van uw club versterking nodig heeft, vindt u hieronder de aanbevolen acties.</p>",
+    "heading": "GIDS VOOR CRISISBESTENDIGHEID",
+    "search_placeholder": "Zoek goede praktijken…",
+    "filter_stage": "Crisisfase",
+    "filter_dev": "Ontwikkelingsdomein",
+    "filter_crisis": "Soort crisis",
+    "filter_target": "Doelgroep",
+    "image_coming_soon": "Afbeelding volgt binnenkort",
+    "download_pdf": "PDF downloaden",
+    "overview": "Overzicht",
+    "guidelines": "Richtlijnen",
+    "cooperation_guidance": "Tips voor samenwerking",
+    "case_example": "Praktijkvoorbeeld",
+    "case_pending_lead": "Binnenkort beschikbaar",
+    "case_pending_text": "We verzamelen echte voorbeelden van partners van het SURE-project voor deze aanbeveling. Heeft uw organisatie dit in de praktijk gebracht? We horen het graag.",
+    "sources": "Bronnen en materialen",
+    "close": "Sluiten"
+  },
+  "pdf": {
+    "page": "Pagina {n}",
+    "no_data": "Geen gegevens om weer te geven.",
+    "guide_header": "GIDS VOOR CRISISBESTENDIGHEID",
+    "untitled": "Actie zonder titel",
+    "meta_stage": "Crisisfase",
+    "meta_dev": "Ontwikkelingsdomein",
+    "meta_crisis": "Soort crisis",
+    "meta_target": "Doelgroep",
+    "overview": "Overzicht",
+    "guidelines": "Richtlijnen",
+    "cooperation_guidance": "Tips voor samenwerking",
+    "case_example": "Praktijkvoorbeeld",
+    "case_pending": "Binnenkort beschikbaar – we verzamelen echte voorbeelden van partners van het SURE-project voor deze aanbeveling.",
+    "sources": "Bronnen en materialen",
+    "results_title": "SURE-evaluatietool – Resultaten",
+    "generated": "Aangemaakt",
+    "competency_summary": "Overzicht per domein",
+    "col_competency": "Domein",
+    "col_score": "Score",
+    "col_status": "Status",
+    "col_questions": "Vragen",
+    "question_details": "Vragen in detail",
+    "answer": "Antwoord",
+    "not_answered": "Niet beantwoord"
+  }
+}
