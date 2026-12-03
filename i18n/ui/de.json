@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Sprache",
+    "sure_logo_alt": "SURE-Projekt",
+    "eu_logo_alt": "Kofinanziert von der Europäischen Union",
+    "eu_disclaimer": "Finanziert von der Europäischen Union. Die geäußerten Ansichten und Meinungen entsprechen jedoch ausschließlich denen des Autors bzw. der Autoren und spiegeln nicht zwingend die der Europäischen Union oder der Europäischen Exekutivagentur für Bildung und Kultur (EACEA) wider. Weder die Europäische Union noch die EACEA können dafür verantwortlich gemacht werden.",
+    "competency": {
+      "SOCIAL SUPPORT": "Soziale Unterstützung",
+      "COACHING": "Coaching",
+      "PARTICIPATION": "Teilhabe",
+      "FINANCIAL STABILITY": "Finanzielle Stabilität",
+      "GOVERNANCE": "Vereinsführung",
+      "FACILITIES": "Sportstätten",
+      "COOPERATION": "Kooperation"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Krisenvorsorge",
+      "RESPONSE TO CRISIS": "Krisenreaktion"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Naturkatastrophen",
+      "CONFLICT": "Konflikte",
+      "PANDEMICS": "Pandemien",
+      "ECONOMIC CRISIS": "Wirtschaftskrise",
+      "ECONOMIC CRISES": "Wirtschaftskrisen"
+    },
+    "target_group": {
+      "CHILDREN": "Kinder",
+      "WOMEN": "Frauen",
+      "LOW-INCOME": "Geringes Einkommen",
+      "LOW INCOME": "Geringes Einkommen",
+      "REFUGEES AND MIGRANTS": "Geflüchtete und Migrant:innen"
+    }
+  },
+  "eval": {
+    "page_title": "Selbstevaluierungstool",
+    "intro_trigger": "So funktioniert der Fragebogen",
+    "intro_html": "<p>Dieser Fragebogen hilft Sportvereinen und ihren Mitarbeitenden, ihre aktuelle Resilienz und Krisenvorsorge einzuschätzen.</p><p>Lesen Sie die Aussagen und <strong>beantworten Sie alle Fragen ehrlich</strong> auf einer Skala von 1 bis 5, wobei 1 = Stimme überhaupt nicht zu und 5 = Stimme voll und ganz zu. Die Fragen erscheinen in zufälliger Reihenfolge.</p><p>Nachdem Sie alle Fragen beantwortet haben, erhalten Sie einen Bericht darüber, welche Bereiche Ihres Vereins am widerstandsfähigsten sind und welche gestärkt werden sollten. Klicken Sie auf „Herunterladen“, um die Ergebnisse später erneut ansehen zu können.</p><p>Über die Links im Bericht gelangen Sie zu praktischen Empfehlungen und Maßnahmen im <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Leitfaden für Krisenresilienz</a>.</p><p class=\"mb-0\">Bitte beachten Sie: Das Tool speichert weder Ihre Antworten noch Ihren Fortschritt.</p>",
+    "heading": "SURE-EVALUIERUNGSTOOL",
+    "track_label": "Frage {n} von {total}",
+    "all_answered": "Alle Fragen beantwortet",
+    "percent_complete": "{pct} % abgeschlossen",
+    "progress_aria": "Fortschritt",
+    "pip_current": "Frage {n}, aktuell",
+    "pip_done": "Frage {n}, beantwortet, zum Überprüfen antippen",
+    "pip_locked": "Frage {n}, noch nicht erreicht",
+    "scale_low": "Stimme überhaupt nicht zu",
+    "scale_high": "Stimme voll und ganz zu",
+    "results_eyebrow": "Ihre Ergebnisse",
+    "results_title": "Das Resilienzprofil Ihres Vereins",
+    "download": "Ergebnisse herunterladen",
+    "restart": "Evaluierung neu starten",
+    "breakdown_eyebrow": "Detailauswertung",
+    "breakdown_title": "Auswertung nach Kompetenzbereichen",
+    "breakdown_intro": "Jeder Bereich wird mit bis zu 5 Punkten bewertet und rot/gelb/grün für schwach/mittel/stark markiert.",
+    "based_on": {
+      "one": "Basierend auf {n} Frage",
+      "other": "Basierend auf {n} Fragen"
+    },
+    "explore_all": "Weitere Empfehlungen zum Bereich {competency} im Leitfaden für Krisenresilienz",
+    "chart_series": "Ihr Ergebnis",
+    "tier": {
+      "priority": {
+        "label": "Vorrangiger Handlungsbedarf",
+        "copy": "Braucht gezielte Aufmerksamkeit – ein vorrangiger Bereich für die Krisenvorsorge.",
+        "actions": "Hier beginnen"
+      },
+      "building": {
+        "label": "Im Aufbau",
+        "copy": "Eine solide Grundlage ist vorhanden. Bauen Sie weiter darauf auf.",
+        "actions": "Nächste Schritte entdecken"
+      },
+      "strong": {
+        "label": "Gut aufgestellt",
+        "copy": "Eine echte Stärke – gut auf eine Krise vorbereitet.",
+        "actions": "Noch weiter gehen"
+      }
+    },
+    "verdict": {
+      "priority": "Derzeit würden die Bereiche {list} echtem Druck kaum standhalten. Das ist kein Urteil, sondern ein Ausgangspunkt. Arbeiten Sie zuerst an diesen Bereichen – sie schützen Ihren Verein am meisten, wenn es darauf ankommt.",
+      "building_with_priority": "Ihr Verein hat ein echtes Fundament, doch die Bereiche {list} brauchen noch gezielte Aufmerksamkeit, bevor Sie sich als krisenfest bezeichnen können. Beginnen Sie dort.",
+      "building": "Ihr Verein hat ein echtes Fundament, doch die Resilienz ist noch ungleich verteilt – die Bereiche {list} würden von etwas mehr Verstärkung profitieren.",
+      "strong": "Ihr Verein ist gut aufgestellt, um eine Krise zu überstehen. Behalten Sie die Bereiche {list} im Blick, damit die heutigen Stärken nicht unbemerkt nachlassen."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "Derzeit fehlt Mitarbeitenden und Trainer:innen möglicherweise ein klarer, sicherer Weg, um zu erkennen, wenn es Teilnehmenden schlecht geht, und zu wissen, an wen sie sich wenden können. Diese Lücke zählt genau dann am meisten, wenn es schwierig wird – wer jetzt daran arbeitet, verliert später weniger Menschen aus dem Blick.",
+        "building": "Ein Teil des Bewusstseins und der externen Partnerschaften, die Menschen Halt geben, ist vorhanden, aber noch nicht durchgängig. Ein klarerer Ablauf für Weitervermittlungen und engere Verbindungen zu lokalen Diensten machen aus guten Absichten ein verlässliches Sicherheitsnetz.",
+        "strong": "Ihr Verein weiß bereits, wie er sich um seine Mitglieder kümmert – die Mitarbeitenden sind aufmerksam, und Sie haben echte Partnerschaften, auf die Sie sich stützen können. Eine regelmäßige Überprüfung lohnt sich, denn diese Bereitschaft kann unbemerkt nachlassen, wenn sie nicht gepflegt wird."
+      },
+      "COACHING": {
+        "priority": "Trainer:innen bemerken meist als Erste, wenn etwas nicht stimmt, doch Ihren Trainer:innen fehlen möglicherweise noch die Ausbildung oder die Rückendeckung, um zu handeln. Eine Investition hier zahlt sich überall aus – sichere Trainer:innen machen den ganzen Verein stabiler.",
+        "building": "Ihre Trainer:innen haben einiges von dem, was sie brauchen, aber Fortbildung und kollegiale Unterstützung sind noch keine Routine. Etwas mehr Struktur – regelmäßiger Austausch, ein klarer Eskalationsweg – macht aus gutem Gespür eine verlässliche Praxis.",
+        "strong": "Ihre Trainer:innen sind gut ausgebildet und gut unterstützt und wissen genau, an wen sie sich wenden können, wenn etwas passiert. Das ist eine echte Stärke – sie tragen die Last nicht allein."
+      },
+      "PARTICIPATION": {
+        "priority": "Es ist schwer vorstellbar, dass Ihr Verein reibungslos weiterläuft, wenn die gewohnten Abläufe gestört sind – andere Orte, andere Kanäle, andere Bedürfnisse. Genau dieses Szenario entsteht in einer Krise, deshalb sollte dieser Bereich Vorrang haben.",
+        "building": "Sie erreichen und binden die meisten Teilnehmenden bereits, nur noch nicht in jeder denkbaren Situation. Etwas mehr Flexibilität darin, wie und wo Sie Angebote durchführen, würde diese Lücke schließen.",
+        "strong": "Ihr Verein erreicht seine Menschen, wo immer sie sind – in der Nachbarschaft, online, vor Ort – und hat die Beziehungen, um das zu tragen. Genau diese Flexibilität hält die Teilnahme auch bei Störungen am Leben."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Ihr Verein stützt sich derzeit auf sehr wenige Einnahmequellen – eine fragile Lage, wenn eine davon wegfällt. Oft ist das der entscheidende Faktor, ob ein Verein einen echten Schock übersteht – es lohnt sich, früh daran zu arbeiten.",
+        "building": "Eine gewisse finanzielle Widerstandsfähigkeit ist vorhanden, aber nicht breit genug gestreut, um einen schweren Schlag abzufedern. Ein breiterer Mix aus Finanzierung und Partnern würde den Druck von jeder einzelnen Quelle nehmen.",
+        "strong": "Ihre Finanzierung ist wirklich breit aufgestellt – der Verlust eines Sponsors oder einer Förderung würde Sie nicht zu Fall bringen. Behalten Sie es dennoch im Blick: Die Streuung kann unbemerkt schrumpfen, wenn niemand darauf achtet."
+      },
+      "GOVERNANCE": {
+        "priority": "Entscheidungen liegen derzeit möglicherweise bei zu wenigen Personen, und es gibt wenig Strukturen, um die Mitglieder zu hören, für die Sie da sind. In einer Krise sind vielfältige Perspektiven und externe Rechenschaft am wichtigsten – kümmern Sie sich darum, bevor Sie es brauchen.",
+        "building": "Es gibt eine solide Grundlage guter Vereinsführung, aber die Stimme der Teilnehmenden und die externe Rechenschaft sind noch nicht vollständig verankert. Wenn Sie das stärken, werden Ihre Entscheidungen auch unter Druck tragfähiger.",
+        "strong": "Ihre Vereinsführung spiegelt die Gemeinschaft wider, für die Sie da sind, mit echten Strukturen für Zuhören und Rechenschaft. Das ist ein echter Vorteil, wenn schnelle, vertrauenswürdige Entscheidungen gefragt sind."
+      },
+      "FACILITIES": {
+        "priority": "Wenn Ihre übliche Sportstätte morgen nicht mehr verfügbar wäre, ist noch unklar, ob Ihr Verein weitermachen könnte. Das ist ein häufiges Krisenszenario – echte Alternativen (online, im Freien, in geliehenen Räumen) verdienen daher zeitnah Aufmerksamkeit.",
+        "building": "Sie haben bereits etwas Erfahrung damit, Angebote außerhalb Ihres gewohnten Rahmens durchzuführen, aber es ist noch nicht selbstverständlich. Etwas mehr Übung und ein paar zusätzliche Partnerstätten würden das deutlich verlässlicher machen.",
+        "strong": "Ihr Verein weiß bereits, wie er ohne seine gewohnten Sportstätten weitermacht – online, im Freien oder bei Partnern. Diese Anpassungsfähigkeit ist ein echter Gewinn, wenn das Unerwartete eintritt."
+      },
+      "COOPERATION": {
+        "priority": "Derzeit ist Ihr Verein weitgehend auf sich allein gestellt – es gibt erst wenige Partnerschaften, auf die Sie sich in einer Krise stützen könnten. Wer jetzt externe Beziehungen aufbaut, muss nicht bei null anfangen, wenn Hilfe am dringendsten gebraucht wird.",
+        "building": "Ihr Verein hat einige externe Partnerschaften, aber sie sind noch nicht breit genug in der Gemeinschaft verankert, um sich darauf verlassen zu können. Ein breiteres Netzwerk – Schulen, Fördergeber, andere Vereine, Verbände – gibt Ihnen unter Druck mehr Rückhalt.",
+        "strong": "Ihr Verein ist wirklich gut vernetzt – Partnerschaften mit Schulen, Fördergebern, anderen Vereinen und Verbänden bieten Ihnen ein breites Netzwerk. Das ist ein echter Gewinn, wenn Ihr Verein schnell Hilfe von außen braucht."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Leitfaden für Krisenresilienz",
+    "intro_trigger": "So funktioniert der Leitfaden",
+    "intro_html": "<p>Eine <strong>digitale Landkarte</strong> empfohlener Maßnahmen, mit denen Sportvereine in Krisenzeiten widerstandsfähig bleiben. Sportvereine müssen in Krisen widerstandsfähig bleiben, um ihrer Gemeinschaft in schwierigen Zeiten und nach der Krise Sport, Kontinuität und soziale Unterstützung bieten zu können.</p><p>Filtern Sie den Leitfaden unten nach der Zielgruppe und/oder der Krise, die für Ihren Verein relevant ist, und entdecken Sie die empfohlenen Maßnahmen.</p><p class=\"mb-0\">Alternativ können Sie vorab das <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">Selbstevaluierungstool</a> ausfüllen. Sobald Sie wissen, welchen Bereich Ihres Vereins Sie stärken sollten, finden Sie hier passende Maßnahmen.</p>",
+    "heading": "LEITFADEN FÜR KRISENRESILIENZ",
+    "search_placeholder": "Gute Praxisbeispiele suchen …",
+    "filter_stage": "Krisenphase",
+    "filter_dev": "Entwicklungsbereich",
+    "filter_crisis": "Krisenart",
+    "filter_target": "Zielgruppe",
+    "image_coming_soon": "Bild folgt in Kürze",
+    "download_pdf": "PDF herunterladen",
+    "overview": "Überblick",
+    "guidelines": "Leitlinien",
+    "cooperation_guidance": "Hinweise zur Kooperation",
+    "case_example": "Praxisbeispiel",
+    "case_pending_lead": "Folgt in Kürze",
+    "case_pending_text": "Wir sammeln echte Beispiele von SURE-Projektpartnern zu dieser Empfehlung. Hat Ihre Organisation das bereits umgesetzt? Wir freuen uns, davon zu hören.",
+    "sources": "Quellen und Ressourcen",
+    "close": "Schließen"
+  },
+  "pdf": {
+    "page": "Seite {n}",
+    "no_data": "Keine Daten zur Anzeige vorhanden.",
+    "guide_header": "LEITFADEN FÜR KRISENRESILIENZ",
+    "untitled": "Maßnahme ohne Titel",
+    "meta_stage": "Krisenphase",
+    "meta_dev": "Entwicklungsbereich",
+    "meta_crisis": "Krisenart",
+    "meta_target": "Zielgruppe",
+    "overview": "Überblick",
+    "guidelines": "Leitlinien",
+    "cooperation_guidance": "Hinweise zur Kooperation",
+    "case_example": "Praxisbeispiel",
+    "case_pending": "Folgt in Kürze – wir sammeln echte Beispiele von SURE-Projektpartnern zu dieser Empfehlung.",
+    "sources": "Quellen und Ressourcen",
+    "results_title": "SURE-Evaluierungstool – Ergebnisse",
+    "generated": "Erstellt",
+    "competency_summary": "Übersicht der Kompetenzbereiche",
+    "col_competency": "Kompetenzbereich",
+    "col_score": "Punkte",
+    "col_status": "Status",
+    "col_questions": "Fragen",
+    "question_details": "Fragen im Detail",
+    "answer": "Antwort",
+    "not_answered": "Nicht beantwortet"
+  }
+}

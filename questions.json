@@ -28,7 +28,7 @@
     {
       "Question_ID": "2.1",
       "Competency": "Coaching",
-      "Question_Text": "Coaches who to contact within the organisation to get additional support for a participant.",
+      "Question_Text": "Coaches know who to contact within the organisation to get additional support for a participant.",
       "Weight": 15,
       "Max_Score": "RS_5_STANDARD",
       "Result": null
