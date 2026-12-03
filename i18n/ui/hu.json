@@ -1,0 +1,170 @@
+{
+  "common": {
+    "language": "Nyelv",
+    "sure_logo_alt": "SURE projekt",
+    "eu_logo_alt": "Az Európai Unió társfinanszírozásával",
+    "eu_disclaimer": "Az Európai Unió finanszírozásával. Az itt szereplő vélemények és állítások a szerző(k) álláspontját tükrözik, és nem feltétlenül egyeznek meg az Európai Unió vagy az Európai Oktatási és Kulturális Végrehajtó Ügynökség (EACEA) hivatalos álláspontjával. Sem az Európai Unió, sem az EACEA nem vonható felelősségre miattuk.",
+    "competency": {
+      "SOCIAL SUPPORT": "Szociális támogatás",
+      "COACHING": "Edzői munka",
+      "PARTICIPATION": "Részvétel",
+      "FINANCIAL STABILITY": "Pénzügyi stabilitás",
+      "GOVERNANCE": "Irányítás",
+      "FACILITIES": "Létesítmények",
+      "COOPERATION": "Együttműködés"
+    },
+    "crisis_stage": {
+      "PREPARATION FOR CRISIS": "Felkészülés a válságra",
+      "RESPONSE TO CRISIS": "Válaszadás a válságra"
+    },
+    "crisis_type": {
+      "NATURAL DISASTERS": "Természeti katasztrófák",
+      "CONFLICT": "Konfliktusok",
+      "PANDEMICS": "Járványok",
+      "ECONOMIC CRISIS": "Gazdasági válság",
+      "ECONOMIC CRISES": "Gazdasági válságok"
+    },
+    "target_group": {
+      "CHILDREN": "Gyermekek",
+      "WOMEN": "Nők",
+      "LOW-INCOME": "Alacsony jövedelműek",
+      "LOW INCOME": "Alacsony jövedelműek",
+      "REFUGEES AND MIGRANTS": "Menekültek és migránsok"
+    }
+  },
+  "eval": {
+    "page_title": "Önértékelő eszköz",
+    "intro_trigger": "Hogyan működik a kérdőív",
+    "intro_html": "<p>Ez a kérdőív segít a sportegyesületeknek és munkatársaiknak felmérni, mennyire ellenállók és mennyire felkészültek jelenleg egy válságra.</p><p>Olvassa el az állításokat, és <strong>válaszoljon őszintén minden kérdésre</strong> egy 1-től 5-ig terjedő skálán, ahol 1 = Egyáltalán nem értek egyet, 5 = Teljes mértékben egyetértek. A kérdések véletlenszerű sorrendben jelennek meg.</p><p>Miután minden kérdésre válaszolt, jelentést kap arról, hogy az egyesület mely területei a legellenállóbbak, és melyeket kell megerősíteni. Kattintson a „Letöltés” gombra, hogy később is visszanézhesse az eredményeket.</p><p>A jelentésben található hivatkozásokon keresztül gyakorlati javaslatokat és teendőket talál a <a href=\"good.html\" target=\"_blank\" rel=\"noopener\">Válságállósági útmutatóban</a>.</p><p class=\"mb-0\">Kérjük, vegye figyelembe: az eszköz nem menti el a válaszait és az előrehaladását.</p>",
+    "heading": "SURE ÉRTÉKELŐ ESZKÖZ",
+    "track_label": "{n}. kérdés / {total}",
+    "all_answered": "Minden kérdés megválaszolva",
+    "percent_complete": "{pct}% kész",
+    "progress_aria": "Előrehaladás a kérdőívben",
+    "pip_current": "{n}. kérdés, aktuális",
+    "pip_done": "{n}. kérdés, megválaszolva, koppintson az áttekintéshez",
+    "pip_locked": "{n}. kérdés, még nem elérhető",
+    "scale_low": "Egyáltalán nem értek egyet",
+    "scale_high": "Teljes mértékben egyetértek",
+    "results_eyebrow": "Az Ön eredményei",
+    "results_title": "Egyesülete ellenállóképességi profilja",
+    "download": "Eredmények letöltése",
+    "restart": "Értékelés újrakezdése",
+    "breakdown_eyebrow": "Részletes áttekintés",
+    "breakdown_title": "Eredmények területenként",
+    "breakdown_intro": "Minden terület legfeljebb 5 pontot kap, és piros/sárga/zöld színnel jelöljük a gyenge/közepes/erős eredményt.",
+    "based_on": {
+      "one": "{n} kérdés alapján",
+      "other": "{n} kérdés alapján"
+    },
+    "explore_all": "További javaslatok a(z) „{competency}” terület fejlesztéséhez a Válságállósági útmutatóban",
+    "chart_series": "Az Ön eredménye",
+    "tier": {
+      "priority": {
+        "label": "Kiemelt terület",
+        "copy": "Célzott figyelmet igényel – kiemelt terület a válságra való felkészülésben.",
+        "actions": "Kezdje itt"
+      },
+      "building": {
+        "label": "Fejlődő terület",
+        "copy": "Szilárd alapok vannak. Erősítse tovább őket.",
+        "actions": "Következő lépések"
+      },
+      "strong": {
+        "label": "Erősség",
+        "copy": "Valódi erősség – jól felkészült egy válságra.",
+        "actions": "Lépjen tovább"
+      }
+    },
+    "verdict": {
+      "priority": "Jelenleg a következő területek nehezen bírnák a valódi nyomást: {list}. Ez nem ítélet, hanem kiindulópont. Először ezekkel a területekkel foglalkozzon – ezek védik leginkább az egyesületet, amikor igazán számít.",
+      "building_with_priority": "Egyesületének valódi alapjai vannak, de a következő területek még célzott figyelmet igényelnek, mielőtt válságra felkészültnek tekinthetik magukat: {list}. Ott kezdje.",
+      "building": "Egyesületének valódi alapjai vannak, de az ellenállóképesség még egyenetlen. A következő területeket érdemes tovább erősíteni: {list}.",
+      "strong": "Egyesülete jó helyzetben van egy válság átvészeléséhez. Figyelje a következő területeket, hogy a mai erősségek ne kopjanak el észrevétlenül: {list}."
+    },
+    "competency_copy": {
+      "SOCIAL SUPPORT": {
+        "priority": "A munkatársaknak és edzőknek jelenleg talán nincs világos, biztos módjuk felismerni, ha egy résztvevő nehézségekkel küzd, és nem tudják, kihez irányítsák. Ez a hiányosság épp akkor számít a legtöbbet, amikor nehézzé válnak a dolgok – ha most foglalkozik vele, később kevesebb ember marad segítség nélkül.",
+        "building": "Az emberek támogatásához szükséges figyelem és külső partnerségek egy része már megvan, de még nem következetes. Egy világosabb továbbirányítási rend és szorosabb kapcsolat a helyi szolgáltatásokkal a jó szándékot megbízható védőhálóvá alakítaná.",
+        "strong": "Egyesülete már tudja, hogyan gondoskodjon az embereiről – a munkatársak figyelmesek, és valódi partnerségekre támaszkodhat. Érdemes időnként áttekinteni, mert ez a felkészültség észrevétlenül gyengülhet, ha nem tartják karban."
+      },
+      "COACHING": {
+        "priority": "Általában az edzők veszik észre elsőként, ha valami nincs rendben, de az Önök edzőinek talán még nincs meg a képzésük vagy a támogatásuk a cselekvéshez. Az ide fektetett energia mindenhol megtérül – a magabiztos edzők az egész egyesületet stabilabbá teszik.",
+        "building": "Edzőiknek megvan valamennyi abból, amire szükségük van, de a képzés és a kollégák közötti támogatás még nem rutin. Egy kicsivel több struktúra – rendszeres megbeszélések, a problémák jelzésének világos útja – a jó ösztönöket megbízható gyakorlattá tenné.",
+        "strong": "Edzőik jól képzettek és jól támogatottak, és pontosan tudják, kihez fordulhatnak, ha valami történik. Ez valódi erősség – nem egyedül viszik a terhet."
+      },
+      "PARTICIPATION": {
+        "priority": "Nehéz elképzelni, hogy egyesülete zökkenőmentesen működjön, ha a megszokott rend felborulna – más helyszínek, más csatornák, más igények. Pontosan ezt a helyzetet teremti meg egy válság, ezért ez a terület elsőbbséget érdemel.",
+        "building": "A résztvevők többségét már eléri és bevonja, csak még nem minden lehetséges helyzetben. Egy kicsivel több rugalmasság abban, hogyan és hol szervezik a foglalkozásokat, megszüntetné ezt a hiányt.",
+        "strong": "Egyesülete bárhol eléri az embereit – a környéken, online, személyesen –, és megvannak hozzá a kapcsolatai is. Épp ez a rugalmasság tartja életben a részvételt a zavarok idején."
+      },
+      "FINANCIAL STABILITY": {
+        "priority": "Egyesülete jelenleg nagyon kevés bevételi forrásra támaszkodik, ami törékeny helyzet, ha valamelyik megszűnik. Gyakran ez az a tényező, amely eldönti, átvészel-e egy egyesület egy valódi sokkot – érdemes időben foglalkozni vele.",
+        "building": "Van némi pénzügyi ellenállóképesség, de nem elég sokrétű ahhoz, hogy egy komoly csapást is elviseljen. A finanszírozási források és partnerek szélesebb köre csökkentené az egyes forrásokra nehezedő nyomást.",
+        "strong": "Finanszírozása valóban sokrétű, így egy szponzor vagy támogatás elvesztése nem döntené romba. Azért továbbra is kövesse figyelemmel – a sokszínűség hajlamos észrevétlenül szűkülni, ha senki sem figyel rá."
+      },
+      "GOVERNANCE": {
+        "priority": "A döntések jelenleg talán túl kevés ember kezében vannak, és kevés a struktúra arra, hogy meghallgassák azokat a tagokat, akiket szolgálnak. Válságban épp a sokféle nézőpont és a külső elszámoltathatóság számít a legtöbbet – érdemes foglalkozni vele, mielőtt szükség lenne rá.",
+        "building": "A jó irányításnak szilárd alapjai vannak, de a résztvevők hangja és a külső elszámoltathatóság még nincs teljesen beépítve. Ezek megerősítése ellenállóbbá teszi döntéseiket, amikor nő a nyomás.",
+        "strong": "Vezetésük tükrözi azt a közösséget, amelyet szolgálnak, valódi struktúrákkal a meghallgatásra és az elszámoltathatóságra. Ez valódi előny, amikor gyors és megbízható döntésekre van szükség."
+      },
+      "FACILITIES": {
+        "priority": "Ha a megszokott helyszín holnaptól nem lenne elérhető, még nem egyértelmű, hogy az egyesület folytatni tudná-e a működését. Ez gyakori válsághelyzet, ezért a valódi alternatívák kiépítése – távolról, szabadtéren, kölcsönkapott helyszínen – a közeljövőben figyelmet érdemel.",
+        "building": "Van némi tapasztalatuk a megszokott kereteken kívüli foglalkozásokban, de ez még nem vált természetessé. Egy kis gyakorlás és néhány további partnerhelyszín sokkal megbízhatóbbá tenné ezt.",
+        "strong": "Egyesülete már tudja, hogyan működjön tovább a megszokott létesítményei nélkül – távolról, szabadtéren vagy partnereknél. Ez az alkalmazkodóképesség valódi érték, amikor váratlan dolog történik."
+      },
+      "COOPERATION": {
+        "priority": "Egyesülete jelenleg nagyrészt magára van utalva – még kevés olyan partnerség van, amelyre válságban támaszkodhatnának. Ha most építenek ki külső kapcsolatokat, nem kell a nulláról kezdeniük, amikor a legnagyobb szükségük van segítségre.",
+        "building": "Egyesületének vannak külső partnerségei, de ezek még nem terjednek ki eléggé a közösségre ahhoz, hogy számítani lehessen rájuk. Egy szélesebb hálózat – iskolák, támogatók, más egyesületek, szövetségek – több támaszt adna nyomás alatt.",
+        "strong": "Egyesülete valóban jól beágyazott – az iskolákkal, támogatókkal, más egyesületekkel és szövetségekkel kötött partnerségek széles hálózatot adnak, amelyre támaszkodhat. Ez valódi érték, amikor az egyesületnek gyorsan külső segítségre van szüksége."
+      }
+    }
+  },
+  "guide": {
+    "page_title": "Válságállósági útmutató",
+    "intro_trigger": "Hogyan működik az útmutató",
+    "intro_html": "<p>Ajánlott intézkedések <strong>digitális térképe</strong>, amelyek segítenek a sportegyesületeknek ellenállónak maradni válság idején. A sportegyesületeknek válság idején is ellenállónak kell maradniuk, hogy közösségüknek sportot, folytonosságot és szociális támogatást nyújthassanak a nehéz időkben és/vagy a válság elmúltával.</p><p>Szűrje az alábbi útmutatót az egyesülete számára releváns célcsoport és/vagy válság kiválasztásával, és fedezze fel az ajánlott intézkedéseket.</p><p class=\"mb-0\">Kezdés előtt kitöltheti az <a href=\"index.html\" target=\"_blank\" rel=\"noopener\">önértékelő eszközt</a> is. Ha már tudja, melyik területet kell megerősíteni az egyesületében, az alábbiakban megtalálja az ajánlott intézkedéseket.</p>",
+    "heading": "VÁLSÁGÁLLÓSÁGI ÚTMUTATÓ",
+    "search_placeholder": "Jó gyakorlatok keresése…",
+    "filter_stage": "Válságszakasz",
+    "filter_dev": "Fejlesztési terület",
+    "filter_crisis": "Válság típusa",
+    "filter_target": "Célcsoport",
+    "image_coming_soon": "A kép hamarosan elérhető",
+    "download_pdf": "PDF letöltése",
+    "overview": "Áttekintés",
+    "guidelines": "Iránymutatások",
+    "cooperation_guidance": "Tanácsok az együttműködéshez",
+    "case_example": "Gyakorlati példa",
+    "case_pending_lead": "Hamarosan",
+    "case_pending_text": "Valós példákat gyűjtünk a SURE projekt partnereitől ehhez a javaslathoz. Az Ön szervezete már a gyakorlatban is alkalmazta? Szívesen hallanánk róla.",
+    "sources": "Források és anyagok",
+    "close": "Bezárás"
+  },
+  "pdf": {
+    "page": "{n}. oldal",
+    "no_data": "Nincs megjeleníthető adat.",
+    "guide_header": "VÁLSÁGÁLLÓSÁGI ÚTMUTATÓ",
+    "untitled": "Cím nélküli intézkedés",
+    "meta_stage": "Válságszakasz",
+    "meta_dev": "Fejlesztési terület",
+    "meta_crisis": "Válság típusa",
+    "meta_target": "Célcsoport",
+    "overview": "Áttekintés",
+    "guidelines": "Iránymutatások",
+    "cooperation_guidance": "Tanácsok az együttműködéshez",
+    "case_example": "Gyakorlati példa",
+    "case_pending": "Hamarosan – valós példákat gyűjtünk a SURE projekt partnereitől ehhez a javaslathoz.",
+    "sources": "Források és anyagok",
+    "results_title": "SURE értékelő eszköz – eredmények",
+    "generated": "Készült",
+    "competency_summary": "Összesítés területenként",
+    "col_competency": "Terület",
+    "col_score": "Pontszám",
+    "col_status": "Állapot",
+    "col_questions": "Kérdések",
+    "question_details": "A kérdések részletei",
+    "answer": "Válasz",
+    "not_answered": "Nincs válasz"
+  }
+}
