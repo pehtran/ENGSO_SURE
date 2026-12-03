@@ -785,3 +785,15 @@
   outline: 2px solid var(--step-done, #3f6b52);
   outline-offset: 2px;
 }
+
+/* Translated page titles can be one long word (e.g. "VÁLSÁGÁLLÓSÁGI",
+   "EVALUIERUNGSTOOL"); on phones scale them down and let them hyphenate
+   instead of pushing the page sideways. */
+@media (max-width: 576px) {
+  h1.display-1,
+  h1.display-3 {
+    font-size: clamp(1.6rem, 8.5vw, 2.6rem);
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}
