@@ -30,7 +30,7 @@
   const LOCALES = { sr: "sr-Latn", pt: "pt-PT" };
   const STORAGE_KEY = "sure-lang";
   // Bump when translation files change so browsers don't serve stale JSON.
-  const DATA_VERSION = "3";
+  const DATA_VERSION = "4";
 
   function readStored() {
     try {
@@ -155,7 +155,7 @@
   }
 
   function localiseInternalLinks(root) {
-    root.querySelectorAll('a[href^="good.html"], a[href^="index.html"]').forEach((a) => {
+    root.querySelectorAll('a[href^="good.html"], a[href^="index.html"], a[href^="map.html"]').forEach((a) => {
       const href = a.getAttribute("href");
       if (!/[?&]lang=/.test(href)) a.setAttribute("href", withLang(href));
     });
@@ -226,7 +226,7 @@
     });
   }
 
-  // page is "eval" (index.html) or "guide" (good.html).
+  // page is "eval" (index.html), "guide" (good.html) or "map" (map.html).
   async function init(page) {
     // The evaluation tool also needs the action overlay: its results link to
     // Guide actions by title.
@@ -235,7 +235,7 @@
       getJSON("i18n/ui/en.json"),
       translated ? getJSON("i18n/ui/" + lang + ".json") : null,
       translated && page === "eval" ? getJSON("i18n/questions/" + lang + ".json") : null,
-      translated ? getJSON("i18n/actions/" + lang + ".json") : null,
+      translated && page !== "map" ? getJSON("i18n/actions/" + lang + ".json") : null,
     ]);
     ui = deepMerge(en || {}, local || {});
     questionOverlay = questions || {};

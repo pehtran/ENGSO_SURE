@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Good Practice Map</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="sureGP.css?v=map1">
+    <link rel="stylesheet" href="sureMAP.css?v=map1">
+    <!-- VUE -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <!-- HIGHCHARTS MAPS -->
+    <script src="https://cdn.jsdelivr.net/npm/highcharts@11.4.1/highmaps.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/highcharts@11.4.1/modules/marker-clusters.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/highcharts@11.4.1/modules/accessibility.js"></script>
+</head>
+
+<body>
+
+    <div class="bg-white intro-bar">
+        <div class="container intro-bar-row">
+            <details class="intro-popover">
+                <summary class="intro-popover-trigger">
+                    <span class="intro-popover-icon" aria-hidden="true">i</span>
+                    <span data-i18n="map.intro_trigger">How this map works</span>
+                    <span class="intro-popover-chevron" aria-hidden="true"></span>
+                </summary>
+                <div class="intro-popover-panel barlow-regular" data-i18n-html="map.intro_html"></div>
+            </details>
+
+            <div class="intro-bar-end">
+                <a href="good.html" class="intro-bar-link" data-i18n="guide.page_title">Crisis Resilience Guide</a>
+                <div class="lang-switch" data-lang-switch></div>
+                <a href="https://www.engso-education.eu/sure-project/" target="_blank" rel="noopener" class="intro-bar-logo"><img src="images/SURE_LOGO.png" alt="SURE Project" data-i18n-alt="common.sure_logo_alt"></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="barlow-regular main-container map-page" id="SUREappMAP">
+        <div class="container">
+            <h1 class="text-center fw-bold display-1 text-white mb-4">{{ t('map.heading') }}</h1>
+
+            <div class="map-shell">
+                <!-- FILTERS -->
+                <aside class="filters">
+                    <div class="search" role="search">
+                        <svg class="search__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                            <circle cx="6.8" cy="6.8" r="4.6" />
+                            <path d="M10.3 10.3 L14.2 14.2" stroke-linecap="round" />
+                        </svg>
+                        <input type="search" class="search__field" v-model="filterText"
+                            :placeholder="t('map.search_placeholder')" :aria-label="t('map.search_placeholder')"
+                            @keydown.esc="filterText = ''">
+                        <button v-if="filterText" type="button" class="search__clear" @click="filterText = ''"
+                            :aria-label="t('map.search_clear')">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="width:11px;height:11px">
+                                <path d="M2 2 L14 14 M14 2 L2 14" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <p class="tally" :class="{ 'tally--empty': visibleCount === 0 }" aria-live="polite">
+                        <span>
+                            <span class="tally__n">{{ visibleCount }}</span>
+                            <span class="tally__of">{{ t('map.tally_of', { total: totalCount }) }}</span>
+                        </span>
+                        <button v-if="isFiltered" type="button" class="linkbtn" @click="resetFilters">{{ t('map.reset_all') }}</button>
+                    </p>
+
+                    <div class="facets">
+                        <section class="facet" v-for="group in facetGroups" :key="group.key"
+                            :class="{ 'facet--narrowed': group.narrowed }" :data-open="String(openGroups[group.key])">
+                            <button type="button" class="facet__head" @click="openGroups[group.key] = !openGroups[group.key]"
+                                :aria-expanded="String(openGroups[group.key])" :aria-controls="'facet_' + group.key">
+                                <span class="facet__chev" aria-hidden="true"></span>
+                                <span class="facet__title">{{ group.title }}</span>
+                                <span class="facet__meter">{{ group.selectedCount }}/{{ group.total }}</span>
+                            </button>
+                            <div class="facet__body" :id="'facet_' + group.key">
+                                <div class="facet__inner">
+                                    <div class="facet__tools">
+                                        <button type="button" class="linkbtn linkbtn--mute" @click="setAll(group.key, true)">{{ t('map.select_all') }}</button>
+                                        <button type="button" class="linkbtn linkbtn--mute" @click="setAll(group.key, false)">{{ t('map.clear') }}</button>
+                                    </div>
+                                    <label class="opt" v-for="option in group.options" :key="option.value"
+                                        :data-off="String(!option.selected)" :data-zero="String(option.count === 0)"
+                                        :title="option.label">
+                                        <span class="opt__bar" :style="{ '--share': option.share + '%' }" aria-hidden="true"></span>
+                                        <input class="opt__input" type="checkbox" :checked="option.selected"
+                                            @change="toggle(group.key, option.value)">
+                                        <span class="opt__box" aria-hidden="true"></span>
+                                        <span class="opt__label">{{ option.label }}</span>
+                                        <span class="opt__n">{{ option.count }}</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="noresults" v-if="totalCount && visibleCount === 0">
+                        <p class="noresults__title">{{ t('map.no_results_title') }}</p>
+                        <p class="noresults__body">{{ t('map.no_results_body') }}</p>
+                        <button type="button" class="linkbtn" @click="resetFilters">{{ t('map.reset_filters') }}</button>
+                    </div>
+                </aside>
+
+                <!-- MAP + LIST -->
+                <section class="map-main">
+                    <div id="gp-map" class="gp-map" role="region" :aria-label="t('map.page_title')"></div>
+
+                    <h2 class="case-list-heading" v-if="visibleCount">{{ t('map.list_heading') }}</h2>
+                    <ul class="case-list">
+                        <li v-for="c in filteredCases" :key="c.id">
+                            <button type="button" class="case-list-item" @click="openCase(c.id)">
+                                <span class="case-list-title">{{ c.title }}</span>
+                                <span class="case-list-meta">{{ countryName(c.country_code) }} · {{ c.place }}</span>
+                            </button>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- FULL-PAGE CASE MODAL -->
+        <div class="modal fade" id="caseModal" tabindex="-1" aria-labelledby="caseModalTitle" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content case-modal" v-if="current">
+                    <header class="case-topbar">
+                        <button type="button" class="case-back" data-bs-dismiss="modal">
+                            <span aria-hidden="true">&larr;</span> {{ t('map.all_cases') }}
+                        </button>
+                        <div class="case-topbar-actions">
+                            <button type="button" class="case-pdf" @click="downloadPDF(current)">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path>
+                                </svg>
+                                <span>{{ t('map.download_pdf') }}</span>
+                            </button>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" :aria-label="t('map.close')"></button>
+                        </div>
+                    </header>
+
+                    <div class="case-scroll">
+                        <!-- Hero -->
+                        <section class="case-hero">
+                            <div class="container case-hero-inner">
+                                <div class="case-badge" aria-hidden="true">{{ initials(current.lead || current.title) }}</div>
+                                <div>
+                                    <p class="case-country">{{ countryName(current.country_code) }} · {{ current.place }}</p>
+                                    <h2 class="case-title" id="caseModalTitle">{{ current.title }}</h2>
+                                    <p class="case-lead" v-if="current.lead">{{ current.lead }}</p>
+                                    <div class="case-chips">
+                                        <span class="case-chip" v-for="tag in current.target" :key="'t' + tag">{{ label('map_target', tag) }}</span>
+                                        <span class="case-chip case-chip--sport" v-for="tag in current.sport" :key="'s' + tag">{{ label('map_sport', tag) }}</span>
+                                        <span class="case-chip case-chip--theme" v-for="tag in current.theme" :key="'h' + tag">{{ label('map_theme', tag) }}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="container case-body">
+                            <p class="case-notice" v-if="lang !== 'en'">{{ t('map.original_language') }}</p>
+
+                            <div class="case-photos" v-if="current.photos.length" :class="{ 'case-photos--single': current.photos.length === 1 }">
+                                <figure v-for="(photo, i) in current.photos" :key="photo.src">
+                                    <img :src="photo.src" :width="photo.w" :height="photo.h" loading="lazy"
+                                        :alt="t('map.photo_alt', { title: current.title })" :style="{ maxWidth: photo.w + 'px' }">
+                                </figure>
+                            </div>
+                            <div class="case-photos-pending" v-else>{{ t('map.photos_pending') }}</div>
+
+                            <div class="case-grid">
+                                <article class="case-main">
+                                    <section class="case-section" v-if="current.summary">
+                                        <h3>{{ t('map.summary') }}</h3>
+                                        <p class="case-summary">{{ current.summary }}</p>
+                                    </section>
+
+                                    <section class="case-section" v-if="current.actors.length || current.roles.length">
+                                        <h3>{{ t('map.cooperation') }}</h3>
+                                        <div class="case-two-col">
+                                            <div>
+                                                <h4>{{ t('map.actors') }}</h4>
+                                                <ul class="case-list-bullets"><li v-for="(item, i) in current.actors" :key="i">{{ item }}</li></ul>
+                                            </div>
+                                            <div>
+                                                <h4>{{ t('map.roles') }}</h4>
+                                                <ul class="case-list-bullets"><li v-for="(item, i) in current.roles" :key="i">{{ item }}</li></ul>
+                                            </div>
+                                        </div>
+                                    </section>
+
+                                    <section class="case-section" v-for="part in ['barriers', 'outcomes', 'recommendations']" :key="part" v-show="current[part].length">
+                                        <h3>{{ t('map.' + part) }}</h3>
+                                        <ul class="case-list-bullets" :class="'case-list-bullets--' + part">
+                                            <li v-for="(item, i) in current[part]" :key="i">{{ item }}</li>
+                                        </ul>
+                                    </section>
+
+                                    <section class="case-section" v-if="current.resources.length">
+                                        <h3>{{ t('map.resources') }}</h3>
+                                        <ul class="case-resources">
+                                            <li v-for="(r, i) in current.resources" :key="i">
+                                                <a v-if="r.url" :href="r.url" target="_blank" rel="noopener">{{ r.title }}</a>
+                                                <span v-else>{{ r.title }}</span>
+                                            </li>
+                                        </ul>
+                                    </section>
+                                </article>
+
+                                <aside class="case-facts">
+                                    <dl>
+                                        <template v-for="f in facts(current)" :key="f.key">
+                                            <dt>{{ t('map.' + f.key) }}</dt>
+                                            <dd>{{ f.value }}</dd>
+                                        </template>
+                                        <dt>{{ t('map.target_groups') }}</dt>
+                                        <dd>{{ current.target_groups }}</dd>
+                                        <dt>{{ t('map.website') }}</dt>
+                                        <dd><a :href="current.website" target="_blank" rel="noopener" class="case-website">{{ current.website_label || current.website }}</a></dd>
+                                        <dt>{{ t('map.contact') }}</dt>
+                                        <dd class="case-contact" v-if="current.contact" v-html="linkify(current.contact)"></dd>
+                                        <dd class="case-contact case-contact--missing" v-else>{{ t('map.contact_missing') }}</dd>
+                                    </dl>
+                                </aside>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-white mt-5 py-5 d-flex justify-content-center">
+        <div class="col-sm-6">
+            <img src="images/EN Co-Funded by the EU_POS.png" alt="Co-funded by the European Union" data-i18n-alt="common.eu_logo_alt" height="70vh">
+            <div class="text-small small text-sm text-muted fst-italic py-3" data-i18n="common.eu_disclaimer">
+                Funded by the European Union. Views and opinions expressed are however those of the author(s) only and
+                do not necessarily reflect those of the European Union or the European Education and Culture Executive
+                Agency (EACEA). Neither the European Union nor EACEA can be held responsible for them.
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="i18n.js?v=map1"></script>
+    <script src="sureMAP.js?v=map1"></script>
+    <script type="module" src="sureANIMATIONS.js"></script>
+</body>
+
+</html>

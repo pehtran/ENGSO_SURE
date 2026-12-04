@@ -797,3 +797,34 @@
     hyphens: auto;
   }
 }
+
+/* Link to the other SURE tools, beside the language switcher */
+.intro-bar-link {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--step-done, #3f6b52);
+  color: #fff;
+  font-family: "Barlow Condensed", "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.intro-bar-link:hover {
+  background: #2f5d45;
+  color: #fff;
+}
+
+.intro-bar-link:focus-visible {
+  outline: 2px solid var(--step-done, #3f6b52);
+  outline-offset: 2px;
+}
+
+@media (max-width: 420px) {
+  .intro-bar-end {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
