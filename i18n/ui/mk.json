@@ -21,14 +21,12 @@
       "NATURAL DISASTERS": "Природни катастрофи",
       "CONFLICT": "Конфликти",
       "PANDEMICS": "Пандемии",
-      "ECONOMIC CRISIS": "Економска криза",
-      "ECONOMIC CRISES": "Економски кризи"
+      "ECONOMIC CRISIS": "Економска криза"
     },
     "target_group": {
       "CHILDREN": "Деца",
       "WOMEN": "Жени",
       "LOW-INCOME": "Ниски приходи",
-      "LOW INCOME": "Ниски приходи",
       "REFUGEES AND MIGRANTS": "Бегалци и мигранти"
     }
   },

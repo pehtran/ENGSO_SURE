@@ -21,14 +21,12 @@
       "NATURAL DISASTERS": "Naturkatastrofer",
       "CONFLICT": "Konflikt",
       "PANDEMICS": "Pandemier",
-      "ECONOMIC CRISIS": "Ekonomisk kris",
-      "ECONOMIC CRISES": "Ekonomiska kriser"
+      "ECONOMIC CRISIS": "Ekonomisk kris"
     },
     "target_group": {
       "CHILDREN": "Barn",
       "WOMEN": "Kvinnor",
       "LOW-INCOME": "Låginkomsttagare",
-      "LOW INCOME": "Låginkomsttagare",
       "REFUGEES AND MIGRANTS": "Flyktingar och migranter"
     }
   },

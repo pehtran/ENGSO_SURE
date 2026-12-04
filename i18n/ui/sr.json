@@ -21,14 +21,12 @@
       "NATURAL DISASTERS": "Prirodne katastrofe",
       "CONFLICT": "Sukobi",
       "PANDEMICS": "Pandemije",
-      "ECONOMIC CRISIS": "Ekonomska kriza",
-      "ECONOMIC CRISES": "Ekonomske krize"
+      "ECONOMIC CRISIS": "Ekonomska kriza"
     },
     "target_group": {
       "CHILDREN": "Deca",
       "WOMEN": "Žene",
       "LOW-INCOME": "Niski prihodi",
-      "LOW INCOME": "Niski prihodi",
       "REFUGEES AND MIGRANTS": "Izbeglice i migranti"
     }
   },

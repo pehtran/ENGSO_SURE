@@ -30,7 +30,7 @@
   const LOCALES = { sr: "sr-Latn", pt: "pt-PT" };
   const STORAGE_KEY = "sure-lang";
   // Bump when translation files change so browsers don't serve stale JSON.
-  const DATA_VERSION = "2";
+  const DATA_VERSION = "3";
 
   function readStored() {
     try {

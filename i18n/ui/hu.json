@@ -21,14 +21,12 @@
       "NATURAL DISASTERS": "Természeti katasztrófák",
       "CONFLICT": "Konfliktusok",
       "PANDEMICS": "Járványok",
-      "ECONOMIC CRISIS": "Gazdasági válság",
-      "ECONOMIC CRISES": "Gazdasági válságok"
+      "ECONOMIC CRISIS": "Gazdasági válság"
     },
     "target_group": {
       "CHILDREN": "Gyermekek",
       "WOMEN": "Nők",
       "LOW-INCOME": "Alacsony jövedelműek",
-      "LOW INCOME": "Alacsony jövedelműek",
       "REFUGEES AND MIGRANTS": "Menekültek és migránsok"
     }
   },

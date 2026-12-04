@@ -21,14 +21,12 @@
       "NATURAL DISASTERS": "Natuurrampen",
       "CONFLICT": "Conflict",
       "PANDEMICS": "Pandemieën",
-      "ECONOMIC CRISIS": "Economische crisis",
-      "ECONOMIC CRISES": "Economische crises"
+      "ECONOMIC CRISIS": "Economische crisis"
     },
     "target_group": {
       "CHILDREN": "Kinderen",
       "WOMEN": "Vrouwen",
       "LOW-INCOME": "Laag inkomen",
-      "LOW INCOME": "Laag inkomen",
       "REFUGEES AND MIGRANTS": "Vluchtelingen en migranten"
     }
   },
