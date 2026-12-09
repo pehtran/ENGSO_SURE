@@ -1,7 +1,8 @@
 // Shared translation runtime for both SURE tools (index.html and good.html).
 //
 // Language is picked from ?lang=, then the visitor's last choice
-// (localStorage), then the browser language, then English. Interface strings
+// (localStorage), otherwise English. The browser language is deliberately
+// ignored so first-time visitors always land on English. Interface strings
 // live in i18n/ui/{lang}.json; question and action text are overlays keyed
 // by Question_ID / action id in i18n/questions/{lang}.json and
 // i18n/actions/{lang}.json, laid over the English questions.json /
@@ -56,9 +57,7 @@
     }
     const stored = readStored();
     if (stored && LANGUAGES[stored]) return stored;
-    const browser = (navigator.languages || [navigator.language || ""]).map((l) => String(l).toLowerCase().split("-")[0]);
-    const match = browser.find((l) => LANGUAGES[l]);
-    return match || "en";
+    return "en";
   }
 
   const lang = detectLanguage();
