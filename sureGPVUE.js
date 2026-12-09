@@ -116,6 +116,7 @@ I18N.init("guide").then(() => createApp({
   },
   async created() {
     await this.loadActions();
+    this.$nextTick(I18N.hideLoader);
   },
   mounted() {
     const urlParams = new URLSearchParams(window.location.search);

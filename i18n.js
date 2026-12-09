@@ -178,6 +178,27 @@
     localiseInternalLinks(document);
   }
 
+  // The #sure-loader overlay is in each page's HTML from the first paint and
+  // covers the page until the Vue app has rendered its data in the chosen
+  // language, so the raw {{ }} template never shows.
+  function showLoader() {
+    const el = document.getElementById("sure-loader");
+    if (el) el.classList.remove("is-hidden");
+  }
+
+  function hideLoader() {
+    const el = document.getElementById("sure-loader");
+    if (el) el.classList.add("is-hidden");
+  }
+
+  // Never leave the page covered if something fails to load.
+  setTimeout(hideLoader, 10000);
+  // Coming back with the Back button can restore the page from the browser's
+  // cache with the overlay still showing from the language switch.
+  window.addEventListener("pageshow", (e) => {
+    if (e.persisted) hideLoader();
+  });
+
   function renderSwitcher() {
     document.querySelectorAll("[data-lang-switch]").forEach((host) => {
       const select = document.createElement("select");
@@ -193,6 +214,7 @@
       });
       select.addEventListener("change", () => {
         store(select.value);
+        showLoader();
         const params = new URLSearchParams(window.location.search);
         params.set("lang", select.value);
         window.location.search = params.toString();
@@ -256,6 +278,8 @@
     upper,
     formatList,
     withLang,
+    showLoader,
+    hideLoader,
     localiseInternalLinks,
     applyQuestions,
     applyActions,

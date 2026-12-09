@@ -103,6 +103,7 @@ I18N.init("eval").then(() => createApp({
   },
   async created() {
     await Promise.all([this.loadQuestions(), this.loadActions()]);
+    this.$nextTick(I18N.hideLoader);
   },
   methods: {
     t: I18N.t,

@@ -450,6 +450,7 @@ I18N.init("map").then(() => createApp({
     } catch (error) {
       console.error("Error loading good practices:", error);
     }
+    this.$nextTick(I18N.hideLoader);
   },
 
   mounted() {
