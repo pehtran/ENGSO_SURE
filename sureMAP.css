@@ -418,6 +418,25 @@
   font-family: "Barlow", sans-serif;
 }
 
+.highcharts-tooltip-container,
+.highcharts-tooltip {
+  pointer-events: auto !important;
+}
+
+.map-bubble--link {
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.map-bubble--link:hover {
+  border-color: #2f5d45;
+  box-shadow: 0 12px 32px rgba(20, 45, 30, 0.3);
+}
+
+.map-bubble--link:hover .map-bubble__hint {
+  text-decoration: underline;
+}
+
 .map-bubble__subtitle {
   font: 600 0.7rem/1 "Barlow Condensed", "Barlow", sans-serif;
   letter-spacing: 0.12em;

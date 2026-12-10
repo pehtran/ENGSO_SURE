@@ -64,6 +64,9 @@ let topologyPromise = null;
 let chart = null;
 let modal = null;
 
+// Highcharts sanitises tooltip HTML; keep the case id on the hover card.
+Highcharts.AST.allowedAttributes.push("data-case");
+
 I18N.init("map").then(() => createApp({
   data() {
     return {
@@ -280,13 +283,16 @@ I18N.init("map").then(() => createApp({
           shadow: false,
           padding: 0,
           distance: 16,
+          // Let the pointer move onto the card so it can be clicked.
+          stickOnContact: true,
+          hideDelay: 250,
           formatter() {
             const p = this.point;
             if (p.isCluster) {
               return `<div class="map-bubble"><div class="map-bubble__title">${escapeHTML(vm.t("map.cluster", { n: p.clusterPointsAmount }))}</div>
                 <div class="map-bubble__hint">${escapeHTML(vm.t("map.cluster_hint"))}</div></div>`;
             }
-            return `<div class="map-bubble">
+            return `<div class="map-bubble map-bubble--link" role="button" tabindex="0" data-case="${escapeHTML(p.id)}">
                 <div class="map-bubble__subtitle">${escapeHTML(p.country)}</div>
                 <div class="map-bubble__title">${escapeHTML(p.name)}</div>
                 <p class="map-bubble__desc">${escapeHTML(p.summary)}</p>
@@ -458,6 +464,14 @@ I18N.init("map").then(() => createApp({
     modal = bootstrap.Modal.getOrCreateInstance(el);
     el.addEventListener("hidden.bs.modal", () => this.onModalHidden());
     window.addEventListener("popstate", (e) => this.onPopState(e));
+
+    // The hover card is drawn outside the chart, so catch its clicks here.
+    document.addEventListener("click", (e) => {
+      const card = e.target.closest(".map-bubble[data-case]");
+      if (!card) return;
+      if (chart && chart.tooltip) chart.tooltip.hide(0);
+      this.openCase(card.dataset.case);
+    });
 
     // Wait for the data, then draw the map and honour ?case= deep links.
     const ready = () => {
