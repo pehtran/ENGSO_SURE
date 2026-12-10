@@ -235,6 +235,7 @@
     "no_results_title": "Niente sulla mappa",
     "no_results_body": "Nessuna buona pratica corrisponde a tutti i filtri insieme. Allargate un filtro o ricominciate.",
     "reset_filters": "Azzera tutti i filtri",
+    "reset_view": "Ripristina la vista",
     "list_heading": "Buone pratiche sulla mappa",
     "tooltip_open": "Cliccate per leggere la scheda completa",
     "cluster": "{n} buone pratiche",

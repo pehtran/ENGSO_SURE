@@ -235,6 +235,7 @@
     "no_results_title": "Nothing on the map",
     "no_results_body": "No good practice matches every filter at once. Widen a filter, or start over.",
     "reset_filters": "Reset all filters",
+    "reset_view": "Reset view",
     "list_heading": "Good practices on the map",
     "tooltip_open": "Click to read the full case",
     "cluster": "{n} good practices",

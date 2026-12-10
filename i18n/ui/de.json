@@ -235,6 +235,7 @@
     "no_results_title": "Nichts auf der Karte",
     "no_results_body": "Kein Praxisbeispiel erfüllt alle Filter gleichzeitig. Erweitern Sie einen Filter oder beginnen Sie neu.",
     "reset_filters": "Alle Filter zurücksetzen",
+    "reset_view": "Ansicht zurücksetzen",
     "list_heading": "Praxisbeispiele auf der Karte",
     "tooltip_open": "Klicken, um das ganze Praxisbeispiel zu lesen",
     "cluster": "{n} Praxisbeispiele",

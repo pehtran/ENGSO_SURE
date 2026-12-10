@@ -235,6 +235,7 @@
     "no_results_title": "Nincs semmi a térképen",
     "no_results_body": "Egyetlen jó gyakorlat sem felel meg egyszerre minden szűrőnek. Bővítsen egy szűrőt, vagy kezdje újra.",
     "reset_filters": "Minden szűrő visszaállítása",
+    "reset_view": "Nézet visszaállítása",
     "list_heading": "Jó gyakorlatok a térképen",
     "tooltip_open": "Kattintson a teljes leírásért",
     "cluster": "{n} jó gyakorlat",

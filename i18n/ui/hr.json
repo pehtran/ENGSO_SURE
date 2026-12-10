@@ -236,6 +236,7 @@
     "no_results_title": "Ništa na karti",
     "no_results_body": "Nijedan primjer ne odgovara svim filtrima odjednom. Proširite filtar ili počnite ispočetka.",
     "reset_filters": "Poništi sve filtre",
+    "reset_view": "Vrati prikaz",
     "list_heading": "Primjeri dobre prakse na karti",
     "tooltip_open": "Kliknite za cijeli primjer",
     "cluster": "{n} primjera dobre prakse",

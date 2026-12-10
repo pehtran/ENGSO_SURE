@@ -236,6 +236,7 @@
     "no_results_title": "Ništa na mapi",
     "no_results_body": "Nijedan primer ne odgovara svim filterima odjednom. Proširite filter ili počnite iz početka.",
     "reset_filters": "Poništi sve filtere",
+    "reset_view": "Vrati prikaz",
     "list_heading": "Primeri dobre prakse na mapi",
     "tooltip_open": "Kliknite za ceo primer",
     "cluster": "{n} primera dobre prakse",

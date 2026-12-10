@@ -235,6 +235,7 @@
     "no_results_title": "Inget på kartan",
     "no_results_body": "Inget exempel matchar alla filter samtidigt. Vidga ett filter eller börja om.",
     "reset_filters": "Återställ alla filter",
+    "reset_view": "Återställ vyn",
     "list_heading": "Goda exempel på kartan",
     "tooltip_open": "Klicka för att läsa hela exemplet",
     "cluster": "{n} goda exempel",

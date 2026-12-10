@@ -235,6 +235,7 @@
     "no_results_title": "Nada no mapa",
     "no_results_body": "Nenhuma boa prática corresponde a todos os filtros ao mesmo tempo. Alargue um filtro ou recomece.",
     "reset_filters": "Repor todos os filtros",
+    "reset_view": "Repor a vista",
     "list_heading": "Boas práticas no mapa",
     "tooltip_open": "Clique para ler o caso completo",
     "cluster": "{n} boas práticas",

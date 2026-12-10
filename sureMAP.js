@@ -59,6 +59,9 @@ const FALLBACK_COUNTRIES = {
   PT: "Portugal", RS: "Serbia", GB: "United Kingdom",
 };
 
+// Matches the one-column breakpoint in sureMAP.css.
+const STACKED_LAYOUT = window.matchMedia("(max-width: 991.98px)").matches;
+
 let topologyPromise = null;
 let chart = null;
 let modal = null;
@@ -116,10 +119,17 @@ I18N.init("map").then(() => createApp({
       lang: I18N.lang,
       cases: [],
       filterText: "",
-      openGroups: { country: true, target: true, sport: false, theme: false },
+      // Where the filters stack above the map (the one-column layout in
+      // sureMAP.css), start them all closed so the map is not pushed far
+      // down the page.
+      openGroups: STACKED_LAYOUT
+        ? { country: false, target: false, sport: false, theme: false }
+        : { country: true, target: true, sport: false, theme: false },
       all: { country: [], target: [], sport: [], theme: [] },
       selected: { country: [], target: [], sport: [], theme: [] },
       current: null,
+      // True once the map is zoomed or panned away from its starting view.
+      viewChanged: false,
     };
   },
 
@@ -377,6 +387,9 @@ I18N.init("map").then(() => createApp({
             directTouch: true,
             stickyTracking: false,
             marker: { symbol: "mapmarker", radius: 11, lineWidth: 1, lineColor: "#fff" },
+            // Map points label themselves with their name by default; the
+            // pins stay unlabelled and the name shows in the hover card.
+            dataLabels: { enabled: false },
             accessibility: {
               point: { descriptionFormat: "{name}, {country}" },
             },
@@ -390,6 +403,30 @@ I18N.init("map").then(() => createApp({
           },
         ],
       });
+
+      // Remember the starting view, and show "Reset view" once it changes.
+      // Highcharts refits the map when the chart is resized at the starting
+      // view, so the remembered view is refreshed then.
+      const mapView = chart.mapView;
+      let home = { center: [...mapView.center], zoom: mapView.zoom };
+      const atHome = () =>
+        Math.abs(mapView.zoom - home.zoom) < 0.01 &&
+        Math.abs(mapView.center[0] - home.center[0]) < 0.01 &&
+        Math.abs(mapView.center[1] - home.center[1]) < 0.01;
+      Highcharts.addEvent(mapView, "afterSetView", () => {
+        this.viewChanged = !atHome();
+      });
+      Highcharts.addEvent(chart, "afterSetChartSize", () => {
+        if (!this.viewChanged) home = { center: [...mapView.center], zoom: mapView.zoom };
+      });
+      this._homeView = () => home;
+    },
+
+    resetView() {
+      if (!chart) return;
+      const { center, zoom } = this._homeView();
+      chart.mapView.setView(center, zoom);
+      this.viewChanged = false;
     },
 
     // --- case modal ----------------------------------------------------------

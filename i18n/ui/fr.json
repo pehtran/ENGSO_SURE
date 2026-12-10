@@ -235,6 +235,7 @@
     "no_results_title": "Rien sur la carte",
     "no_results_body": "Aucune bonne pratique ne correspond à tous les filtres à la fois. Élargissez un filtre ou recommencez.",
     "reset_filters": "Réinitialiser tous les filtres",
+    "reset_view": "Réinitialiser la vue",
     "list_heading": "Bonnes pratiques sur la carte",
     "tooltip_open": "Cliquez pour lire la fiche complète",
     "cluster": "{n} bonnes pratiques",

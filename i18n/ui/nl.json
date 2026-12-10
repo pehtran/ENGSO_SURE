@@ -235,6 +235,7 @@
     "no_results_title": "Niets op de kaart",
     "no_results_body": "Geen enkele praktijk voldoet tegelijk aan alle filters. Verruim een filter of begin opnieuw.",
     "reset_filters": "Alle filters resetten",
+    "reset_view": "Weergave resetten",
     "list_heading": "Goede praktijken op de kaart",
     "tooltip_open": "Klik om het volledige voorbeeld te lezen",
     "cluster": "{n} goede praktijken",
