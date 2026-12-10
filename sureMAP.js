@@ -67,42 +67,30 @@ let modal = null;
 // Highcharts sanitises tooltip HTML; keep the case id on the hover card.
 Highcharts.AST.allowedAttributes.push("data-case");
 
-// Cases closer together than this (in degrees) share a spot at the
-// default zoom, so their pins lean apart: the tip stays on the real
-// location and only the head is shifted sideways.
+// Different locations closer together than this (in degrees) overlap at
+// the default zoom, so their pins are set side by side. Cases at exactly
+// the same coordinates are not separated: their pins stack.
 const NEAR_DEG = 0.5;
-const LEAN_PX = 13;
+const SPREAD_PX = 12;
 
-// "mapmarker" with its head moved dx pixels sideways from the tip.
-function leaningMarker(dx) {
-  return (x, y, w, h) => {
-    const tipX = x + w / 2;
-    const tipY = y + h / 2;
-    const top = y - h;
-    const r = h / 2;
-    const cx = tipX + dx;
-    return [
-      ["M", tipX, tipY],
-      ["C", tipX, tipY, cx - r, top + r * 1.5, cx - r, top + r],
-      ["A", r, r, 1, 1, 1, cx + r, top + r],
-      ["C", cx + r, top + r * 1.5, tipX, tipY, tipX, tipY],
-      ["Z"],
-    ];
-  };
+// Upright "mapmarker" moved dx pixels sideways.
+function shiftedMarker(dx) {
+  const base = Highcharts.SVGRenderer.prototype.symbols.mapmarker;
+  return (x, y, w, h, options) => base(x + dx, y, w, h, options);
 }
 
-// Names a leaning symbol for this offset, registering it on first use.
-function leanSymbol(dx) {
+// Names a shifted symbol for this offset, registering it on first use.
+function shiftSymbol(dx) {
   if (!dx) return "mapmarker";
   const name = "mapmarker_" + Math.round(dx);
   if (!Highcharts.SVGRenderer.prototype.symbols[name]) {
-    Highcharts.SVGRenderer.prototype.symbols[name] = leaningMarker(dx);
+    Highcharts.SVGRenderer.prototype.symbols[name] = shiftedMarker(dx);
   }
   return name;
 }
 
-// Groups points that sit within NEAR_DEG of each other and gives each
-// member a sideways lean, spread west to east.
+// Groups nearby points, then spreads each group's distinct locations
+// west to east. Points on the same exact spot share one offset.
 function spreadNearby(points) {
   const groups = [];
   points.forEach((p) => {
@@ -112,10 +100,12 @@ function spreadNearby(points) {
     else groups.push([p]);
   });
   groups.forEach((group) => {
-    if (group.length < 2) return;
-    group.sort((a, b) => a.lon - b.lon);
-    group.forEach((p, i) => {
-      p.marker = { symbol: leanSymbol((i - (group.length - 1) / 2) * 2 * LEAN_PX) };
+    const spots = [...new Set(group.map((p) => p.lat + "," + p.lon))]
+      .sort((a, b) => Number(a.split(",")[1]) - Number(b.split(",")[1]));
+    if (spots.length < 2) return;
+    group.forEach((p) => {
+      const i = spots.indexOf(p.lat + "," + p.lon);
+      p.marker = { symbol: shiftSymbol((i - (spots.length - 1) / 2) * 2 * SPREAD_PX) };
     });
   });
   return points;
