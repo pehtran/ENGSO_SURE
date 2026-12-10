@@ -67,6 +67,60 @@ let modal = null;
 // Highcharts sanitises tooltip HTML; keep the case id on the hover card.
 Highcharts.AST.allowedAttributes.push("data-case");
 
+// Cases closer together than this (in degrees) share a spot at the
+// default zoom, so their pins lean apart: the tip stays on the real
+// location and only the head is shifted sideways.
+const NEAR_DEG = 0.5;
+const LEAN_PX = 13;
+
+// "mapmarker" with its head moved dx pixels sideways from the tip.
+function leaningMarker(dx) {
+  return (x, y, w, h) => {
+    const tipX = x + w / 2;
+    const tipY = y + h / 2;
+    const top = y - h;
+    const r = h / 2;
+    const cx = tipX + dx;
+    return [
+      ["M", tipX, tipY],
+      ["C", tipX, tipY, cx - r, top + r * 1.5, cx - r, top + r],
+      ["A", r, r, 1, 1, 1, cx + r, top + r],
+      ["C", cx + r, top + r * 1.5, tipX, tipY, tipX, tipY],
+      ["Z"],
+    ];
+  };
+}
+
+// Names a leaning symbol for this offset, registering it on first use.
+function leanSymbol(dx) {
+  if (!dx) return "mapmarker";
+  const name = "mapmarker_" + Math.round(dx);
+  if (!Highcharts.SVGRenderer.prototype.symbols[name]) {
+    Highcharts.SVGRenderer.prototype.symbols[name] = leaningMarker(dx);
+  }
+  return name;
+}
+
+// Groups points that sit within NEAR_DEG of each other and gives each
+// member a sideways lean, spread west to east.
+function spreadNearby(points) {
+  const groups = [];
+  points.forEach((p) => {
+    const group = groups.find((g) => g.some((q) =>
+      Math.abs(q.lat - p.lat) < NEAR_DEG && Math.abs(q.lon - p.lon) < NEAR_DEG));
+    if (group) group.push(p);
+    else groups.push([p]);
+  });
+  groups.forEach((group) => {
+    if (group.length < 2) return;
+    group.sort((a, b) => a.lon - b.lon);
+    group.forEach((p, i) => {
+      p.marker = { symbol: leanSymbol((i - (group.length - 1) / 2) * 2 * LEAN_PX) };
+    });
+  });
+  return points;
+}
+
 I18N.init("map").then(() => createApp({
   data() {
     return {
@@ -226,7 +280,7 @@ I18N.init("map").then(() => createApp({
     },
 
     points(cases) {
-      return cases.map((c) => ({
+      return spreadNearby(cases.map((c) => ({
         id: c.id,
         name: c.title,
         // Azores cases are drawn in an inset off the Portuguese coast; the
@@ -235,7 +289,7 @@ I18N.init("map").then(() => createApp({
         lon: c.map_lon ?? c.lon,
         country: this.countryName(c.country_code),
         summary: c.summary.length > 170 ? c.summary.slice(0, 167).replace(/\s+\S*$/, "") + "…" : c.summary,
-      }));
+      })));
     },
 
     async renderMap(cases) {
@@ -302,8 +356,11 @@ I18N.init("map").then(() => createApp({
         },
         plotOptions: {
           mappoint: {
+            // Clustering moved markers to the cluster's average position
+            // (e.g. Zagreb + Graz showed up in Slovenia), so every case is
+            // drawn at its own coordinates instead.
             cluster: {
-              enabled: true,
+              enabled: false,
               allowOverlap: false,
               drillToCluster: true,
               animation: { duration: 400 },
@@ -346,6 +403,10 @@ I18N.init("map").then(() => createApp({
             data,
             color: COLORS.marker,
             cursor: "pointer",
+            // Hover the pin under the pointer, not the nearest tip, so each
+            // head of a leaning pair shows its own card.
+            directTouch: true,
+            stickyTracking: false,
             marker: { symbol: "mapmarker", radius: 11, lineWidth: 1, lineColor: "#fff" },
             // Clusters get their count from the series' data labels; single
             // markers stay unlabelled.
