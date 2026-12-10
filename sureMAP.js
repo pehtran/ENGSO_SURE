@@ -32,7 +32,6 @@ const FACTS = [
 
 const COLORS = {
   marker: "#2f5d45",
-  cluster: "#eab53c",
   land: "#e6e0cb",
   border: "#ffffff",
   sea: "#faf6ec",
@@ -332,10 +331,6 @@ I18N.init("map").then(() => createApp({
           hideDelay: 250,
           formatter() {
             const p = this.point;
-            if (p.isCluster) {
-              return `<div class="map-bubble"><div class="map-bubble__title">${escapeHTML(vm.t("map.cluster", { n: p.clusterPointsAmount }))}</div>
-                <div class="map-bubble__hint">${escapeHTML(vm.t("map.cluster_hint"))}</div></div>`;
-            }
             return `<div class="map-bubble map-bubble--link" role="button" tabindex="0" data-case="${escapeHTML(p.id)}">
                 <div class="map-bubble__subtitle">${escapeHTML(p.country)}</div>
                 <div class="map-bubble__title">${escapeHTML(p.name)}</div>
@@ -344,26 +339,10 @@ I18N.init("map").then(() => createApp({
               </div>`;
           },
         },
-        plotOptions: {
-          mappoint: {
-            // Clustering moved markers to the cluster's average position
-            // (e.g. Zagreb + Graz showed up in Slovenia), so every case is
-            // drawn at its own coordinates instead.
-            cluster: {
-              enabled: false,
-              allowOverlap: false,
-              drillToCluster: true,
-              animation: { duration: 400 },
-              layoutAlgorithm: { type: "grid", gridSize: 56 },
-              marker: { fillColor: COLORS.cluster, lineColor: "#fff", lineWidth: 2, radius: 15 },
-              zones: [
-                { from: 1, to: 3, marker: { radius: 14 } },
-                { from: 4, to: 6, marker: { radius: 17 } },
-                { from: 7, to: 100, marker: { radius: 20 } },
-              ],
-            },
-          },
-        },
+        // No marker clustering: it moved markers to the cluster's average
+        // position (Zagreb + Graz showed up in Slovenia), and setData([])
+        // left the old cluster markers on the map when nothing matched.
+        // Every case is drawn at its own coordinates (see spreadNearby).
         series: [
           {
             name: "Europe",
@@ -393,30 +372,18 @@ I18N.init("map").then(() => createApp({
             data,
             color: COLORS.marker,
             cursor: "pointer",
-            // Hover the pin under the pointer, not the nearest tip, so each
-            // head of a leaning pair shows its own card.
+            // Hover the pin under the pointer, not the nearest one, so each
+            // pin of a side-by-side pair shows its own card.
             directTouch: true,
             stickyTracking: false,
             marker: { symbol: "mapmarker", radius: 11, lineWidth: 1, lineColor: "#fff" },
-            // Clusters get their count from the series' data labels; single
-            // markers stay unlabelled.
-            dataLabels: {
-              enabled: true,
-              allowOverlap: true,
-              verticalAlign: "middle",
-              y: 0,
-              formatter() {
-                return this.point.isCluster ? String(this.point.clusterPointsAmount) : null;
-              },
-              style: { fontSize: "12px", fontWeight: "700", color: "#1f3a2a", textOutline: "none" },
-            },
             accessibility: {
-              point: { descriptionFormat: "{#if isCluster}{clusterPointsAmount}{else}{name}, {country}{/if}" },
+              point: { descriptionFormat: "{name}, {country}" },
             },
             point: {
               events: {
                 click() {
-                  if (!this.isCluster) vm.openCase(this.id);
+                  vm.openCase(this.id);
                 },
               },
             },
