@@ -265,6 +265,7 @@
     "contact_missing": "Coordonnées à confirmer.",
     "photos_pending": "Photos bientôt disponibles",
     "original_language": "Cette bonne pratique est présentée en anglais, la langue de sa fiche d’origine.",
+    "machine_translated": "Cette bonne pratique a été traduite automatiquement à partir de sa fiche originale en anglais et peut contenir des inexactitudes.",
     "photo_alt": "Photo : {title}",
     "inset_azores": "Açores (encart)"
   }

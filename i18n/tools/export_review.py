@@ -12,7 +12,7 @@ import sys
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 
-from common import I18N, LANGUAGES, english, flatten, load_language
+from common import I18N, LANGUAGES, ROOT, english, flatten, load_language, read_json
 
 AREAS = [
     ("ui/common/", "Both tools: shared labels"),
@@ -23,6 +23,8 @@ AREAS = [
     ("ui/pdf/", "PDF downloads"),
     ("question/", "Evaluation Tool: questions"),
     ("action/", "Crisis Resilience Guide: actions"),
+    ("ui/map/", "Good Practice Map: interface"),
+    ("case/", "Good Practice Map: cases"),
 ]
 
 
@@ -34,6 +36,7 @@ def export(lang):
     en_flat = flatten(english())
     draft = flatten(load_language(lang))
     actions = english()["action"]
+    titles = {c["id"]: c["title"] for c in read_json(ROOT / "map" / "cases.json")}
 
     wb = Workbook()
     ws = wb.active
@@ -49,6 +52,8 @@ def export(lang):
         if key.startswith("action/"):
             action_id = key.split("/")[1]
             where += f" - \"{actions[action_id]['title']}\""
+        elif key.startswith("case/"):
+            where += f" - \"{titles[key.split('/')[1]]}\""
         ws.append([key, where, text, draft.get(key, ""), "", ""])
 
     widths = {"A": 18, "B": 34, "C": 60, "D": 60, "E": 60, "F": 30}

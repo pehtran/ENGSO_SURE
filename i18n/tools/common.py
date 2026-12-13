@@ -2,11 +2,12 @@
 
 Every translatable string is addressed by a path such as
 ``ui/eval/tier/priority/label``, ``question/1.1`` or
-``action/3/guidelines/0/items/2``, so the checker, the review export and the
+``action/3/guidelines/0/items/2`` or ``case/kicken-ohne-grenzen/outcomes/1``, so the checker, the review export and the
 review import all agree on what a "string" is.
 
-English comes from i18n/ui/en.json plus the base questions.json and
-actions.json. Other languages come from i18n/{ui,questions,actions}/{lang}.json.
+English comes from i18n/ui/en.json plus the base questions.json,
+actions.json and map/cases.json. Other languages come from
+i18n/{ui,questions,actions,cases}/{lang}.json.
 """
 import json
 import re
@@ -51,23 +52,42 @@ def action_text(action):
     return out
 
 
+# Good Practice Map case fields that are translated. Titles, lead
+# organisations, contacts, links and resource titles stay as published.
+CASE_FIELDS = ["place", "start", "duration", "sport_text", "topics", "target_groups", "summary",
+               "actors", "roles", "barriers", "outcomes", "recommendations"]
+
+
+def case_text(case):
+    """The translatable part of one map/cases.json entry, in overlay shape."""
+    out = {}
+    for field in CASE_FIELDS:
+        value = case.get(field)
+        if isinstance(value, list):
+            value = [v for v in value if v]
+        if value:
+            out[field] = value
+    return out
+
+
 def english():
     ui = read_json(I18N / "ui" / "en.json")
     questions = {q["Question_ID"]: q["Question_Text"] for q in read_json(ROOT / "questions.json")["questions"]}
     actions = {str(a["id"]): action_text(a) for a in read_json(ROOT / "actions.json")}
-    return {"ui": ui, "question": questions, "action": actions}
+    cases = {c["id"]: case_text(c) for c in read_json(ROOT / "map" / "cases.json")}
+    return {"ui": ui, "question": questions, "action": actions, "case": cases}
 
 
 def load_language(lang):
-    """Returns the language's three files (missing files come back empty)."""
+    """Returns the language's four files (missing files come back empty)."""
     def load(kind):
         path = I18N / kind / f"{lang}.json"
         return read_json(path) if path.exists() else {}
 
-    return {"ui": load("ui"), "question": load("questions"), "action": load("actions")}
+    return {"ui": load("ui"), "question": load("questions"), "action": load("actions"), "case": load("cases")}
 
 
-FILE_FOR = {"ui": "ui", "question": "questions", "action": "actions"}
+FILE_FOR = {"ui": "ui", "question": "questions", "action": "actions", "case": "cases"}
 
 
 def save_language(lang, data):
@@ -108,8 +128,8 @@ def set_path(root, path, value):
         else:
             if key not in node:
                 # A numeric next segment is a list index (guideline groups,
-                # items, sources); action and question ids sit directly
-                # below "action"/"question", which already exist.
+                # items, sources); action, question and case ids sit
+                # directly below "action"/"question"/"case".
                 node[key] = [] if nxt.isdigit() else {}
             node = node[key]
     last = parts[-1]

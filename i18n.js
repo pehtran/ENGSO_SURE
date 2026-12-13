@@ -6,7 +6,8 @@
 // live in i18n/ui/{lang}.json; question and action text are overlays keyed
 // by Question_ID / action id in i18n/questions/{lang}.json and
 // i18n/actions/{lang}.json, laid over the English questions.json /
-// actions.json. Anything a language file is missing falls back to English,
+// actions.json; Good Practice Map case text is an overlay keyed by case id
+// in i18n/cases/{lang}.json, laid over map/cases.json. Anything a language file is missing falls back to English,
 // so a partly translated language never breaks the page.
 //
 // Internal identifiers (competency, crisis type, target group and stage
@@ -31,7 +32,7 @@
   const LOCALES = { sr: "sr-Latn", pt: "pt-PT" };
   const STORAGE_KEY = "sure-lang";
   // Bump when translation files change so browsers don't serve stale JSON.
-  const DATA_VERSION = "4";
+  const DATA_VERSION = "5";
 
   function readStored() {
     try {
@@ -65,6 +66,7 @@
   let ui = {};
   let questionOverlay = {};
   let actionOverlay = {};
+  let caseOverlay = {};
 
   async function getJSON(url) {
     try {
@@ -247,20 +249,38 @@
     });
   }
 
+  // Lays translated case text over map/cases.json entries. Each translated
+  // field replaces the English one whole (lists included); names, contacts
+  // and links are never in the overlay. Translated cases get _translated.
+  function applyCases(cases) {
+    return cases.map((c) => {
+      const over = caseOverlay[c.id];
+      if (!over) return c;
+      const merged = { ...c, _translated: true };
+      Object.keys(over).forEach((k) => {
+        const value = over[k];
+        if (Array.isArray(value) ? value.length : value) merged[k] = value;
+      });
+      return merged;
+    });
+  }
+
   // page is "eval" (index.html), "guide" (good.html) or "map" (map.html).
   async function init(page) {
     // The evaluation tool also needs the action overlay: its results link to
     // Guide actions by title.
     const translated = lang !== "en";
-    const [en, local, questions, actions] = await Promise.all([
+    const [en, local, questions, actions, cases] = await Promise.all([
       getJSON("i18n/ui/en.json"),
       translated ? getJSON("i18n/ui/" + lang + ".json") : null,
       translated && page === "eval" ? getJSON("i18n/questions/" + lang + ".json") : null,
       translated && page !== "map" ? getJSON("i18n/actions/" + lang + ".json") : null,
+      translated && page === "map" ? getJSON("i18n/cases/" + lang + ".json") : null,
     ]);
     ui = deepMerge(en || {}, local || {});
     questionOverlay = questions || {};
     actionOverlay = actions || {};
+    caseOverlay = cases || {};
 
     applyStatic(page);
     renderSwitcher();
@@ -282,5 +302,6 @@
     localiseInternalLinks,
     applyQuestions,
     applyActions,
+    applyCases,
   };
 })();

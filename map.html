@@ -173,7 +173,7 @@
                         </section>
 
                         <div class="container case-body">
-                            <p class="case-notice" v-if="lang !== 'en'">{{ t('map.original_language') }}</p>
+                            <p class="case-notice" v-if="lang !== 'en'">{{ t(current._translated ? 'map.machine_translated' : 'map.original_language') }}</p>
 
                             <div class="case-photos" v-if="current.photos.length" :class="{ 'case-photos--single': current.photos.length === 1 }">
                                 <figure v-for="(photo, i) in current.photos" :key="photo.src">
@@ -259,8 +259,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <script src="i18n.js?v=loader1"></script>
-    <script src="sureMAP.js?v=resetview1"></script>
+    <script src="i18n.js?v=cases1"></script>
+    <script src="sureMAP.js?v=cases1"></script>
     <script type="module" src="sureANIMATIONS.js"></script>
 </body>
 

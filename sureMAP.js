@@ -6,7 +6,9 @@
 // highcharts_test prototype: each facet counts how many cases carry a tag once
 // the *other* facets and the text search are applied.
 //
-// Case text is in English; the interface around it is translated (i18n.js).
+// Case text is written in English; translated case text from
+// i18n/cases/{lang}.json is laid over it (i18n.js applyCases), as is the
+// interface around it.
 const { createApp } = Vue;
 const I18N = window.SURE_I18N;
 
@@ -498,7 +500,7 @@ I18N.init("map").then(() => createApp({
   async created() {
     try {
       const response = await fetch("map/cases.json");
-      const cases = await response.json();
+      const cases = I18N.applyCases(await response.json());
       this.cases = cases.map((c) => ({ ...c, _search: "" }));
       this.cases.forEach((c) => (c._search = this.searchText(c)));
 

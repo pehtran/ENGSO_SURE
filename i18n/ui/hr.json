@@ -266,6 +266,7 @@
     "contact_missing": "Kontaktni podaci bit će potvrđeni.",
     "photos_pending": "Fotografije uskoro",
     "original_language": "Ovaj primjer prikazan je na engleskom, jeziku izvornog profila.",
+    "machine_translated": "Ovaj primjer automatski je preveden s izvornog engleskog profila i može sadržavati netočnosti.",
     "photo_alt": "Fotografija: {title}",
     "inset_azores": "Azori (umetak)"
   }

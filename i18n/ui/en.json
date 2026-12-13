@@ -265,6 +265,7 @@
     "contact_missing": "Contact details to be confirmed.",
     "photos_pending": "Photos coming soon",
     "original_language": "This good practice is shown in English, the language of its original profile.",
+    "machine_translated": "This good practice was translated automatically from its original English profile and may contain inaccuracies.",
     "photo_alt": "Photo: {title}",
     "inset_azores": "Azores (inset)"
   }

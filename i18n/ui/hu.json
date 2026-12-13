@@ -265,6 +265,7 @@
     "contact_missing": "A kapcsolati adatok megerősítésre várnak.",
     "photos_pending": "Fotók hamarosan",
     "original_language": "Ez a jó gyakorlat angolul jelenik meg, az eredeti leírás nyelvén.",
+    "machine_translated": "Ezt a jó gyakorlatot automatikusan fordítottuk az eredeti angol nyelvű leírásból, ezért pontatlanságokat tartalmazhat.",
     "photo_alt": "Fotó: {title}",
     "inset_azores": "Azori-szigetek (kiemelve)"
   }

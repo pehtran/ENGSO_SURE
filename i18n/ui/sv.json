@@ -265,6 +265,7 @@
     "contact_missing": "Kontaktuppgifterna bekräftas senare.",
     "photos_pending": "Foton kommer snart",
     "original_language": "Det här exemplet visas på engelska, originalprofilens språk.",
+    "machine_translated": "Det här exemplet har översatts automatiskt från den ursprungliga engelska profilen och kan innehålla felaktigheter.",
     "photo_alt": "Foto: {title}",
     "inset_azores": "Azorerna (infälld karta)"
   }

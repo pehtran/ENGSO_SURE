@@ -265,6 +265,7 @@
     "contact_missing": "Kontaktdaten werden noch bestätigt.",
     "photos_pending": "Fotos folgen in Kürze",
     "original_language": "Dieses Praxisbeispiel wird auf Englisch angezeigt, der Sprache des Originalprofils.",
+    "machine_translated": "Dieses Praxisbeispiel wurde automatisch aus dem englischen Originalprofil übersetzt und kann Ungenauigkeiten enthalten.",
     "photo_alt": "Foto: {title}",
     "inset_azores": "Azoren (Ausschnitt)"
   }

@@ -1,0 +1,1154 @@
+{
+  "special-olympics-unified-champion-schools": {
+    "place": "Dublin (regionális iroda)",
+    "start": "A Unified Champion Schools program 2020-ban indult, az 1989 óta működő Unified Sports program sikerére építve.",
+    "duration": "Folyamatos, hosszú távú nemzetközi program",
+    "sport_text": "Többsportágas Unified Sports – értelmi fogyatékossággal élő és nem fogyatékos sportolók együtt edzenek és versenyeznek",
+    "topics": "Értelmi fogyatékossággal élők befogadása; inkluzív oktatás; ifjúsági vezetés; az egész iskola kultúrája; közösségi befogadás",
+    "target_groups": "Értelmi fogyatékossággal élő és nem fogyatékos diákok; tanárok; edzők; iskolai közösségek; családok",
+    "summary": "A Unified Champion Schools (UCS) a sportot használja belépési pontként az iskolai kultúra átalakításához. A modell három egymáshoz kapcsolódó elemet ötvöz: a Unified Sportsot, az inkluzív ifjúsági vezetést és az egész iskola bevonását. Európában és Eurázsiában a programot a nemzeti Special Olympics programok és az iskolák valósítják meg, regionális támogatással, képzésekkel és társas tanulással.",
+    "actors": [
+      "A Special Olympics Europe Eurasia és a nemzeti Special Olympics programok biztosítják a keretrendszert, a képzést, a minőségbiztosítást és a regionális koordinációt.",
+      "Az iskolák beépítik az iskolai életbe a Unified Sportsot, az ifjúsági vezetést és az egész iskolára kiterjedő befogadási tevékenységeket.",
+      "Az értelmi fogyatékossággal élő és nem fogyatékos diákok csapattársként és társvezetőként vesznek részt, nem pedig külön, párhuzamos programokban.",
+      "A tanárok, edzők, családok és közösségi partnerek támogatják a megvalósítást, és összekapcsolják az iskolai befogadást a közösségi részvétellel."
+    ],
+    "roles": [
+      "Special Olympics: irányítja a módszertant, anyagokat biztosít edzőknek és tanároknak, regionálisan koordinál, finanszírozási partnerségeket szerez és felügyeli a nyomon követést.",
+      "Iskolák és tanárok: kezelik az időbeosztást, gondoskodnak a résztvevők védelméről, beépítik a tevékenységeket a tantervbe és a délutáni programokba, és ösztönzik az egész iskola bevonódását.",
+      "Tanárok és edzők: az inkluzív sportfoglalkozások megtartására és a sportolók és Unified partnerek érdemi részvételére összpontosítanak.",
+      "Ifjúsági vezetők: felelősséget vállalnak, tevékenységeket terveznek, kiállnak a befogadásért és látható vezetői szerepeket töltenek be.",
+      "Közösségi partnerek és támogatók: segítik a program bővítését, helyszíneket biztosítanak, növelik a láthatóságot, ösztönzik az önkéntességet és támogatják a programot."
+    ],
+    "barriers": [
+      "Az értelmi fogyatékossággal élő és nem fogyatékos fiatalok elkülönülése.",
+      "A megbélyegzés, az alacsony elvárások és a kevés lehetőség az értékes kortárs kapcsolatokra.",
+      "Az inkluzív iskolai sporthoz és az ifjúsági vezetői szerepekhez való korlátozott hozzáférés.",
+      "Gyakorlati eszközök hiánya, amelyekkel az iskolák az egyszeri befogadási rendezvényekről tartós, az egész iskolára kiterjedő megközelítésre válthatnának."
+    ],
+    "outcomes": [
+      "2021 és 2024 között közel 55 000 fiatalt értek el a Play Unified: Learn Unified projektek Szerbiában, Bosznia-Hercegovinában, Montenegróban és Görögországban.",
+      "2020 és 2024 között a Romániában, Lengyelországban és Szlovákiában kibővített program több mint 340 iskolát és közel 165 000 fiatalt ért el.",
+      "Csak Romániában a 2020–2024-es bővítés 258 új Unified Champion Schools iskolát, 7294 Unified sportolót és partnert, 407 edzőt, 1246 tanárt és 1038 ifjúsági vezetőt eredményezett.",
+      "Független európai kutatások kimutatták, hogy a Unified Sports erősíti a társas interakciót és a befogadást az értelmi fogyatékossággal élő és nem fogyatékos sportolók között."
+    ],
+    "recommendations": [
+      "A teljes, háromelemű UCS-modellt kell megvalósítani – inkluzív sport, ifjúsági vezetés és az egész iskola bevonása –, nem pedig egyetlen sporteseményre szűkíteni.",
+      "Kiegyensúlyozott Unified csapatokat kell kialakítani, és biztosítani kell, hogy a tanárok és edzők felkészültek legyenek az inkluzív gyakorlatra.",
+      "Olyan diákvezetői struktúrát kell létrehozni, amelyben az értelmi fogyatékossággal élő fiatalok látható, döntéshozói szerepet kapnak.",
+      "Érdemes használni a Special Olympics Unified Sports és UCS megvalósítási és értékelési anyagait.",
+      "Együtt kell működni a nemzeti Special Olympics programmal az akkreditáció, a képzés és a helyi adaptáció terén."
+    ]
+  },
+  "kicken-ohne-grenzen": {
+    "place": "Bécs",
+    "start": "2015",
+    "duration": "Folyamatban",
+    "sport_text": "Labdarúgás",
+    "topics": "Migránsok és menekültek befogadása; fiatalok megerősítése; nevelés a sporton keresztül; foglalkoztathatóság; nemek közötti egyenlőség; ifjúsági vezetés",
+    "target_groups": "Hátrányos helyzetű közösségekből származó gyermekek és fiatalok, köztük menekült vagy migráns hátterű fiatalok és alacsony jövedelmű családok",
+    "summary": "A Kicken ohne Grenzen az ingyenes, alacsony küszöbű labdarúgást biztonságos térként és első kapcsolódási pontként használja. A heti edzéseket hosszú távú oktatási támogatással, Youth Leaderré válás útjaival, tanulási és pályaorientációs coachinggal, valamint azzal a lehetőséggel kapcsolja össze, hogy a fiatalok maguk is alakíthatják a programokat.",
+    "actors": [
+      "A Kicken ohne Grenzen ingyenes heti focit, oktatási programokat, ifjúsági vezetést és átmeneti időszakokban nyújtott támogatást kínál.",
+      "Az iskolák, valamint az ifjúsági és közösségi szervezetek irányítják a fiatalokat a programba, és helyszínt biztosítanak.",
+      "Az állami szervek, alapítványok, labdarúgó-szervezetek és vállalati partnerek finanszírozással, kapcsolati hálóval és lehetőségekkel járulnak hozzá.",
+      "A Youth Leaderek korábbi vagy jelenlegi résztvevők, akik fokozatosan vállalnak felelősséget a megvalósításért és a szervezet fejlesztéséért."
+    ],
+    "roles": [
+      "Edzők és ifjúsági segítők: kapcsolatépítés, focifoglalkozások, reflexió és egyéni támogatás.",
+      "Youth Leaderek: kortárs vezetés, közös tervezés, példamutatás és gyakorlati megvalósítás.",
+      "Oktatási és foglalkoztatási partnerek: pályaorientáció, munkahelyi tapasztalatszerzés és utak a képzés vagy a munka felé.",
+      "Iskolák és közösségi partnerek: a fiatalok elérése, helyszínek és folyamatos kapcsolattartás a fiatalokkal.",
+      "Támogatók és sporthálózatok: források, láthatóság, szakmai lehetőségek és bővítés."
+    ],
+    "barriers": [
+      "Részvételi díjak és teljesítményalapú belépési feltételek.",
+      "Nyelv, tartózkodási státusz és megbízható közösségi kapcsolatok hiánya.",
+      "Alacsony énhatékonyság, gyenge jövőkép és korlátozott hozzáférés az oktatási és foglalkoztatási hálózatokhoz.",
+      "A nemekhez kötődő részvételi akadályok és a lányok és fiatal nők számára biztonságos terek hiánya."
+    ],
+    "outcomes": [
+      "A program nyilvános adatai szerint a résztvevők 92%-a mondja, hogy megtanult kitartani, ha valami nem sikerül azonnal.",
+      "A tanulási és szakmai coachingban részt vevő fiatalok 96%-a kapcsolódott az oktatási rendszerhez vagy a munkaerőpiachoz.",
+      "87%-uk számol be arról, hogy jobban tud kommunikálni és megoldást találni, ha problémák merülnek fel.",
+      "2024-ben mintegy 570 fiatal vett részt a heti focifoglalkozásokon."
+    ],
+    "recommendations": [
+      "A labdarúgást alacsony küszöbű belépési pontként érdemes használni, de a sporton túlmutató, strukturált fejlődési utat kell kiépíteni.",
+      "A részvételnek ingyenesnek kell maradnia, és kerülni kell a teljesítményalapú kiválasztást.",
+      "Rövid projektciklusok helyett hosszú távú kapcsolatokba és a résztvevők vezetői szerepvállalásába kell befektetni.",
+      "Világos fejlődési utakat kell létrehozni: résztvevő → Youth Leader → edző vagy kortárs mentor → oktatási és foglalkoztatási lehetőségek.",
+      "Gyermekvédelmi eljárásokat és ifjúsági tanácsadó testületet kell bevezetni."
+    ]
+  },
+  "breaking-grounds": {
+    "place": "Bécs",
+    "start": "2022",
+    "duration": "Folyamatban",
+    "sport_text": "Oktatási programok kínálása és oktatási anyagok fejlesztése",
+    "topics": "Jövőbeli készségek; szociális-érzelmi tanulás; szegénység és kirekesztés; oktatás; foglalkoztathatóság; énhatékonyság; migráció",
+    "target_groups": "Szegénység, diszkrimináció vagy társadalmi kirekesztés által veszélyeztetett gyermekek és fiatalok; iskolák; multiplikátorként működő tanárok és sportegyesületi munkatársak",
+    "summary": "A Life Goals sportalapú támogató program iskolai osztályok és sportegyesületek számára, amely a jellemet, valamint a szociális és metakognitív készségeket erősíti. A projekt a saját képességekbe vetett bizalmat építi, és azt a meggyőződést, hogy saját erőfeszítéssel a nehéz helyzetek is leküzdhetők.",
+    "actors": [
+      "A Breaking Grounds kidolgozza a módszertant, képzi a multiplikátorokat és támogatja a megvalósítás minőségét.",
+      "Az iskolák és a tanárok beépítik a Life Goals modulokat az oktatásba.",
+      "A sportegyesületek és edzők ugyanezt a módszertant használják a szabadidősportban.",
+      "A támogatók és alapítványok a bővítést segítik; a külső értékelők és kutatási partnerek erősítik a bizonyítékalapot."
+    ],
+    "roles": [
+      "Breaking Grounds: tanterv, képzés, a multiplikátorok mentorálása, minőségtámogatás és nyomon követés.",
+      "Tanárok és edzők: megtartják a sportmodulokat és a vezetett reflexiót.",
+      "Iskolák és egyesületek: résztvevőket toboroznak, rendszeres időt biztosítanak és biztonságos helyszínt nyújtanak.",
+      "Értékelő partnerek: felmérik a pszichoszociális eredményeket és a megvalósítás minőségét.",
+      "Támogatók: segítik az országos bővítést és a folytatást."
+    ],
+    "barriers": [
+      "A szegénységben és kirekesztésben élő gyermekek alacsony önbizalma és énhatékonysága.",
+      "Korlátozott hozzáférés a gyakorlati szociális-érzelmi tanuláshoz olyan környezetben, amely vonzó a nehezen elérhető fiatalok számára.",
+      "A sportolás és a mindennapi életben szükséges kompetenciák közötti gyenge átvitel.",
+      "A tanárok és edzők korlátozott képessége arra, hogy a sportot tudatosan a pszichoszociális fejlődés szolgálatába állítsák."
+    ],
+    "outcomes": [
+      "2021 óta a Life Goals módszertan 11 290 diákot támogatott 1694 képzett foglalkozásvezetővel Ausztria 389 partneriskolájában.",
+      "A megkérdezett tanárok 80%-a tapasztalta, hogy a diákok a Life Goals programban való részvételnek köszönhetően kitartóbbak a nehéz feladatoknál.",
+      "Nagyobb énhatékonyság: a megkérdezett tanárok 98%-a tapasztalta diákjainál az énhatékonyság erősödését a részvétel kezdete óta.",
+      "A kudarcok jobb kezelése: a megkérdezett tanárok 73%-a tapasztalta, hogy a diákok a Life Goals révén jobban megbirkóznak a kudarcokkal és az azokkal járó érzésekkel, például a frusztrációval."
+    ],
+    "recommendations": [
+      "Nem szabad csak a sporttevékenységre hagyatkozni: minden modulhoz világosan kiválasztott kompetencia és strukturált reflexió szükséges.",
+      "A tanárokat és edzőket multiplikátorként kell képezni, és azonnal használható foglalkozásterveket kell adni nekik.",
+      "A pszichoszociális készségeket és a megvalósítás minőségét következetesen, előtte-utána méréssel kell követni.",
+      "A módszertant iskolákban és sportegyesületekben egyaránt használhatóvá kell tenni, hogy a fiatalok egységes tanulási környezetet tapasztaljanak.",
+      "Érdemes használni a közzétett Life Goals eszköztárat és a Breaking Grounds letölthető anyagait."
+    ]
+  },
+  "alleklettern": {
+    "place": "Graz",
+    "start": "2023. február 1.",
+    "duration": "Folyamatban; hároméves támogatással indult, majd a rendszeres működés része lett",
+    "sport_text": "Mászás / paramászás / adaptív mászás",
+    "topics": "Fogyatékossággal élők befogadása; adaptív sport; rehabilitáció; inkluzív oktatás; edzőképzés; akadálymentes szabadtéri sport",
+    "target_groups": "A sporthoz korlátozottan hozzáférő emberek, különösen fogyatékossággal élők (köztük jelentősen nagyobb támogatási szükségletűek); egészségügyi problémákkal élők, menekült hátterűek és társadalmi-gazdasági hátrányban lévők, inkluzív keretben",
+    "summary": "Az AlleKlettern egy meglévő paramászó szakértelemre építve széles körű inkluzív mászó ökoszisztémát hoz létre. Rendszeres csoportokat szerveznek fogyatékosügyi intézményekkel, rehabilitációs szolgáltatókkal és iskolákkal, miközben az edzők és hallgatók képzése terjeszti az adaptív mászás gyakorlati tudását.",
+    "actors": [
+      "A Naturfreunde Steiermark valamennyi partnerszervezettel együttműködik az inkluzív mászótevékenységek, rendezvények, képzések és tájékoztatás koordinálásában és megvalósításában.",
+      "A Naturfreunde Steiermark, a Mosaik GmbH, a Hobby Lobby, a Tagesförderstätte Rosenhain, a Special Olympics Ausztria és a Soziale Projekte Steiermark egyesület együttműködik a fogyatékossággal élők és más sérülékeny csoportok bevonásában, támogatásában és mászásban való részvételük elősegítésében.",
+      "A Naturfreunde Steiermark, az Odilien-Institut és a vakok sportszövetsége (Blindensportverband) együttműködik, hogy a mászást vak és gyengénlátó résztvevők számára is elérhetővé tegye adaptált tevékenységekkel és támogató intézkedésekkel.",
+      "A Naturfreunde Steiermark, a Tobelbad rehabilitációs klinika (AUVA) és a grazi egyetemi gyermekkórház együttműködik, hogy a mászást beépítse a rehabilitációs, felépülési és egészségfejlesztési folyamatokba, és megkönnyítse az arra alkalmas résztvevők hozzáférését.",
+      "A Naturfreunde Steiermark, iskolák, intézetek és képzőintézmények oktatási tevékenységekkel, szemléletformálással és inkluzív sportos tanulási lehetőségekkel működnek együtt.",
+      "A Naturfreunde Steiermark és az „Ich will da rauf!” e. V. (IWDR) szakértelem, jó gyakorlatok és inkluzív mászással kapcsolatos tudás cseréjével működik együtt, támogatva a szélesebb körű terjesztést és hálózatépítést.",
+      "Paramászó sportolók, edzők és önkéntesek mentorálással, bemutatókkal, a résztvevők támogatásával és foglalkozások vezetésével működnek együtt a Naturfreunde-val és a partnerszervezetekkel."
+    ],
+    "roles": [
+      "Naturfreunde: programirányítás, adaptált edzés, felszerelés, képzés és rendezvények.",
+      "Fogyatékossággal élőket segítő szervezetek: résztvevőket irányítanak a programba, szakértelmet adnak és biztosítják a folyamatosságot.",
+      "Rehabilitációs és egészségügyi partnerek: azonosítják az alkalmas résztvevőket, és beépítik a mászást a felépülési folyamatba.",
+      "Oktatási partnerek: iskolai csoportokat és szakmai továbbképzést szerveznek.",
+      "Paramászó sportolók és vegyes csoportok: kortárs tapasztalatot adnak át, példaképként szolgálnak és gyakorlati bemutatókat tartanak."
+    ],
+    "barriers": [
+      "A mászáshoz való fizikai és technikai hozzáférés a fogyatékossággal élők számára.",
+      "Az edzők bizonytalansága az útvonalak, a felszerelés és a kommunikáció adaptálásában.",
+      "Kevés átvezető út a rehabilitációból vagy a gyógypedagógiai oktatásból a szabadidősportba.",
+      "Az a társadalmi feltételezés, hogy a mászás nem való jelentős károsodással élő embereknek."
+    ],
+    "outcomes": [
+      "Rendszeres együttműködés alakult ki fogyatékosügyi és rehabilitációs intézményekkel, amely a kezdeti kísérleti időszakon túl is folytatódott.",
+      "Hetente mintegy 50 résztvevő, hét edző, 12 megbízható együttműködő partner és évente több tucat rendezvény.",
+      "Az adaptív mászó workshopok és a tanár- és edzőképzés a közvetlen résztvevői csoportokon túl is továbbadták a tudást.",
+      "A Naturfreunde beszámolója szerint a befogadás szervezeti munkájának és nemzetközi inkluzív mászóhálózatának állandó részévé vált."
+    ],
+    "recommendations": [
+      "Egyszeri „kipróbálós” rendezvények helyett egy stabil intézményi partnerrel és egy rendszeres csoporttal érdemes kezdeni.",
+      "Vegyes csapatot kell építeni mászóedzőkből, fogyatékosügyi szakemberekből és saját tapasztalattal rendelkező emberekből.",
+      "Az edzőket kommunikációból, biztosításból, adaptív felszerelésből és inkluzív útvonalépítésből kell képezni.",
+      "Rehabilitációs központokkal, iskolákkal és egyetemekkel kötött partnerségekkel több bekerülési utat kell létrehozni.",
+      "Költségvetést kell biztosítani a speciális felszerelésre és a megfelelő edző–résztvevő arányra."
+    ]
+  },
+  "younited-belgium": {
+    "place": "Brüsszel",
+    "start": "2008-ban Belgian Homeless Cup néven; 2019-ben Younited Belgiumra nevezték át",
+    "duration": "Folyamatban",
+    "sport_text": "Labdarúgás (heti csapatedzések és nem versenyszerű 4 a 4 elleni tornák)",
+    "topics": "Hajléktalanság; szegénység; mentális egészség; függőség; migráció; igazságszolgáltatás; társadalmi befogadás; edzőfejlesztés",
+    "target_groups": "Társadalmilag sérülékeny helyzetben lévő felnőttek, köztük hajléktalansággal, szegénységgel, mentális egészségi problémákkal, függőséggel, migrációhoz kötődő sérülékenységgel küzdő vagy az igazságszolgáltatással kapcsolatba került emberek",
+    "summary": "A Younited szociális szolgáltató szervezetek köré szervez hetente edző focicsapatokat. A szociális munkások és képzett edzők a csapatot stabil, biztonságos környezetként használják, ahol a résztvevők visszanyerhetik napi rendjüket, társas kapcsolataikat, önbizalmukat és pozitív identitásukat. Az országos tornák hagyományos versenyrangsor nélkül kötik össze a helyi csapatokat.",
+    "actors": [
+      "A Younited Belgium biztosítja az országos keretet, az edzőképzést, a tornákat és a módszertant.",
+      "A helyi szociális szervezetek toborozzák és támogatják a résztvevőket, és gyakran ők alkalmazzák vagy fogadják be az edzőket.",
+      "A profi és amatőr futballklubok pályákat, felszerelést, láthatóságot és kapcsolatot biztosítanak a szervezett sporttal.",
+      "A városok, szociális szolgálatok, a Fedasil és közösségi szervezetek szociális támogatással és résztvevők irányításával járulnak hozzá.",
+      "A Pro League és a Belga Királyi Labdarúgó-szövetség pénzügyi és ágazati támogatást nyújt, és bevonja a profi klubokat."
+    ],
+    "roles": [
+      "Younited Belgium: módszertant, minőségtámogatást, edzőképzést és országos rendezvényeket biztosít.",
+      "Szociális partnerek: a résztvevők elérése, egyéni esetkezelés, védelem, folyamatosság és szociális munkás szakértelem.",
+      "Futballklubok: pályákat, felszerelést, klubidentitást, önkénteseket és helyi hitelességet kínálnak.",
+      "Edzők és szociális munkások: heti csapatközösséget teremtenek, kapcsolatokat építenek és segítik a személyes fejlődést.",
+      "Nemzeti labdarúgó-szervezetek és támogatók: forrásokat, láthatóságot és rendszerszintű kapcsolódást biztosítanak."
+    ],
+    "barriers": [
+      "Elszigeteltség és stabil társas hálózatok hiánya.",
+      "Költségek, klubkultúra és adminisztratív akadályok a hagyományos sportban.",
+      "Mentális egészséghez, lakhatáshoz, függőséghez vagy igazságszolgáltatáshoz kötődő instabilitás.",
+      "Az intézményekkel szembeni bizalmatlanság és a hagyományos szolgáltatások elérésének nehézsége."
+    ],
+    "outcomes": [
+      "2025 végére a Younited mintegy 2000 résztvevőről számolt be nagyjából 60 csapatban.",
+      "A 2021–2025-ös hatásjelentés a KDG, a KU Leuven, a Howest, a VUB és az ULB tudományos és gyakorlati vizsgálatait foglalja össze, és előnyöket mutat ki a testi egészség, a társas kapcsolódás, az énkép, az életstruktúra, a biztonság és az elismerés terén.",
+      "A Coach the Coach program értékelése az edzők nagyobb magabiztosságát, jobb módszertani minőséget és szakmai fejlődést mutat.",
+      "A szociális partnerek szerint jobban elérik a nehezen elérhető csoportokat, és erősebb bizalmi kapcsolatokat építenek."
+    ],
+    "recommendations": [
+      "Minden csapatot egy hozzáértő szociális szolgáltató szervezethez kell kötni, nem csak egy futballklubhoz.",
+      "Formális partnerséget kell kötni egy helyi klubbal a pályák, az identitás és a láthatóság érdekében.",
+      "Egyszeri rendezvények helyett heti edzésekre és kiszámítható kapcsolatokra kell építeni.",
+      "Az edzőket a labdarúgásban és a szociális sport gyakorlatában is képezni kell, beleértve a csoportdinamikát és a konfliktuskezelést.",
+      "Érdemes használni a Younited nyilvános Coach Handbookját és a pozitív coachinggal kapcsolatos anyagait."
+    ]
+  },
+  "everything-we-can": {
+    "place": "Zágráb",
+    "start": "2024",
+    "duration": "Kísérleti megvalósítás a 2023/2024-es tanév tavaszi félévében.",
+    "sport_text": "Sportfoglalkozások gyermekotthonokban élő gyerekek számára.",
+    "topics": "Szülői gondoskodás nélkül élő gyermekek, társadalmi befogadás, sportolás, fiatalok bevonása, a felsőoktatás és a civil társadalom együttműködése",
+    "target_groups": "Szülői gondoskodás nélkül, intézményekben élő gyermekek",
+    "summary": "Az „Everything We Can” projekt a SOCIUS és a Zágrábi Egyetem Kineziológiai Kara közötti együttműködési megállapodás révén jött létre. Harminc kineziológia szakos hallgató tíz sportfoglalkozást tartott két gyermekotthonban, egyetemi oktatók és a SOCIUS szakértőinek felügyelete mellett. A kezdeményezés célja az volt, hogy a sport és a testmozgás gazdagítsa a gyerekek szabadidejét.",
+    "actors": [
+      "A SOCIUS kezdeményezte és koordinálta a projektet.",
+      "A Kineziológiai Kar biztosította a hallgatókat és a szakmai felügyeletet.",
+      "A gyermekotthonok fogadták a foglalkozásokat.",
+      "A kineziológia szakos hallgatók tervezték és vezették a foglalkozásokat."
+    ],
+    "roles": [
+      "A SOCIUS szakértelmet és felügyeletet biztosított.",
+      "Az egyetemi oktatók mentorálták a hallgatókat.",
+      "A hallgatók vezették a foglalkozásokat és beszámolót készítettek róluk.",
+      "Az intézmények biztosították a hozzáférést a részt vevő gyerekekhez és logisztikai támogatást nyújtottak."
+    ],
+    "barriers": [
+      "Az állami gondoskodásban élő gyermekek korlátozott hozzáférése a szervezett sporthoz.",
+      "A testnevelési támogatás és a strukturált szabadidős lehetőségek hiánya."
+    ],
+    "outcomes": [
+      "A hallgatói beszámolók elemzése azt mutatta, hogy a gyerekek nagyon érdeklődnek a sport iránt, különösen a szabadtéri tevékenységek iránt. A projekt rávilágított, hogy a gyermekotthonokban több sportolási lehetőségre, felszerelésre és felügyeletre van szükség."
+    ],
+    "recommendations": [
+      "Partnerségeket kell építeni az egyetemek és a szociális ellátó intézmények között.",
+      "Felügyelt hallgatói gyakorlatokat kell használni sporttevékenységek nyújtására.",
+      "Rövid távú beavatkozások helyett rendszeres, egész évben futó sportprogramokat kell létrehozni."
+    ]
+  },
+  "open-fun-football-schools": {
+    "place": "Brøndby (vezető szervezet)",
+    "start": "1998",
+    "duration": "Folyamatban; több mint két évtizede működik konfliktus sújtotta és megosztott közösségekben",
+    "sport_text": "Labdarúgás / szabadidős foci",
+    "topics": "Békeépítés; megbékélés; gyermekvédelem; társadalmi kohézió; nemek közötti egyenlőség; önkéntes vezetés; konfliktusérzékeny sport",
+    "target_groups": "Törékeny, konfliktus utáni vagy társadalmilag megosztott közösségekben élő gyermekek és fiatalok; helyi önkéntes edzők és ifjúsági vezetők",
+    "summary": "Az OFFS rövid, nagyon befogadó futballiskolákat használ platformként az etnikai, politikai és társadalmi megosztottságon átívelő tartós helyi együttműködéshez. A modell ötvözi a vegyes részvételt, az önkéntes edzők képzését, a gyermekvédelmet, a párbeszédet és a „testvérváros”, illetve közösségeken átívelő megközelítést, amely tudatosan hozza össze a megosztott közösségeket.",
+    "actors": [
+      "A CCPA kidolgozza a módszertant, képzi a helyi szervezeteket és támogatja az országos és regionális megvalósítást.",
+      "A helyi futballklubok, iskolák, önkormányzatok és közösségi szervezetek toborozzák a gyerekeket és az önkénteseket.",
+      "A közösségi rendőrség és a gyermekvédelmi szereplők bevonhatók a helyi biztonsági hálózatokba.",
+      "Fiatal önkénteseket képeznek edzővé, egyesületi vezetővé és közösségszervezővé.",
+      "Az adományozók és a nemzetközi és nemzeti partnerek támogatják a bővítést és az adaptációt a konfliktus sújtotta térségekben."
+    ],
+    "roles": [
+      "CCPA: módszertan, oktatóképzés, gyermekvédelmi keretrendszer és országok közötti tanulás.",
+      "Helyi egyesületek és klubok: futballiskolákat szerveznek, vegyes csoportokat toboroznak és biztosítják a helyi nyomon követést.",
+      "Iskolák és önkormányzatok: helyszínek, közösségi kapcsolattartás és intézményi folytonosság.",
+      "Ifjúsági vezetők és edzők: megtartják a foglalkozásokat és kapcsolatot teremtenek a csoportok között.",
+      "Közösségi biztonsági szereplők: erősítik a gyermekvédelmet és a bizalmat a programok körül."
+    ],
+    "barriers": [
+      "Etnikai, vallási és politikai elkülönülés, valamint a közösségek közötti biztonságos kapcsolat hiánya.",
+      "A lányok sporthoz jutását korlátozó nemi normák.",
+      "Gyenge helyi önkéntes struktúrák és kevés pozitív ifjúsági vezetői szerep.",
+      "Alacsony bizalom a közösségek és a helyi intézmények között a konfliktus után."
+    ],
+    "outcomes": [
+      "A CCPA szerint 1998 óta több mint 1,7 millió gyereket mozgattak meg az Open Fun Football Schools programok 24 országban.",
+      "A CCPA tágabb ifjúsági vezetői munkája révén több mint 54 000 fiatalt képeztek önkéntessé és vezetővé.",
+      "Hosszú távú értékelések igen nagy arányú önkéntes mozgósítást és tartós helyi hálózatokat dokumentáltak a Nyugat-Balkánon és más konfliktus sújtotta régiókban.",
+      "A modellt számos országban átvették, megőrizve a befogadás, a biztonság és a párbeszéd közös elveit."
+    ],
+    "recommendations": [
+      "Vegyes helyi szervezőbizottságokat kell létrehozni, és tudatosan kell gyerekeket toborozni a társadalmi és közösségi megosztottság különböző oldalairól.",
+      "A nemek közötti egyensúlyt kezdettől fogva be kell építeni a toborzásba és a személyzet összetételébe.",
+      "A helyi önkénteseket a megvalósítás előtt képezni kell; nem szabad vendégedzőkre hagyatkozni.",
+      "A labdarúgást össze kell kapcsolni a gyermekvédelemmel, a párbeszéddel és a helyi közösségi hálózatok fejlesztésével.",
+      "Érdemes használni a CCPA OFFS-re, ifjúsági vezetésre és gyermekvédelemre vonatkozó módszertani anyagait."
+    ]
+  },
+  "barca-foundation-sportnet": {
+    "place": "Barcelona",
+    "start": "2011",
+    "duration": "Folyamatban",
+    "sport_text": "Labdarúgás és rugalmasan alakítható sport- és játékalapú tevékenységek",
+    "topics": "Társadalmi befogadás; sérülékeny gyermekek; menekültek; fogyatékosság; nemek közötti egyenlőség; értéknevelés; közösségi részvétel",
+    "target_groups": "Sérülékeny helyzetben lévő gyermekek és fiatalok, többek között hátrányos helyzetű városrészekben, menekültközösségekben, börtönökben, valamint a funkcionális sokféleségből fakadó akadályokkal küzdő csoportok",
+    "summary": "A SportNet a FC Barcelona Alapítvány szociálpedagógiai módszertana. A foglalkozások értékek köré épülnek, és három részből állnak: a résztvevők viselkedési vállalásokban állapodnak meg, játszanak, majd közösen átgondolják, mennyire felelt meg viselkedésük a vállalásoknak. A modellt közösségi, menekült-, fogyatékosügyi és intézményi környezetre is adaptálták.",
+    "actors": [
+      "A FC Barcelona Alapítvány a módszertan gazdája, képzi a foglalkozásvezetőket, és nyomon követési és minőségügyi eszközöket biztosít.",
+      "Helyi civil szervezetek, iskolák, önkormányzatok, menekültügyi szervezetek és szociális szolgálatok valósítják meg a projekteket helyben.",
+      "Közösségi foglalkozásvezetők tartják a foglalkozásokat, és bevonják a családokat és a közösséget.",
+      "Sport- és közintézmények biztosítanak helyszínt, hozzáférést a résztvevőkhöz és továbbirányítási lehetőségeket."
+    ],
+    "roles": [
+      "Alapítvány: módszertan, képzés, kézikönyvek, befogadási protokollok és értékelési megközelítés.",
+      "Helyi megvalósító partner: toborzás, védelem, kulturális adaptáció és operatív megvalósítás.",
+      "Foglalkozásvezetők: megtartják a háromrészes, strukturált foglalkozásokat és a reflexiót.",
+      "Állami és szociális partnerek: helyszínek, továbbirányítás és kapcsolat más szolgáltatásokkal.",
+      "Családok és közösségi szereplők: erősítik a párbeszédet és a részvételt a sportfoglalkozásokon kívül is."
+    ],
+    "barriers": [
+      "Költségek és az elérhető közösségi sport hiánya a hátrányos helyzetű városrészekben.",
+      "Kényszerű elvándorlás, nyelv és társadalmi elszigeteltség a menekültek körében.",
+      "Nemhez és fogyatékossághoz kötődő kirekesztés.",
+      "Gyenge kapcsolat a sport, az értéknevelés és a tágabb társadalmi részvétel között."
+    ],
+    "outcomes": [
+      "A SportNetet 2011 óta folyamatosan alkalmazzák több országban és társadalmi környezetben.",
+      "Az alapítvány 2023/24-es jelentése 541 résztvevőt rögzít a Barça Activa’t társadalmi befogadási és közösségi részvételi projektben 16 helyszínen.",
+      "Egy korábbi, menekültek befogadására összpontosító szezonban az alapítvány 93 oktatót képzett, és 3227 gyermeket és fiatalt ért el Görögországban, Libanonban, Olaszországban és Katalóniában.",
+      "Az alapítvány befogadási protokollt és hétdimenziós hatástérképet használ az adaptáció és a tanulás támogatására."
+    ],
+    "recommendations": [
+      "A teljes háromrészes ciklust kell alkalmazni: vállalások → játék → reflexió.",
+      "Foglalkozásonként egy társas értéket vagy kompetenciát kell meghatározni, és kötelezővé kell tenni a résztvevők reflexióját.",
+      "Helyi foglalkozásvezetőket kell képezni ahelyett, hogy kívülről hoznának személyzetet.",
+      "A sport szabályait a befogadási célokhoz kell igazítani, különösen a nemek közötti egyensúlyhoz és a funkcionális sokféleséghez.",
+      "A SportNet módszertanát és a befogadási protokoll anyagait érdemes közös minőségi keretként használni."
+    ]
+  },
+  "valtti": {
+    "place": "Helsinki",
+    "start": "2016",
+    "duration": "Folyamatban; a kezdeti kísérleti és finanszírozási szakaszok után 2020 óta állandó tevékenység",
+    "sport_text": "Többsportágas program – a résztvevő egyéni támogatással kipróbálja a helyben elérhető sportágakat",
+    "topics": "Fogyatékossággal élők befogadása; személyre szabott hozzáférés a sporthoz; családtámogatás; részvételi utak; önkéntesek és hallgatók bevonása",
+    "target_groups": "Fogyatékossággal élő vagy különleges támogatási igényű gyermekek és fiatalok (nagyjából 6–23 évesek) és családjaik",
+    "summary": "A Valtti a gyermek vagy fiatal mellé egy személyes segítőt (Valtti/PAPAI) rendel, aki segít megtalálni a megfelelő sportágat, elkíséri a próbaedzésekre, és hidat képez a család és a helyi klubok között. A cél az önálló, tartós részvétel egy megfelelő szabadidős tevékenységben.",
+    "actors": [
+      "A Finn Paralimpiai Bizottság koordinálja az országos modellt, a képzést és a helyi hálózatot.",
+      "Helyi és regionális koordinátorok párosítják a fiatalokat képzett Valtti/PAPAI segítőkkel.",
+      "A sportklubok és szolgáltatók próbaedzéseket és lehetséges hosszú távú helyeket kínálnak.",
+      "Önkormányzatok, egyetemek és főiskolák támogatják a koordinációt, a továbbirányítást és a hallgatói önkénteseket.",
+      "A családok megfogalmazzák igényeiket és az akadályokat, és részt vesznek a próbaedzések megtervezésében."
+    ],
+    "roles": [
+      "Paralimpiai Bizottság: országos standardok, képzés, források, értékelés és hálózatkoordináció.",
+      "Valtti/PAPAI: egyéni támogatás, sportág keresése, a résztvevő elkísérése, önbizalomépítés és átmenet.",
+      "Klubok és szolgáltatók: adaptálják a próbaedzéseket és lehetőséget kínálnak a folytatásra.",
+      "Oktatási partnerek: sport-, egészségügyi és rehabilitációs szakos hallgatókat toboroznak és készítenek fel segítőnek.",
+      "Családok és fiatalok: célokat tűznek ki és érdeklődésük és igényeik szerint választanak tevékenységet."
+    ],
+    "barriers": [
+      "A helyi, megfelelő sportolási lehetőségekről szóló információ hiánya.",
+      "Szorongás és bizonytalanság az ismeretlen klubokban tett első látogatások során.",
+      "Egyéni segítség vagy adaptált kommunikáció és felszerelés szükségessége.",
+      "Anyagi és gyakorlati akadályok, valamint a helyi szolgáltatásokról szóló szétszórt információk."
+    ],
+    "outcomes": [
+      "2016 óta közel 1500 gyermek és fiatal kapott támogatást.",
+      "A program nyomon követése szerint 45% talált szabadidős tevékenységet, 60% ötletet kapott egy jövőbeli tevékenységhez, 47% növelte fizikai aktivitását, és 78% ajánlaná a programot.",
+      "A Jyväskyläi Egyetem 155 résztvevőt vizsgáló független kutatása a közepes és intenzív aktivitás jelentős növekedését találta; 54% új sportot talált, 61% aktívabb lett.",
+      "A modell projektfinanszírozásból bevett országos tevékenységgé vált, és európai együttműködés révén más országokba is átkerült."
+    ],
+    "recommendations": [
+      "Ki kell jelölni egy név szerint ismert helyi koordinátort, és képzett egyéni segítőkből álló csapatot kell kialakítani.",
+      "A gyermek érdeklődéséből és gyakorlati akadályaiból kell kiindulni, nem a klubok szabad helyeiből.",
+      "Több próbaedzést kell tervezni különböző sportágakban, mielőtt elköteleződést várnánk.",
+      "Biztosítani kell, hogy a klubok megértsék: a segítő híd, nem pedig a klub befogadó képességének állandó helyettesítője.",
+      "A Valtti/PAPAI modellt és az értékelési eredményeket érdemes megvalósítási útmutatóként használni."
+    ]
+  },
+  "wellcome": {
+    "place": "Turku (Åbo IFK)",
+    "start": "2022",
+    "duration": "2022–2024; az eszköztár és a klubfejlesztési modell továbbra is elérhető",
+    "sport_text": "Többsportágas program sportklubokon keresztül; az Åbo IFK kísérleti programja labdarúgást, kézilabdát és atlétikát foglal magában",
+    "topics": "Menekültek integrációja; a hagyományos sportklubok fejlesztése; sokszínűség; szervezeti változás; közösségi partnerségek",
+    "target_groups": "Menekült vagy bevándorló hátterű 7–16 éves gyermekek és fiatalok; sportklubok vezetősége, munkatársai, edzői és önkéntesei",
+    "summary": "A WELLcome célja az volt, hogy javítsa a menekült és bevándorló hátterű gyermekek és fiatalok hozzáférését a szervezett sporthoz, és közben erősítse a sportklubok képességét a sokszínűséggel és a befogadással való munkára. A projektet az FSI koordinálta a Humak University of Applied Sciences-szel együttműködésben, a kísérleti klub pedig az Åbo IFK volt. Befogadó központokkal, iskolákkal és más közösségi és integrációs szervezetekkel közösen a projekt gyakorlati módszereket próbált ki új résztvevők elérésére és a szervezett sportba vezető útjuk támogatására. A tapasztalatokból olyan eszközök és anyagok készültek, amelyeket más sportklubok is használhatnak.",
+    "actors": [
+      "Az FSI koordinálta a projektet, támogatta a klubfejlesztést és az együttműködést, bevonta sporthálózatait, és felelt az eredmények sportágazaton belüli terjesztéséért.",
+      "A Humak az integráció és a közösségi munka, a projektfejlesztés és a tananyagok terén járult hozzá szakértelmével.",
+      "Az Åbo IFK volt a kísérleti klub, amely a szervezetfejlesztéssel, a toborzással és az alacsony küszöbű tevékenységekkel kapcsolatos megközelítéseket próbált ki.",
+      "A befogadó központok, a Finn Vöröskereszt, az előkészítő oktatás és az iskolák, valamint a multikulturális szervezetek segítették a résztvevők és családok elérését és a velük való kapcsolatot.",
+      "Más sportklubok is részt vettek a tevékenységekben, és használhatták a projektben kidolgozott eszközöket és anyagokat."
+    ],
+    "roles": [
+      "FSI: projektkoordináció és -irányítás, a sportklubok fejlesztése és támogatása, a sporthálózatok bevonása és terjesztés.",
+      "Humak: integrációs és közösségi szakértelem, tanulástervezés és fejlesztési támogatás.",
+      "Åbo IFK: kísérleti megvalósítás, edzők és vezetőség tanulása, esélyegyenlőségi tervezés és klubon belüli út.",
+      "Befogadó központok és iskolák: elérés, bizalomépítés, kommunikáció a családokkal és továbbirányítás.",
+      "Más klubok és közösségi szervezetek: kipróbálási lehetőségeket és szélesebb sportkínálatot nyújtanak."
+    ],
+    "barriers": [
+      "A nyelv és a finn klubstruktúrák ismeretének hiánya.",
+      "Megbízható utak hiánya a befogadó központokból és iskolákból a szervezett sportba.",
+      "A klubok bizonytalansága a befogadó toborzás és kommunikáció terén.",
+      "Szervezeti szabályzatok és a munkatársak esélyegyenlőségi és sokszínűségi kompetenciáinak szükségessége."
+    ],
+    "outcomes": [
+      "A projekt összefoglalója a teljes WELLcome-munkára 4428 résztvevőt, 951 edzésalkalmat, több mint 40 klubot, 199 menekült hátterű fiatalt és 15 befogadási kezdeményezést említ.",
+      "Az Åbo IFK esélyegyenlőségi és egyenlő bánásmódi tervet dolgozott ki, és kipróbálta az alacsony küszöbű toborzási modelleket és az ágazatközi hálózatépítést.",
+      "Elkészült egy újrahasznosítható országos eszköztár, egy rendezvénymodell, egy tájékoztató csomag új játékosoknak, kommunikációs és terjesztési tervek, valamint sokszínűségről szóló videók.",
+      "A projekt megközelítéseit és anyagait az FSI hálózatain keresztül és tágabban a finn sportéletben is terjesztették."
+    ],
+    "recommendations": [
+      "Egy elkötelezett kísérleti klubot integrációra és közösségi munkára szakosodott partnerekkel kell összekapcsolni.",
+      "A résztvevők toborzása előtt kapcsolatot kell kiépíteni befogadó központokkal, iskolákkal és multikulturális szervezetekkel.",
+      "A résztvevőknek szóló tevékenységeket a vezetőség, a munkatársak és az edzők szervezetfejlesztésével kell összekapcsolni.",
+      "Többnyelvű tájékoztatót kell készíteni az újonnan érkezőknek, és világos első kapcsolatfelvételi folyamatot kell kialakítani.",
+      "Érdemes használni a WELLcome klubeszköztárát, rendezvénymodelljét és sokszínűségről szóló tananyagait."
+    ]
+  },
+  "pinnalla": {
+    "place": "Helsinki",
+    "start": "2021",
+    "duration": "2021-től 2025. március 31-ig támogatott projektként; a csak nőknek szóló vízi lehetőségek és anyagok tovább működnek",
+    "sport_text": "Úszás, úszásoktatás, vízi fitnesz és más vízi tevékenységek",
+    "topics": "Nemek közötti egyenlőség; migránsok befogadása; kulturálisan érzékeny sport; úszás és vízbiztonság; önkormányzati sportszolgáltatások",
+    "target_groups": "Migráns hátterű lányok és nők, különösen azok, akik kulturális, vallási, nyelvi, magánszférával kapcsolatos akadályokkal vagy önbizalomhiánnyal küzdenek az úszás terén",
+    "summary": "A Pinnalla azokat a gyakorlati és kulturális akadályokat kezeli, amelyek miatt egyes migráns hátterű nők és lányok nem használják a hagyományos uszodákat. A projekt közvetlen tevékenységeket szolgáltatástervezéssel ötvözött, és útmutatót készített önkormányzatoknak és szolgáltatóknak a csak nőknek szóló úszásról, a magánszféráról, a személyzetről, a kommunikációról és a befogadásról.",
+    "actors": [
+      "A FIMU koordinálta a projektet, a közösségek bevonását és az útmutató kidolgozását.",
+      "Az önkormányzati sportszolgálatok és uszodák csak nőknek szóló idősávokat biztosítottak és alakítottak ki.",
+      "Migráns hátterű nők és női oktatók saját tapasztalataikkal és gyakorlati tudásukkal járultak hozzá.",
+      "Közösségi szervezetek segítették az elérést, a bizalomépítést és a résztvevők toborzását.",
+      "A támogatók tették lehetővé az országos fejlesztést és a folytatást."
+    ],
+    "roles": [
+      "FIMU: igényfelmérés, útmutató, hálózatépítés, kommunikáció és projektmenedzsment.",
+      "Önkormányzatok és uszodák: időbeosztás, a magánszféra biztosítása, személyzet és hozzáférés a létesítményekhez.",
+      "Női oktatók és közösségi szervezetek: kulturálisan érzékeny foglalkozások és a résztvevők elérése.",
+      "Résztvevők: visszajelzés az akadályokról, a szolgáltatások használhatóságáról és a kívánt feltételekről."
+    ],
+    "barriers": [
+      "A magánszféra hiánya és a vegyes nemű létesítmények.",
+      "Kulturális vagy vallási elvárások és a női oktatók hiánya.",
+      "Víztől való félelem, korábbi traumák és alacsony önbizalom az úszásban.",
+      "Nyelvi és információs akadályok, valamint az elérhető alkalmak ismeretének hiánya.",
+      "Költségek és a megfelelő uszodákhoz való gyakorlati hozzáférés."
+    ],
+    "outcomes": [
+      "A projekt gyakorlati útmutatót és országos információs bázist hozott létre a csak nőknek szóló vízi lehetőségekről.",
+      "A FIMU számos finn önkormányzatnál és szolgáltatónál dokumentálja a csak nőknek szóló úszási és oktatási lehetőségeket.",
+      "A projekt egyéni fejlődési utakat is támogatott, például olyan migráns hátterű nőkét, akik nem úszóból képzett úszóoktatóvá váltak.",
+      "A nyilvános bizonyítékok a szolgáltatásfejlesztés és a folyamatos kínálat terén a legerősebbek; a résztvevői szintű eredményekről kevesebb rendszerezett adat áll rendelkezésre."
+    ],
+    "recommendations": [
+      "A kínálatot az érintett nőkkel és női oktatókkal közösen kell megtervezni, mielőtt az időpontokat rögzítik.",
+      "A magánszférát az egész létesítményben biztosítani kell, nem csak a medence környékén.",
+      "Ahol szükséges, kizárólag női személyzetet kell alkalmazni, és az első látogatás előtt világos, többnyelvű tájékoztatást kell adni.",
+      "Az úszásoktatást a vízbiztonsággal és az önbizalom fokozatos építésével kell összekapcsolni.",
+      "Érdemes használni a Pinnalla útmutatóját és ellenőrző listáját, valamint a FIMU csak nőknek szóló kínálatot tartalmazó jegyzékét."
+    ]
+  },
+  "sport-dans-la-ville": {
+    "place": "Lyon",
+    "start": "1998",
+    "duration": "Folyamatban",
+    "sport_text": "Lakóövezeti többsportágas foglalkozások, főként labdarúgás és kosárlabda, hosszú távú oktatási és foglalkoztatási utakhoz kapcsolva",
+    "topics": "Kiemelt városrészek; hosszú távú ifjúságfejlesztés; oktatás; foglalkoztathatóság; lányok vezetői szerepvállalása; vállalkozói készségek; mentorálás",
+    "target_groups": "Nagyjából 6–30 éves fiatalok franciaországi kiemelt (hátrányos helyzetű) városrészekből",
+    "summary": "A Sport dans la Ville ingyenes lakóövezeti sportközpontokat működtet megbízható belépési pontként, majd hosszú éveken át kíséri a fiatalokat oktatási, mentorálási, lányoknak szóló vezetői, vállalkozói és foglalkoztatási programokkal. A modell tudatosan kapcsolja össze a helyi sportolást egy nagy munkáltatói és mentorhálózattal.",
+    "actors": [
+      "A Sport dans la Ville a hosszú távú programmodell és a helyi sportközpontok gazdája és működtetője.",
+      "Az önkormányzatok és hatóságok helyi támogatást, hozzáférést és lakóövezeti infrastruktúrát biztosítanak.",
+      "Vállalatok és szakmai hálózatok mentorálást, munkahelyi betekintést, gyakornoki helyeket, állásokat és vállalkozásindítási támogatást nyújtanak.",
+      "A pedagógusok és edzők a heti sporton keresztül kapcsolatot építenek, és kiválasztják a további programokra alkalmas fiatalokat.",
+      "Iskolák, családok, önkéntesek és helyi egyesületek erősítik az oktatási és szociális támogatást."
+    ],
+    "roles": [
+      "Edzők és pedagógusok: heti sport, példamutatás, kapcsolatépítés és továbbirányítás más programokba.",
+      "Foglalkoztatási csapatok: pályaorientáció, mentorálás, képzés és munkához jutás.",
+      "Vállalati partnerek: mentorok, látogatások, gyakornoki helyek, toborzás és finanszírozás.",
+      "Állami partnerek: területek és létesítmények, valamint helyi koordináció.",
+      "Programcsapatok: lányoknak szóló vezetői, vállalkozói és nemzetközi mobilitási utak."
+    ],
+    "barriers": [
+      "Földrajzi és anyagi akadályok a minőségi iskolán kívüli sporthoz való hozzáférésben.",
+      "Korlátozott szakmai kapcsolatok és kevés rálátás a pályákra a kiemelt városrészekben élő fiatalok körében.",
+      "Alacsony önbizalom és egyenlőtlen hozzáférés a mentoráláshoz, a tanuláshoz és a munkához.",
+      "Nemek közötti különbségek a sportolásban és a vezetői szerepekben."
+    ],
+    "outcomes": [
+      "A Sport dans la Ville 80 működő sportpályáról és több mint 15 000, programjaiban támogatott fiatalról számol be.",
+      "A jelenlegi programadatok szerint a Job dans la Ville programba beiratkozott fiatalok 91%-a képzésbe vagy munkába lép tovább.",
+      "A Job dans la Ville 2022-es független hatásvizsgálata 543 résztvevőből és 245 korábbi résztvevőből álló reprezentatív mintán alapult; a szervezet szerint az aktivitási arányok jóval meghaladják a kiemelt városrészekben élő fiatalokra vonatkozó viszonyítási értéket.",
+      "2007 óta 715 vállalkozás jött létre a vállalkozói programon keresztül."
+    ],
+    "recommendations": [
+      "Állandó helyi sportjelenlétet kell kialakítani, és ugyanazokat a megbízható felnőtteket hosszú távon is be kell vonni.",
+      "Kifejezett utat kell tervezni a sporttól az oktatáson, mentoráláson és foglalkoztatáson át a vállalkozásig, ahelyett hogy ezeket külön projektként kezelnék.",
+      "Nagy munkáltatói hálózatot kell építeni, amely lehetőségeket kínál, nem csak pénzt.",
+      "Városrészi szintű adatokat kell használni, hogy a szolgáltatások oda kerüljenek, ahol a legnagyobbak a hozzáférési hiányosságok.",
+      "A résztvevők hosszú távú útjait mérni kell, és az eredményeket releváns helyi viszonyítási értékekkel kell összevetni."
+    ]
+  },
+  "sport-vernetzt": {
+    "place": "Berlin",
+    "start": "2021-ben országos hálózatként; egy helyi előzménymodellt korábban Berlinben dolgoztak ki",
+    "duration": "Folyamatban",
+    "sport_text": "Többsportágas és mozgásprogramok, gyakran kosárlabdára építve, de sokoldalú testmozgásra tervezve",
+    "topics": "Hátrányos helyzetű városrészek; gyermekek; oktatás; helyi sportökoszisztémák; klubok és iskolák együttműködése; alacsony küszöbű testmozgás",
+    "target_groups": "Társadalmi nehézségekkel küzdő városrészekben élő gyermekek; iskolák és óvodák, bölcsődék; helyi sportklubok és közösségi szereplők",
+    "summary": "A SPORT VERNETZT helyi, városrészi hálózatokat épít, amelyekben a sportklubok iskolákkal, óvodákkal, önkormányzatokkal és közösségi szervezetekkel dolgoznak együtt, hogy a gyerekek gyakran és alacsony küszöbbel mozoghassanak ott, ahol élnek és tanulnak. Az ALBA BERLIN közös modellel, képzéssel, nyomon követéssel és társas tanulással támogatja a partnerhelyszíneket.",
+    "actors": [
+      "Az ALBA BERLIN / SPORT VERNETZT biztosítja az országos keretet, a tudásátadást és a hálózat támogatását.",
+      "A helyi sportklubok horgonyszervezetként működnek, és alkalmazzák vagy koordinálják a sportszakembereket.",
+      "Az iskolák és óvodák rendszeres mozgáslehetőségeket építenek be, és összekötik a gyerekeket a klubokkal.",
+      "Az önkormányzatok és helyi hatóságok koordinálják a városrészi tervezést és az állami támogatást.",
+      "Alapítványok, egyetemek és helyi szereplők támogatják a finanszírozást, az értékelést és a szakmai hozzájárulásokat."
+    ],
+    "roles": [
+      "Országos hálózat: módszertan, képzés, kommunikáció, nyomon követés és társas tanulás.",
+      "Helyi horgonyklub: személyzet, a foglalkozások megtartása, a helyi partnerségek kezelése és átvezetés a klubsportba.",
+      "Iskolák és óvodák: rendszeres hozzáférés a gyerekekhez, helyiségek és beillesztés az órarendbe.",
+      "Önkormányzat: koordináció, fenntarthatóság és kapcsolat a helyi szociálpolitikával.",
+      "Értékelő és kutatási partnerek: az elérés, a kínálat minősége és a rendszerfejlődés nyomon követése."
+    ],
+    "barriers": [
+      "Költségek és nagy távolság a szervezett sporttól.",
+      "A klubok csekély jelenléte a hátrányos helyzetű városrészekben.",
+      "Széttagolt együttműködés az oktatás, az ifjúsági szolgáltatások és a sport között.",
+      "A rendszeres mozgáslehetőségek hiánya az iskolai vagy óvodai nap során.",
+      "Gyenge átmenet a bevezető foglalkozásoktól a tartós klubtagságig."
+    ],
+    "outcomes": [
+      "2021 óta országosan mintegy 2400 rendszeres mozgáslehetőség nagyjából 60 000 gyermek számára, ebből 840 a 2024/25-ös tanévben.",
+      "A Syspons nyomon követése rögzíti a foglalkozások számát és típusát, az elért gyerekeket és a mozgásórákat, és a mennyiségi adatokat esettanulmányokkal és fókuszcsoportokkal ötvözi.",
+      "Az országos hálózat ma már több tucat partnerhelyszínt és -szervezetet foglal magában, és formális helyi partnerségekkel tovább bővül.",
+      "A helyi modellek az egyedi tevékenységektől a klubok, az oktatás és az önkormányzatok intézményi együttműködése felé mozdultak el."
+    ],
+    "recommendations": [
+      "Ki kell jelölni egy rátermett helyi sportszervezetet az ökoszisztéma horgonyaként.",
+      "A tevékenységek megtervezése előtt fel kell térképezni a városrész iskoláit, óvodáit, közszolgáltatásait és klubjait.",
+      "Előnyben kell részesíteni a gyakori, rendszeres foglalkozásokat azokban az intézményekben, ahová a gyerekek amúgy is járnak.",
+      "Formális koordinációs és finanszírozási megállapodásokat kell kötni az önkormányzattal.",
+      "Érdemes használni a SPORT VERNETZT tudásmoduljait, a partnerhálózat tapasztalatcseréit és nyomon követési keretrendszerét."
+    ]
+  },
+  "scoring-girls": {
+    "place": "Berlin (Irakban is)",
+    "start": "2016",
+    "duration": "Folyamatban",
+    "sport_text": "Labdarúgás",
+    "topics": "Lányok megerősítése; migráció; kényszerű elvándorlás; traumatudatos sport; pszichoszociális támogatás; oktatás; pályaorientáció",
+    "target_groups": "Nagyjából 8–18 éves (a program egyes szakaszaiban 22 éves korig) lányok, migrációs háttérrel és anélkül, köztük németországi marginalizált közösségekből származó lányok",
+    "summary": "A SCORING GIRLS* az ingyenes heti focit pedagógiai és pszichoszociális támogatással ötvözi. A biztonságos térként működő csapatokat tanulástámogatás, workshopok, szünidei programok, példaképek és szükség esetén szakmai tanácsadáshoz való továbbirányítás egészíti ki. Az iraki program kifejezetten traumatudatos és a sokszínűségre érzékeny.",
+    "actors": [
+      "A HÁWAR.help vezeti a program tervezését, a pszichoszociális és pedagógiai támogatást és a védelmet.",
+      "Sportklubok és infrastruktúra-partnerek biztosítják a pályákat és a sportszakmai tudást.",
+      "Iskolák, ifjúsági központok és menekültek közösségi szálláshelyei segítik a célzott elérést.",
+      "A családok és a helyi közösségek támogatják a részvételt és a folytonosságot.",
+      "Támogatók, vállalati és alapítványi partnerek segítik a megvalósítást, a táborokat, a tanulási tevékenységeket és a példaképekkel való találkozást."
+    ],
+    "roles": [
+      "Futballedzők és pedagógusok: heti edzés és a személyes fejlődés strukturált támogatása.",
+      "Pszichoszociális szakemberek: biztonságos terek gyakorlata, egyéni támogatás és továbbirányítás.",
+      "Iskolák, ifjúsági és menekültügyi szervezetek: elérés, résztvevők toborzása és környezeti támogatás.",
+      "Példaképek és partnerek: workshopok, betekintés a szakmákba és nyilvános láthatóság.",
+      "HÁWAR.help: programirányítás, nyomon követés és országok közötti adaptáció."
+    ],
+    "barriers": [
+      "Nemi normák és korlátozott hozzáférés a biztonságos sportkörnyezethez.",
+      "Migráció vagy kényszerű elvándorlás, trauma és társadalmi elszigeteltség.",
+      "Költségek és a rendszeres iskolán kívüli sporthoz való alacsony küszöbű hozzáférés hiánya.",
+      "Az iskolai, tartózkodási, pályaválasztási és mentális egészségi nehézségek, amelyek akadályozzák a tartós részvételt.",
+      "Látható női példaképek és vezetői utak hiánya."
+    ],
+    "outcomes": [
+      "A HÁWAR.help 2024-es éves jelentése 230 lányt és családjukat dokumentálja, akiket Németországban labdarúgással, oktatási kínálattal és programokkal értek el.",
+      "A program több németországi helyszínen és Irak Kurdisztáni Régiójában is működik, ami mutatja, hogy nagyon eltérő környezetekhez is képes alkalmazkodni.",
+      "A résztvevők kompetenciafejlődését önértékelő eszközökkel követik nyomon, és az eredményeket a foglalkozások alakítására használják.",
+      "A modell kiegészítő oktatási és pályaorientációs utakkal bővült."
+    ],
+    "recommendations": [
+      "Az ingyenes, rendszeres, lányok számára biztonságos edzést kell stabil belépési pontként használni.",
+      "A sportszakembereket pedagógiai és pszichoszociális szakértelemmel kell párosítani; nem várható el, hogy az edzők egyedül kezeljék a traumákat vagy összetett társadalmi problémákat.",
+      "Iskolákon, ifjúsági központokon, menekültszállásokon és családi hálózatokon keresztül kell toborozni.",
+      "A heti csapat köré példaképekkel, oktatással és pályaorientációval kapcsolatos tevékenységeket kell építeni.",
+      "A résztvevők önértékelését kell felhasználni az egyéni támogatás és a program alakításához."
+    ]
+  },
+  "rheinflanke": {
+    "place": "Köln",
+    "start": "2006 (szervezet; a gGmbH 2007-ben jött létre)",
+    "duration": "Folyamatban",
+    "sport_text": "Labdarúgás és többsportágas tevékenységek szociális munkára és oktatásra épülő programokban",
+    "topics": "Ifjúsági szociális munka; oktatás; foglalkoztathatóság; migráció; terepmunka; esélyegyenlőség; közösségi sport",
+    "target_groups": "Társadalmi hátránnyal, oktatási kirekesztéssel, migrációból fakadó akadályokkal vagy a képzésbe és munkába való nehéz átmenettel küzdő gyermekek és fiatalok",
+    "summary": "A RheinFlanke a professzionális ifjúsági szociális munkát ötvözi a sporttal. Az alacsony küszöbű sport kapcsolatot és bizalmat teremt; ezután képzett szakemberek támogatják a fiatalokat a szociális készségek, az iskola, a pályaorientáció és az oktatásba vagy munkába való átmenet terén. A munka városrészekhez kötődik, és iskolákkal, önkormányzatokkal, klubokkal és ifjúsági szolgáltatásokkal kapcsolódik össze.",
+    "actors": [
+      "A RheinFlanke képzett szociális munkásokat, sportpedagógusokat és programmenedzsmentet biztosít.",
+      "Az iskolák és egész napos oktatási formák beépítik a szakembereket és a strukturált támogatást.",
+      "Az önkormányzatok és ifjúsági szolgálatok koordinálják a városrészi munkát és a továbbirányítást.",
+      "A sportklubok és közösségi terek elérhető sportkörnyezetet biztosítanak.",
+      "A munkáltatók és képzési partnerek támogatják a pályaorientációt és az átmenetet."
+    ],
+    "roles": [
+      "A RheinFlanke munkatársai: terepmunka, sportfoglalkozások, egyéni szociális esetkezelés, mentorálás és az átmenet tervezése.",
+      "Iskolák: azonosítják a fiatalokat, megosztják az oktatási hátteret, és a támogatást beépítik az iskolai napba.",
+      "Klubok: sportolási lehetőségek, helyi hálózatok és közösségi identitás.",
+      "Önkormányzati és szociális szolgálatok: továbbirányítás, védelem és összehangolt helyi támogatás.",
+      "Munkáltatók: betekintés a munka világába, szakmai utak és lehetőségek."
+    ],
+    "barriers": [
+      "Alacsony bizalom a hivatalos ifjúsági és szociális szolgáltatások iránt.",
+      "Iskolától való eltávolodás és korlátozott szociális és érzelmi készségek.",
+      "A munkába való átmenethez szükséges kapcsolatok és információk hiánya.",
+      "Társadalmi-gazdasági és migrációs akadályok a szervezett tevékenységekhez való hozzáférésben.",
+      "Széttagolt támogatás az iskola, a gyermekvédelem és a foglalkoztatási szolgálatok között."
+    ],
+    "outcomes": [
+      "A RheinFlanke beszámolója szerint 2024-ben programjaival 10 407 fiatalt ért el.",
+      "Éves jelentései több városban működő, megszilárdult szakmai csapatot és iskolákkal és helyi rendszerekkel folytatott hosszú távú együttműködést dokumentálnak.",
+      "A modell kölni kezdeményezésből szélesebb körű, több környezetben alkalmazott regionális és országos módszertanná fejlődött.",
+      "A nyilvános bizonyítékok az elérés, az intézményi beágyazottság és az átmenet támogatása terén a legerősebbek, ezeket programspecifikus értékelések egészítik ki."
+    ],
+    "recommendations": [
+      "Képzett ifjúsági és szociális szakembereket kell alkalmazni ahelyett, hogy csak önkéntes edzőkre támaszkodnánk.",
+      "A sportot tudatosan kell használni a fiatalok elérésére és a kapcsolatépítésre, majd a résztvevőket egyéni támogatáshoz kell kapcsolni.",
+      "A szakembereket iskolákba és közösségekbe kell beágyazni a folytonosság és a gyors továbbirányítás érdekében.",
+      "Formális átmeneti kapcsolatokat kell kiépíteni képzőhelyekkel és munkáltatókkal.",
+      "Mind a részvételt, mind az oktatási és foglalkoztatási utakat nyomon kell követni."
+    ]
+  },
+  "second-chance-sports-association": {
+    "place": "Budapest",
+    "start": "2005",
+    "duration": "Folyamatban",
+    "sport_text": "Labdarúgás / football3 / fair play közösségi tornák",
+    "topics": "Hajléktalanság; mélyszegénység; menekültek; fiatalkorúak igazságszolgáltatása; football3; szociális szolgáltatások; foglalkoztathatóság; tolerancia",
+    "target_groups": "Mélyszegénységben vagy hajléktalanságban élők, fiatal menekültek, gyermekotthonokban vagy javítóintézetekben élő gyermekek és fiatalok, valamint más marginalizált csoportok",
+    "summary": "A Second Chance a rendszeres focit szociális munkával, oktatással és munkavállalási támogatással ötvözi. A Fair Play Football Roadshow modell önkormányzatokat, rendőrséget, klubokat és hátrányos helyzetű közösségeket hoz össze, és közösen elfogadott futballszabályokkal és párbeszéddel épít együttműködést a társadalmi törésvonalakon át.",
+    "actors": [
+      "A Second Chance/Oltalom sport- és szociális munkatársai biztosítják a focit és a szociális támogatást.",
+      "Az Oltalom Karitatív Egyesület és a kapcsolódó szociális és oktatási szolgáltatások szélesebb körű segítséget nyújtanak.",
+      "Gyermekotthonok, javítóintézetek és menekültügyi szolgálatok biztosítják a hozzáférést a résztvevőkhöz és koordinálják az esetkezelést.",
+      "Önkormányzatok, rendőrség és helyi klubok közösen szervezik a Fair Play Football Roadshow-kat.",
+      "Nemzetközi football for good hálózatok és alapítványok biztosítanak finanszírozást, módszertani kapcsolatokat és tapasztalatcserét."
+    ],
+    "roles": [
+      "Sport- és szociális munkások: rendszeres edzés, terepmunka, egyéni támogatás és utánkövetés.",
+      "Szociális és oktatási szolgáltatások: nyelvtanulás, álláskeresés, szociális ellátás és esetkezelés.",
+      "Intézmények: továbbirányítás, védelem, helyszínek és folytonosság.",
+      "Önkormányzati, rendőrségi és közösségi szereplők: helyi párbeszéd és a tornák közös szervezése.",
+      "Klubok és hálózatok: létesítmények, önkéntesek, futballszakmai tudás és láthatóság."
+    ],
+    "barriers": [
+      "Hajléktalanság, szegénység és stabil közösségi hálózatok hiánya.",
+      "Az intézményi elhelyezéshez és az igazságszolgáltatáshoz kapcsolódó akadályok.",
+      "Nyelvi nehézségek és a menekültek beilleszkedésének kihívásai.",
+      "A foglalkoztatáshoz, oktatáshoz és támogató felnőtt kapcsolatokhoz való hozzáférés hiánya.",
+      "Feszültség és bizalmatlanság a marginalizált csoportok és a helyi intézmények között."
+    ],
+    "outcomes": [
+      "Az egyesület 2005 óta folyamatosan végez sporton keresztüli befogadó munkát több sérülékeny csoporttal.",
+      "A nyilvános projektdokumentáció a legutóbbi projektciklusokban több száz strukturált futball- és szociális tevékenységet, Fair Play tornát és nyári tábort rögzít.",
+      "A nyomon követés kiterjed a jelenlétre, a résztvevői visszajelzésekre, valamint a társadalmi fejlődés, az oktatás és a foglalkoztatás követésére.",
+      "Korábbi nyomonkövetési rendszerek rögzítették a résztvevők szükségleteit, jelenlétét és oktatási és szociális mutatóit, megalapozva a hosszú távú támogatást."
+    ],
+    "recommendations": [
+      "A sporttevékenységet professzionális szociális munkával és gyakorlati oktatási és foglalkoztatási szolgáltatásokkal kell párosítani.",
+      "A football3 vagy fair play szabályokat és a meccs előtti és utáni beszélgetést kell használni, hogy a társas tanulás kifejezetté váljon.",
+      "A rendőrséget, az önkormányzatokat és a sérülékeny közösségeket be kell vonni a közös tervezésbe, nem csak vendégként meghívni őket.",
+      "Azokban az intézményekben kell dolgozni, ahol a résztvevők már élnek vagy tanulnak, és onnan kell hidakat építeni kifelé.",
+      "Egyéni nyomon követést kell alkalmazni, hogy a szociális támogatás a tornákon túl is folytatódjon."
+    ]
+  },
+  "kacsako-inclusive-youth-programmes": {
+    "place": "Magyarország (hozzávetőleges helyszín)",
+    "start": "2019 (informális csoport 2018-ban alakult; az egyesület 2021-ben jött létre hivatalosan)",
+    "duration": "Folyamatban",
+    "sport_text": "Vegyes sport- és mozgásos, szabadtéri és kalandtevékenységek, valamint kooperatív játékok",
+    "topics": "Roma befogadás; csoportok közötti kapcsolat; előítélet-csökkentő nevelés; ifjúsági részvétel; mentorálás; élménypedagógia",
+    "target_groups": "Társadalmilag hátrányos helyzetű vagy roma családokból, állami gondoskodásból, migráns háttérből és kiváltságosabb többségi családokból származó gyermekek és fiatalok",
+    "summary": "A KacsaKő tudatosan hozza össze a nagyon eltérő társadalmi hátterű fiatalokat tartós közös élményekben. A táborok, havi programok, mentorálás és ifjúsági cserék kooperatív sporttal és élménypedagógiával csökkentik az előítéleteket, építenek barátságokat, és vezetői utakat nyitnak a résztvevők előtt.",
+    "actors": [
+      "A KacsaKő tervezi és koordinálja a táborokat, a havi tevékenységeket, a mentorálást és az ifjúságfejlesztést.",
+      "Partneriskolák, gyermekvédelmi és szociális szervezetek segítenek a hátrányos helyzetű fiatalok bevonásában.",
+      "Önkéntesek és képzett ifjúsági szakemberek vegyes csoportokat alakítanak és vezetik az élménypedagógiai tanulást.",
+      "A családok és közösségi partnerek támogatják a folytonosságot és a helyi részvételt.",
+      "Nemzetközi partnerek ifjúsági cserékkel és tanulási tevékenységekkel bővítik a megközelítést."
+    ],
+    "roles": [
+      "Fő szervezet: a résztvevői összetétel, programtervezés, védelem és értékelés.",
+      "Önkéntesek és ifjúsági szakemberek: kiscsoportos vezetés, sport és játékok, mentorálás és reflektív tanulás.",
+      "Továbbirányító partnerek: megtalálják azokat a gyerekeket, akiknek egyébként kevés esélyük lenne ilyen programokra.",
+      "Fiatalok: fokozatosan felelősséget vállalnak, és döntéshozói és vezetői szerepekbe lépnek."
+    ],
+    "barriers": [
+      "Társadalmi szegregáció a roma vagy hátrányos helyzetű és a többségi fiatalok között.",
+      "Előítéletek és értelmes kapcsolatok hiánya a társadalmi csoportok között.",
+      "Költségek és hozzáférési akadályok a táborokhoz és gazdagító tevékenységekhez.",
+      "Egyes résztvevőknél a hosszú távú támogató kapcsolatok és példaképek hiánya."
+    ],
+    "outcomes": [
+      "Az éves táborokban előtte-utána szociometriai kérdőíveket használnak; a SURE-adatok a hátrányos helyzetű gyerekekkel szembeni ellenszenv csökkenését és a csoportok közötti pozitív kapcsolatok gyarapodását mutatják.",
+      "A szervezet fenntartja az éves táborokat, valamint havi programokat, minitáborokat, mentorálást és nemzetközi ifjúsági találkozókat.",
+      "Egy átfogóbb pszichoszociális kutatási folyamattal vizsgálták a fejlődést és az attitűdök változását.",
+      "A résztvevők előtt nyitva áll az út a mélyebb szerepvállalás és a döntéshozói szerepek felé."
+    ],
+    "recommendations": [
+      "A résztvevői csoportot tudatosan kell összeállítani: a befogadás tartós vegyes csoportos kapcsolatból fakad, nem abból, hogy sérülékeny résztvevőket egyszerűen meghívunk egy meglévő táborba.",
+      "Kooperatív feladatokat és kis vegyes szobákat vagy csapatokat kell használni, hogy a kapcsolatok természetesen alakuljanak.",
+      "A foglalkozásvezetőket előítélet-csökkentésre, csoportdinamikára, reflexióra és gyermekvédelemre kell képezni.",
+      "A társas kapcsolatokat és attitűdöket a program elején és végén mérni kell.",
+      "Érdemes használni a KacsaKő pedagógiai kézikönyvét és gyermekvédelmi útmutatóját."
+    ]
+  },
+  "sportello-cura-italia": {
+    "place": "Róma",
+    "start": "2020",
+    "duration": "A COVID-19 járvány miatti vészhelyzet időszaka (2020–2021)",
+    "sport_text": "Szakmai tanácsadó és támogató szolgáltatás sportszervezeteknek",
+    "topics": "Válasz a COVID-19 járványra, szervezeti ellenálló képesség, hozzáférés a finanszírozáshoz, szabályozási megfelelés, a sportágazat támogatása",
+    "target_groups": "Sportegyesületek, vezetők, edzők, sportlétesítmények, sportolók, önkéntesek és munkatársak a szabadidősportban",
+    "summary": "A Sportello Cura Italia szakmai tanácsadó szolgáltatásokat hozott létre, hogy segítsen a sport szereplőinek eligazodni a vészhelyzeti szabályokban, hozzájutni a finanszírozási lehetőségekhez és megtervezni jövőbeli tevékenységeiket a COVID-19 világjárvány idején. A kezdeményezés célja az olasz sportágazat ellenálló képességének növelése volt.",
+    "actors": [
+      "Az OPES Italia koordinálta a megvalósítást.",
+      "Szabadidősport-klubok és -szervezetek vettek részt.",
+      "Az olasz kormány biztosította a szabályozási és finanszírozási keretet.",
+      "Belső és külső önkéntesek és vezetők támogatták a megvalósítást."
+    ],
+    "roles": [
+      "Az OPES tanácsadást és támogatást nyújtott.",
+      "Kormányzati szervek kezelték a rendkívüli finanszírozási intézkedéseket.",
+      "A sportszervezetek útmutatást kaptak és átalakították működésüket.",
+      "A munkatársak és önkéntesek a program teljes ideje alatt egyéni segítséget nyújtottak."
+    ],
+    "barriers": [
+      "A COVID-19 miatti rendkívüli támogatásokhoz való nehéz hozzáférés.",
+      "Bizonytalanság az új szabályokkal és megfelelési követelményekkel kapcsolatban.",
+      "Nehézségek a jövőbeli sporttevékenységek tervezésében a járvány idején."
+    ],
+    "outcomes": [
+      "A program mintegy 1500 választ gyűjtött, és jelentős bizonyítékot szolgáltatott a COVID-19 sportszervezetekre gyakorolt pénzügyi és szervezeti hatásáról. A nyomonkövetési eredményeket nyilvánosságra hozták, és azok későbbi kutatásokat is megalapoztak."
+    ],
+    "recommendations": [
+      "Válság idején könnyen elérhető tanácsadó szolgáltatásokat kell létrehozni.",
+      "A finanszírozási útmutatást, a szabályozási tájékoztatást és a tervezési támogatást össze kell kapcsolni.",
+      "Erős kommunikációs kampányokat kell fenntartani weboldalakon és közösségi médián keresztül."
+    ]
+  },
+  "local-buddies": {
+    "place": "Luxembourg",
+    "start": "2019",
+    "duration": "Folyamatban – a toborzás továbbra is zajlik",
+    "sport_text": "Főként futás, gyaloglás, fitnesz és más, a párok által választott tevékenységek",
+    "topics": "Menekültek integrációja; társ- és buddy-támogatás; interkulturális kapcsolat; önkéntesség; társas kötődés",
+    "target_groups": "Felnőtt menekültek és az interkulturális csere és közös tevékenységek iránt érdeklődő helyi lakosok",
+    "summary": "A Local Buddies közös érdeklődés és háttér alapján párosítja a menekülteket helyi lakosokkal. A legtöbb pár sport vagy testmozgás köré épül, de a lényeg egy tartós, kétszemélyes kapcsolat, amely segít az újonnan érkezőnek bekapcsolódni a helyi életbe és az informális hálózatokba.",
+    "actors": [
+      "A Sportunity toborozza, interjúztatja és párosítja a helyi önkénteseket és a menekülteket, és folyamatos koordinációt biztosít.",
+      "A menekültek közvetlenül részt vesznek, és megfogalmazzák érdeklődésüket és szükségleteiket.",
+      "Helyi lakosok önkéntes buddyként társas kapcsolatot és eligazodást nyújtanak.",
+      "A befogadó állomások munkatársai, az önkormányzatok és a helyi partnerek résztvevőket találnak és népszerűsítik a programot.",
+      "A Sportunity további sportprogramjai kiegészítő csoportos tevékenységeket és társas hálózatokat kínálnak."
+    ],
+    "roles": [
+      "Sportunity: kiválasztás és párosítás, kommunikáció, problémakezelés és kapcsolódás más tevékenységekhez.",
+      "Helyi buddy: rendszeres kapcsolat, közös sport vagy tevékenység és gyakorlati eligazítás a helyi közösségi életben.",
+      "Menekült buddy: közösen határozza meg a tevékenységeket és a kapcsolat céljait.",
+      "Befogadó állomások és önkormányzatok: kapcsolatfelvétel, továbbirányítás és bizalmon alapuló bemutatás."
+    ],
+    "barriers": [
+      "Társadalmi elszigeteltség az új országba érkezés után.",
+      "Az informális kapcsolatok hiánya a helyi lakosokkal.",
+      "A helyi sport-, kulturális és közösségi lehetőségek ismeretének hiánya.",
+      "Nyelvi akadályok és alacsony önbizalom az új társas környezetekben."
+    ],
+    "outcomes": [
+      "A program évekkel az indulás után is működik, és a Sportunity továbbra is toboroz helyi buddykat.",
+      "A program bizonyítékai szerint a buddy-kapcsolatok rendszeres testmozgás és a tágabb helyi közösségi élethez való hozzáférés köré épülnek.",
+      "A Sportunity jelenlegi tevékenysége jelentős éves menekült-részvételről és ingyenes edzésekről számol be, ami tartós közeget biztosít a pároknak.",
+      "Kifejezetten a Local Buddiesra vonatkozó megbízható mennyiségi eredménymérés alig érhető el nyilvánosan; a legerősebb bizonyítékok a folytonosságra, a részvételre és a minőségi integrációs előnyökre vonatkoznak."
+    ],
+    "recommendations": [
+      "A párosítás előtt mindkét felet ki kell választani és meg kell interjúztatni; nem szabad nyílt, közösségi médián alapuló párosításra hagyatkozni.",
+      "Valódi közös érdeklődés alapján kell párosítani, nem csak nyelv vagy nemzetiség szerint.",
+      "Olyan koordinátort kell biztosítani, aki rendszeresen érdeklődik, és szükség esetén új párt alakít vagy beavatkozik.",
+      "A párokat meglévő közösségi sportprogramokhoz kell kapcsolni, hogy a kapcsolat szélesebb hálózatokat nyisson meg.",
+      "A részvételt ingyenesen kell tartani, és a befogadó állomásokat és önkormányzatokat megbízható továbbirányító partnerként kell használni."
+    ]
+  },
+  "stichting-life-goals": {
+    "place": "Utrecht",
+    "start": "2010 (az Üdvhadsereggel végzett korábbi utcai futballmunka nyomán)",
+    "duration": "Folyamatban",
+    "sport_text": "Többsportágas program, a résztvevők érdeklődéséhez és a helyi létesítményekhez igazítva",
+    "topics": "Szociális ellátás; hajléktalanság; mentális egészség; felépülés; alacsony társadalmi-gazdasági státusz; közösségi részvétel; utak a sportklubokba",
+    "target_groups": "Társadalmilag sérülékeny helyzetben lévő emberek, akik akadályokba ütköznek a rendszeres sportolásban, köztük hajléktalanságban élők, mentális egészségi vagy szociális ellátási szükségletekkel küzdők és alacsony társadalmi-gazdasági státuszúak",
+    "summary": "A Life Goals képzett Social Sport Coachok köré épít helyi szociális sport ökoszisztémákat. Önkormányzatok, szociális és egészségügyi ellátók és sportszervezetek működnek együtt személyre szabott, alacsony küszöbű sportkínálat érdekében, a Life Goals Monitor és a coaching módszertan pedig a személyes fejlődésre, a társas hálózatokra és a szélesebb részvétel felé való előrelépésre összpontosít.",
+    "actors": [
+      "A Life Goals kidolgozza a módszertant, képzi a Social Sport Coachokat, támogatja a helyi kezdeményezéseket és országos rendezvényeket szervez.",
+      "Az önkormányzatok támogatják a helyi koordinációt és finanszírozást.",
+      "A szociális és egészségügyi szervezetek résztvevőket irányítanak a programba és szociális szakértelmet biztosítanak.",
+      "Sportklubok és szolgáltatók elérhető sportkörnyezetet és előrelépési utakat kínálnak.",
+      "A képzett Social Sport Coachok hidat képeznek a sport és a szociális támogatás világa között."
+    ],
+    "roles": [
+      "A Life Goals országos csapata: képzés, eszközök, programtámogatás, hálózat és nyomon követés.",
+      "Helyi koordinátor vagy önkormányzat: az ökoszisztéma koordinálása és fenntarthatósága.",
+      "Szociális vagy egészségügyi partner: toborzás, a résztvevők szükségletei és utánkövetés.",
+      "Sportszolgáltató: rendszeres tevékenység és lehetséges út a hagyományos tagság felé.",
+      "Social Sport Coach: bizalmi kapcsolat, személyre szabott coaching és a résztvevők fejlődése."
+    ],
+    "barriers": [
+      "Költségek és a hagyományos klubtagsági struktúrák.",
+      "Mentális egészségi vagy szociális ellátási szükségletek és alacsony önbizalom.",
+      "Megbízható hidak hiánya az ellátórendszer és a sport között.",
+      "Szűk társas hálózatok és kevés napi rutin és struktúra.",
+      "A szokásos sportkínálat rosszul illeszkedik a résztvevők összetett szükségleteihez."
+    ],
+    "outcomes": [
+      "A Life Goals jelenleg 35 helyi partnerről, 2025-ben 3550 egyedi résztvevőről és 142 aktív Social Sport Coachról számol be.",
+      "A résztvevők 90%-a szerint a Life Goals révén társas kapcsolatokra tett szert.",
+      "46% szerint kevesebb ellátást vesz igénybe, mióta a Life Goals keretében sportol, 14% pedig sportklub tagjává válik.",
+      "A megközelítést holland szociális szakmai tudásközpontok vizsgálták, és európai szociális sportegyüttműködéseken keresztül más országokban is átvették."
+    ],
+    "recommendations": [
+      "A sportot, az önkormányzatot és a szociális és egészségügyi ellátást átfogó helyi partnerséget kell létrehozni – egyetlen ágazat sem tudja egyedül megvalósítani a modellt.",
+      "Ki kell képezni egy elkötelezett Social Sport Coachot, aki a befogadáshoz és a sportfoglalkozások vezetéséhez is ért.",
+      "Alacsony küszöbű részvételt kell kínálni, mielőtt hagyományos klubtagságot várnánk el.",
+      "Egységes nyomonkövetési eszközzel kell gyűjteni az egyéni fejlődési adatokat.",
+      "Érdemes használni a Life Goals Academyt, a Social Sport Coach képzést és a partnerhálózat forrásait."
+    ]
+  },
+  "favela-street": {
+    "place": "Amszterdam",
+    "start": "2014",
+    "duration": "Folyamatban",
+    "sport_text": "Utcai futball; egyes helyszíneken kick-box és más sporttevékenységek",
+    "topics": "Ifjúsági vezetés; lányok megerősítése; migráció; közösségfejlesztés; személyes fejlődés; kortárs coaching",
+    "target_groups": "Ellátatlan városrészekben élő fiatalok, különösen lányok és migráns vagy menekült hátterű fiatalok",
+    "summary": "A Favela Street az utcai futballt egy vezetőfejlesztési út kapujaként használja. A résztvevők „Future Leading Players” lesznek, és ifjúsági edzői, majd Future Leading Trainer szerepekbe léphetnek tovább, ami továbbgyűrűző hatást vált ki saját közösségeikben. A programok a helyi ifjúsági kultúrában és a biztonságos terek gyakorlatában gyökereznek.",
+    "actors": [
+      "A Favela Street Foundation dolgozza ki a személyes fejlődési és vezetői módszertant.",
+      "Helyi edzők – gyakran a program egykori résztvevői – heti sport- és személyes fejlődési foglalkozásokat tartanak.",
+      "Közösségi szervezetek, önkormányzatok és helyi partnerek helyszínekkel, eléréssel és lehetőségekkel segítenek.",
+      "Ismert sportolók és szakemberek, valamint vállalati partnerek példaképeket, hálózatokat és gazdagító élményeket kínálnak.",
+      "A fiatal résztvevők egyre nagyobb vezetői felelősséget vállalnak."
+    ],
+    "roles": [
+      "Alapítvány: programtervezés, képzés, védelem, partnerségek és nyomon követés.",
+      "Ifjúsági edzők és Future Leading Trainerek: kortárs vezetés és helyi megvalósítás.",
+      "Közösségi partnerek: toborzás, helyszínek és helyi kontextus.",
+      "Szakmai hálózat: tapasztalatok a városrészen túl és mentorálási lehetőségek.",
+      "Résztvevők: személyes célok kitűzése és fokozatos vezetői szerepvállalás."
+    ],
+    "barriers": [
+      "Korlátozott hozzáférés pozitív példaképekhez és vezetési lehetőségekhez.",
+      "Nemhez és migrációhoz kötődő kirekesztés a hagyományos sportból és társas hálózatokból.",
+      "Alacsony önbizalom, társadalmi elszigeteltség és szűk lehetőségi hálózatok.",
+      "Költségek és biztonságos, kulturálisan megfelelő ifjúsági terek hiánya."
+    ],
+    "outcomes": [
+      "A Favela Street több mint egy évtizede működik, és a riói kötődésű utcai futballtól eljutott az amszterdami, curaçaói és más környezetekben futó programokig.",
+      "A SURE-pályázat szerint világszerte több mint 1000 fiatalt képeztek vezetői programokban, és folyamatosan nyomon követik az egykori résztvevőket és a hatást.",
+      "Az amszterdami sportpolitika egy elemzése a megközelítést mérhető, tudományosan megalapozott, kognitív viselkedésterápiás technikákat alkalmazó módszertanként írta le.",
+      "A szervezet éves és pénzügyi beszámolókat tesz közzé, és világos utat tart fenn a résztvevőtől az edzőig vagy vezetőig."
+    ],
+    "recommendations": [
+      "A programot helyi fiatal vezetők és kortársaik körében élvezett hitelességük köré kell építeni, nem pusztán külső edzőkre.",
+      "A sportot strukturált személyes célokkal, történetmeséléssel, reflexióval és vezetői gyakorlással kell ötvözni.",
+      "Fejlődési lépcsőt kell kialakítani a résztvevőtől az ifjúsági edzőn át a közösségi vezetőig.",
+      "Partnerhálózatok és példaképek révén a városrészen kívüli lehetőségeket kell teremteni.",
+      "A Future Leading Player / Future Leading Trainer logikát érdemes a modell átvételének gerinceként használni."
+    ]
+  },
+  "ohrid-summer-rehabilitation-and-recreation": {
+    "place": "Ohrid (velesi székhelyű egyesület)",
+    "start": "2012",
+    "duration": "2012–2025",
+    "sport_text": "Nyári rehabilitációs és szabadidős program",
+    "topics": "Fogyatékossággal élők befogadása, rehabilitáció, szabadidő, társas kapcsolatok, közösségi támogatás",
+    "target_groups": "Fogyatékossággal élő emberek és kísérőik",
+    "summary": "A program 2012 óta lehetővé teszi, hogy az egyesület tagjai és kísérőik nyári rehabilitációs és üdülési turnusokon vegyenek részt az ohridi cserkészközpontban. A kezdeményezés a fogyatékossággal élők kommunikációját, társas kapcsolatait, kikapcsolódását és jóllétét segíti.",
+    "actors": [
+      "A velesi egyesület koordinálja a programot.",
+      "Veles önkormányzata évente pénzügyi támogatást nyújt.",
+      "Magánadományozók és helyi támogatók további forrásokkal járulnak hozzá.",
+      "A résztvevők és kísérőik részt vesznek a program tevékenységeiben."
+    ],
+    "roles": [
+      "Az egyesület irányítja a megvalósítást.",
+      "Az önkormányzat társfinanszírozza a tevékenységeket.",
+      "Az adományozók erősítik a program fenntarthatóságát.",
+      "A résztvevők alakítják a szabadidős és rehabilitációs tevékenységeket, és élvezik azok előnyeit."
+    ],
+    "barriers": [
+      "Korlátozott lehetőségek a kikapcsolódásra és a társas érintkezésre.",
+      "A fogyatékossággal élők részvételét gátló akadályok.",
+      "Elérhető rehabilitációs és szabadidős lehetőségek hiánya."
+    ],
+    "outcomes": [
+      "A program szabadidős és rehabilitációs eredményeket ért el a fogyatékossággal élők körében, és sok éven át sikeresen segítette a befogadást és a társas kapcsolatokat."
+    ],
+    "recommendations": [
+      "Hosszú távú együttműködést kell kialakítani a helyi hatóságokkal.",
+      "A finanszírozási forrásokat önkormányzati és magántámogatással kell bővíteni.",
+      "Rendszeresen ismétlődő programokat kell kialakítani, amelyek bizalmat és folytonosságot teremtenek a sérülékeny csoportok körében."
+    ]
+  },
+  "angra-prison": {
+    "place": "Angra do Heroísmo, Azori-szigetek",
+    "start": "2023",
+    "duration": "Első dokumentált ciklus 2023-ban",
+    "sport_text": "Futsal; walking football",
+    "topics": "Befogadás a büntetés-végrehajtásban; egészség; reintegráció; készségek és tanúsítás; az igazságszolgáltatás és a sport együttműködése",
+    "target_groups": "Fogvatartottak Terceira és Faial szigetén, Azori-szigetek",
+    "summary": "A büntetés-végrehajtási szolgálat és az Angrai Labdarúgó-szövetség strukturált futsalcsapatokat és -tornákat hozott létre a börtönrendszeren belül, és kiegészítette ezeket a játékszabályokról és a játékvezetésről szóló képzéssel. A megközelítés révén a részvétel puszta szabadidős tevékenységből a készségek és a felelősség megszerzésének útjává válik.",
+    "actors": [
+      "Az Angra do Heroísmó-i és a hortai börtön szervezi a résztvevők hozzáférését, a biztonságot és az intézményi megvalósítást.",
+      "Az AFAH futsalszakértelmet, szabályismereti képzést, valamint játékvezetői felkészítést és felügyeletet biztosít.",
+      "A börtön személyzete támogatja a tornákat és a folytonosságot.",
+      "A fogvatartottak játékosként, majd képzés után játékvezetőként és hivatalos személyként vesznek részt."
+    ],
+    "roles": [
+      "Börtönvezetés: létesítmények, védelem és biztonság, csapatok kialakítása és ütemezés.",
+      "Labdarúgó-szövetség: technikai szabályok, edzés, játékvezető-képzés és sportszakmai minőség.",
+      "Résztvevők: játékosok, csapattagok és képzett játékvezetők egyre nagyobb felelősséggel.",
+      "Hivatalos személyek: felügyelik a mérkőzéseket és támogatják a tanúsítást."
+    ],
+    "barriers": [
+      "Rendkívül korlátozott hozzáférés a szervezett sporthoz a fogva tartás körülményei között.",
+      "Fizikai inaktivitás és kevés lehetőség az egészséges napi rutinra.",
+      "Kevés lehetőség elismert készségek megszerzésére vagy felelősségteljes szerepekre.",
+      "Gyenge kapcsolat a büntetés-végrehajtás és a szervezett sport intézményei között."
+    ],
+    "outcomes": [
+      "A DGRSP nyilvános beszámolói öt férfi futsalcsapatot dokumentálnak mintegy 50 fogvatartottal, valamint két tornát 20 mérkőzéssel.",
+      "17 résztvevő végezte el a játékszabályokról és a játékvezetésről szóló felkészítést, kapott tanúsítványt, majd az AFAH felügyelete alatt mérkőzéseket vezetett.",
+      "A gyakorlat formális, működő hidat mutat a börtönrendszer és egy elismert labdarúgó-szövetség között.",
+      "A hosszabb távú reintegrációs és viselkedési eredményekről szóló nyilvános bizonyítékok korlátozottak, ezeket nem szabad túlértékelni."
+    ],
+    "recommendations": [
+      "Formalizálni kell az együttműködést a büntetés-végrehajtási hatóság és egy elismert sportszövetség között.",
+      "A rendszeres játékot elismert tanulással vagy tanúsítással kell összekapcsolni, hogy a résztvevők felelősségteljes szerepeket vállalhassanak.",
+      "A résztvevőket hivatalos személynek vagy edzőnek kell kiképezni, hogy csökkenjen a külső személyzettől való függés, és átvihető készségek alakuljanak ki.",
+      "Világos biztonsági és védelmi eljárásokat és kiszámítható tornaciklusokat kell alkalmazni.",
+      "Ahol lehet, a szabadulás utánra kapcsolatot kell teremteni helyi klubokkal vagy a játékvezetői pályával."
+    ]
+  },
+  "acores-ativos": {
+    "place": "Azori-szigetek",
+    "start": "2021",
+    "duration": "Folyamatban; a szabályozási keretet 2025-ben frissítették és újra kiadták",
+    "sport_text": "Többsportágas és testmozgási tevékenységek a részt vevő regionális szervezeteknél",
+    "topics": "Sport mindenkinek; fogyatékossággal élők befogadása; közpolitika; regionális esélyegyenlőség; klubtámogatás; egész életen át tartó testmozgás",
+    "target_groups": "Az Azori-szigetek lakossága, külön támogatással a fogyatékossággal élők és a részvételi akadályokkal küzdő csoportok számára; támogatható sport- és közösségi szervezetek",
+    "summary": "Az Açores Ativos nem egyetlen tevékenység, hanem közpolitikai és finanszírozási keret. Helyi szervezeteket finanszíroz, hogy a szigeteken mindenki számára elérhető sportlehetőségeket teremtsenek, formális együttműködési mechanizmust biztosít a kormányzat és a sport-, illetve közösségi szektor között, és kifejezetten magában foglalja az esélyegyenlőséget és a fogyatékossággal élők befogadását.",
+    "actors": [
+      "A Regionális Sportigazgatóság határozza meg a szabályokat, finanszírozza a projekteket és felügyeli a programszerződéseket.",
+      "A szigetek sportszolgálatai helyben követik a megvalósítást.",
+      "Sportklubok, iskolai sportkörök, sportfejlesztő egyesületek és támogatható nonprofit szervezetek nyújtanak be és valósítanak meg projekteket.",
+      "Az állami sportlétesítmények és a helyi önkormányzatok támogatják a hozzáférést és az infrastruktúrát.",
+      "Közösségi és fogyatékosügyi szervezetek partnerként segíthetnek a résztvevők elérésében és az adaptált kínálatban."
+    ],
+    "roles": [
+      "Regionális kormány: finanszírozási szabályok, szerződések, nyomon követés és befogadási prioritások.",
+      "Szigeti szolgálatok: helyi felügyelet és támogatás.",
+      "Klubok és egyesületek: a projektek tervezése és megvalósítása.",
+      "Létesítmények és hatóságok: hozzáférés, helyszín és gyakorlati támogatás.",
+      "Közösségi partnerek: a célcsoportok ismerete, toborzás és adaptációk."
+    ],
+    "barriers": [
+      "Földrajzi szétszórtság a szigetek között.",
+      "Költségek és a fogyatékossággal élők számára elérhető helyi sportkínálat szűkössége.",
+      "A kis alulról szerveződő szervezetek egyenetlen kapacitásai.",
+      "Tartós közfinanszírozás és formális együttműködés szükségessége az elszigetelt projektek helyett."
+    ],
+    "outcomes": [
+      "A 2024-es programot formális fejlesztési szerződéseken és a szigeti sportszolgálatokon keresztül követték nyomon.",
+      "A SURE-adatok 22 szervezet 22 támogatott projektjét dokumentálják hét szigeten, és 518 fogyatékossággal élő résztvevőt az érintett akciókban.",
+      "A 2024-es nyilvános pénzügyi beszámoló szerint a program keretében 171 250 € került felhasználásra, és kifejezetten megnevezi a célt, hogy több és jobb sportlehetőség jöjjön létre a fogyatékossággal élő polgárok számára.",
+      "A keretet egymást követő regionális rendeletekkel fenntartották és frissítették, ami intézményi fenntarthatóságát mutatja."
+    ],
+    "recommendations": [
+      "Világos közfinanszírozási keretet kell létrehozni kifejezett befogadási kritériumokkal és meghatározott támogatható szervezettípusokkal.",
+      "A támogatásokat programszerződésekhez, nyomon követéshez és beszámoláshoz kell kötni egyszeri juttatások helyett.",
+      "A helyi vagy területi sportszolgálatokat kell felhasználni a kis szervezetek támogatására és a megvalósítás nyomon követésére.",
+      "A pénzügyi támogatást a létesítményekhez való hozzáférést segítő intézkedésekkel és szakmai segítségnyújtással kell párosítani.",
+      "Évente összesített eredményeket kell közzétenni, hogy a program idővel fejleszthető legyen."
+    ]
+  },
+  "hi5-happy-caravan": {
+    "place": "Belgrád",
+    "start": "2018. szeptember",
+    "duration": "Első projektciklus 2018–2020; további tevékenységek ezt követően is dokumentálva, többek között 2022-ben",
+    "sport_text": "Krikett, labdarúgás/football3 és befogadó játékok vagy többsportágas tevékenységek",
+    "topics": "Menekültek és migránsok befogadása; kapcsolat a befogadó közösséggel; olimpiai mozgalom; iskolák; hozzáférés a felszereléshez; interkulturális tanulás",
+    "target_groups": "Migráns vagy menekült gyermekek és fiatalok, valamint helyi gyerekek olyan településeken, ahol menekülttábor vagy befogadóállomás működik",
+    "summary": "A HI5 Happy Caravan a résztvevők számára kulturálisan ismerős sportágakon keresztül hozta össze a migráns és a helyi gyerekeket. A Szerb Olimpiai Bizottság együttműködött a Group 484 szervezettel, migránsközpontokkal, iskolákkal és a Szerb Krikett Szövetséggel; a felszerelésadományok révén a tevékenységek az események után is folytatódhattak helyben.",
+    "actors": [
+      "A Szerb Olimpiai Bizottság koordinálta a sport- és befogadási kezdeményezést és az intézményi partnerségeket.",
+      "A Group 484 migrációs és befogadási szakértelemmel járult hozzá.",
+      "A Szerb Krikett Szövetség sportági edzőket, felszerelést és egy kulturálisan ismerős sportágat biztosított.",
+      "A helyi iskolák és a befogadó- és menekültközpontok hozták össze a helyi és a migráns gyerekeket.",
+      "A NOB/Young Leaders, a Panasonic és más támogatók finanszírozással és erőforrásokkal járultak hozzá az egyes projektszakaszokhoz."
+    ],
+    "roles": [
+      "SZOB: projektkoordináció, az olimpiai sport hálózata és nyilvánosság.",
+      "Group 484: közösségi és migrációs szakértelem és a befogadás támogatása.",
+      "Krikett- és futballszereplők: edzés, szabályok és felszerelés.",
+      "Iskolák és befogadóközpontok: toborzás, bizalmon alapuló kommunikáció és helyszínek.",
+      "Finanszírozók: felszerelés és programforrások."
+    ],
+    "barriers": [
+      "Feszültség és kevés társas kapcsolat a migráns és a befogadó közösségek között.",
+      "Nyelvi és kulturális akadályok.",
+      "A felszerelés és a rendszeres tevékenységek hiánya a befogadóközpontokban.",
+      "Kevés közös tér, ahol a helyi és a migráns gyerekek egyenrangú társként találkozhatnak."
+    ],
+    "outcomes": [
+      "A nyilvános beszámolók több szerbiai helyszínen dokumentálják a megvalósítást, és több mint 300 gyermek részvételét a 2019-es tevékenységekben.",
+      "2022-re a kezdeményezés megújított vagy folytatódó szakaszában több mint 150 gyermeket vont be több városban.",
+      "Sportfelszerelést adományoztak iskoláknak és menekült- és befogadóközpontoknak, hogy a tevékenységek az események után is folytatódhassanak.",
+      "A nyilvános bizonyítékok alátámasztják az elérést és az együttműködést; a csoportok közötti attitűdök hosszú távú változását kevésbé rendszeresen mérik."
+    ],
+    "recommendations": [
+      "Olyan sportágakat kell választani, amelyeket a migráns és a helyi gyerekek egyaránt ismernek; a krikett különösen hasznos lehet a krikettező országokból érkező közösségek számára.",
+      "A helyi és a migráns résztvevőket mindig együtt kell toborozni, nem pedig csak menekülteknek szóló tevékenységet létrehozni.",
+      "A sportszervezőt migrációval vagy közösségi munkával foglalkozó szervezettel kell párosítani.",
+      "Az események után felszerelést és alapvető edzői kapacitást kell hagyni a helyi iskoláknál és központoknál.",
+      "A football3 vagy fair play párbeszédet kell használni, hogy a befogadás és a kölcsönös tisztelet kifejezetté váljon."
+    ]
+  },
+  "street-league": {
+    "place": "Manchester",
+    "start": "2001; jótékonysági szervezetként 2003-ban jegyezték be; a foglalkoztathatóságra összpontosító modellt 2008-tól fejlesztették ki, és 2011-től szilárdították meg",
+    "duration": "Folyamatban",
+    "sport_text": "Napi sport és fitnesz; eredetileg labdarúgás, ma szélesebb többsportágas és fitneszkínálat",
+    "topics": "Ifjúsági munkanélküliség; a NEET-fiatalok befogadása; foglalkoztathatóság; képesítések; mentorálás; önbizalom; sport és fitnesz",
+    "target_groups": "16–30 éves fiatalok, akik nem dolgoznak, nem tanulnak és nem vesznek részt képzésben (NEET), különösen a társadalmi-gazdasági hátrányt elszenvedők",
+    "summary": "A Street League a napi sportot foglalkoztathatósági képzéssel, akkreditált képesítésekkel, egyéni mentorálással és álláskeresési támogatással ötvözi. A program ingyenes, és a sport segítségével vonja be azokat a fiatalokat, akik eltávolodtak a hagyományos foglalkoztatási vagy oktatási szolgáltatásoktól.",
+    "actors": [
+      "A Street League sportedzőket, foglalkoztatási szakembereket és mentorokat alkalmaz, és irányítja a résztvevők előrehaladását.",
+      "A munkáltatók álláshelyeket, állásinterjúkat, munkahelyi betekintést és toborzási partnerséget kínálnak.",
+      "Oktatási és képesítési partnerek elismert tanulási utakat biztosítanak.",
+      "Helyi önkormányzatok és továbbirányító szervezetek azonosítják a jogosult fiatalokat.",
+      "A finanszírozók lehetővé teszik az ingyenes részvételt és a regionális megvalósítást."
+    ],
+    "roles": [
+      "Street League: integrált sport, mentorálás, képesítések és foglalkoztatási támogatás.",
+      "Munkáltatók: reális munkaerő-piaci lehetőségek és betekintés a munka világába.",
+      "Képesítési partnerek: elismert tanulás angolból, matematikából és foglalkoztathatósági készségekből.",
+      "Továbbirányító partnerek: a munkanélküli vagy elszakadt fiatalok elérése.",
+      "Résztvevők: egyéni fejlődési terv és rendszeres részvétel."
+    ],
+    "barriers": [
+      "Munkanélküliség és friss munkatapasztalat hiánya.",
+      "Hiányzó képesítések, alacsony önbizalom és szociális szorongás.",
+      "Eltávolodás a tantermi alapú szolgáltatásoktól.",
+      "Korlátozott szakmai kapcsolatok és a toborzási folyamatok kevéssé ismerete.",
+      "Költség- és hozzáférési akadályok a strukturált sporthoz és képzéshez."
+    ],
+    "outcomes": [
+      "2025/26-ra a Street League 3706 bevont munkanélküli fiatalról, 2119 foglalkoztatási, tanoncképzési, oktatási vagy képzési eredményről és 1129 akkreditált képesítésről számol be.",
+      "Az Egyesült Királyság Munkaügyi és Nyugdíjügyi Minisztériumának Employment Data Labje független elemzésben 2193 Street League-résztvevőt vetett össze egy kontrollcsoporttal, és a részvétel után magasabb foglalkoztatási és képesítési eredményeket talált.",
+      "A Street League szerint két évtized alatt több mint 30 000 fiatallal dolgozott, és közülük több mint 15 000-et segített munkába, továbbtanulásba vagy képzésbe."
+    ],
+    "recommendations": [
+      "A sportot, a képesítéseket és a foglalkoztathatóságot egyetlen órarendbe kell integrálni ahelyett, hogy a résztvevőket külön szolgáltatások között irányítanánk.",
+      "A kiscsoportos sportot rutin és bizalmi kapcsolatok kialakítására kell használni az intenzív álláskeresés előtt.",
+      "Olyan munkáltatói partnerségeket kell kiépíteni, amelyek valódi állásinterjúkat és álláshelyeket kínálnak.",
+      "Az igazolt továbblépéseket és képesítéseket kell mérni, nem csak a jelenlétet.",
+      "Ahol lehet, a hatást párosított adminisztratív adatokkal vagy más külső összehasonlító módszerrel kell igazolni."
+    ]
+  },
+  "greenhouse-sports": {
+    "place": "London",
+    "start": "2002; az iskolákba beágyazott, teljes munkaidős modell 2004 óta működik",
+    "duration": "Folyamatban",
+    "sport_text": "Kosárlabda, asztalitenisz, labdarúgás és más sportágak, iskolától függően",
+    "topics": "Szegénység; iskolába járás; tanulmányi eredmények; jóllét; mentorálás; pozitív ifjúsági fejlődés; védelem",
+    "target_groups": "Erősen hátrányos helyzetű területeken működő iskolák gyermekei és fiataljai",
+    "summary": "A Greenhouse Sports egy képzett Coach-Mentort helyez teljes munkaidőben egy partneriskolába. A sport a csali, de a beavatkozás lényege egy következetes, többéves kapcsolat egy megbízható felnőttel, aki a sportfoglalkozásokon, a mentoráláson, az iskolába járáson, a viselkedésen, a jólléten és a személyes fejlődésen egyaránt dolgozik.",
+    "actors": [
+      "A Greenhouse Sports alkalmazza, képzi és támogatja a teljes munkaidős Coach-Mentorokat, és biztosítja a pozitív ifjúsági fejlődés keretrendszerét.",
+      "A partneriskolák létesítményeket, órarendi időt, a gyermekvédelmi eljárásokba való beépülést és anonimizált eredményadatokat biztosítanak.",
+      "A Coach-Mentorok közvetlenül a diákokkal dolgoznak, és egyeztetnek a tanárokkal és a diáktámogató csapatokkal.",
+      "Finanszírozók, valamint vállalati és filantróp partnerek finanszírozzák a hosszú távú kihelyezéseket.",
+      "Kutatási és hatásmérési szakemberek és egy független kutatási testület erősítik a nyomon követést és a bizonyítékokat."
+    ],
+    "roles": [
+      "Greenhouse: Coach-Mentorok toborzása és képzése, módszertan, programirányítás és értékelés.",
+      "Iskola: létesítmények, diákadatok, egyeztetés a diáktámogatással és beépülés az iskolai életbe.",
+      "Coach-Mentor: hetente legalább 25 óra személyes jelenlét, sportfoglalkozások, mentorálás és a kapcsolat folytonossága.",
+      "Hatásmérési csapat: a jelenlét, a viselkedés, az eredmények, a jóllét és az életvezetési készségek nyomon követése.",
+      "Finanszírozók: többéves pénzügyi támogatás, amely lehetővé teszi a teljes munkaidős folytonosságot."
+    ],
+    "barriers": [
+      "Szegénységgel összefüggő hiányzások és az iskolától való eltávolodás.",
+      "Megbízható felnőttek és következetes iskolán kívüli támogatás hiánya.",
+      "Gyenge érzelemszabályozás, alacsony jóllét és gyenge összetartozás-érzés.",
+      "Kevés megfizethető sportolási lehetőség tanítás alatt és után, valamint a szünidőben.",
+      "A hátrányos helyzethez kötődő tanulmányi lemaradások."
+    ],
+    "outcomes": [
+      "A Greenhouse beszámolója szerint a legutóbbi időszakban több mint 8500 fiatalt ért el több mint 65 iskolában.",
+      "Egy 2025-ös elemzés szerint a hetente legalább háromszor Greenhouse-foglalkozásra járó diákok átlagosan 11 nappal többet voltak iskolában, mint társaik; még a heti egyszeri résztvevők is átlagosan hét nappal többet.",
+      "85% javította viselkedési pontszámát a csatlakozás évében, a résztvevők pedig átlagosan feleannyi büntetést sem kaptak, mint társaik.",
+      "A year 10/11 összehasonlításokban a résztvevők matematikából és angolból átlagosan fél jeggyel jobban teljesítettek társaiknál; a jóllétük és az iskola iránti kedvük is javult."
+    ],
+    "recommendations": [
+      "Egy képzett Coach-Mentort teljes munkaidőben egyetlen iskolába kell beágyazni; a kapcsolat folytonossága a modell középpontjában áll.",
+      "Egyértelmű hátrány- és szükségletmutatókkal rendelkező iskolákat kell kiválasztani, és biztosítani kell az iskolavezetés elkötelezettségét.",
+      "Az indulás előtt meg kell állapodni a jelenléti, viselkedési és tanulmányi adatok megosztásáról.",
+      "A sportrészvétel mellett a pozitív ifjúsági fejlődés céljait is követni kell.",
+      "Többéves személyi költségekkel, folyamatos szakmai fejlődéssel, gyermekvédelemmel és nyomon követéssel kell számolni a költségvetésben – nem csak felszereléssel vagy foglalkozásokkal."
+    ]
+  },
+  "dallaglio-rugbyworks": {
+    "place": "London",
+    "start": "2009 társadalmi befogadási beavatkozásként; a RugbyWorks név és modell 2011-ben jött létre",
+    "duration": "Folyamatban",
+    "sport_text": "Rögbi",
+    "topics": "Alternatív oktatás; kizárás az iskolából; fiatalkorúak igazságszolgáltatása; mentorálás; életvezetési készségek; mentális jóllét; utak a munka és az oktatás felé",
+    "target_groups": "Kirekesztéssel küzdő 12–18 éves fiatalok, köztük alternatív oktatásban/PRU-kban, többségi iskolák kizárt diákoknak fenntartott egységeiben, közösségi környezetben, valamint zárt vagy igazságszolgáltatási intézményekben lévő diákok",
+    "summary": "A RugbyWorks rögbivel és hosszú távú mentorálással támogatja azokat a fiatalokat, akiket kizártak a többségi oktatásból, vagy akiket ez nagy eséllyel fenyeget. A munka az életvezetési készségek, a célok, a testi egészség és a mentális jóllét köré épül, a pályaorientáció és az átmenet támogatása pedig a program szerves része.",
+    "actors": [
+      "A Dallaglio RugbyWorks ifjúságfejlesztési mentorokat és regionális megvalósító csapatokat alkalmaz.",
+      "Alternatív oktatási intézmények, PRU-k, iskolák és zárt intézmények fogadják a programot és választják ki a résztvevőket.",
+      "Munkáltatók és vállalati partnerek Career Taster Dayeket szerveznek és utakat nyitnak a munka világába.",
+      "Helyi önkormányzatok és közösségi partnerek helyi szünidei és kiegészítő programokat támogatnak.",
+      "Hatásmérési és értékelési partnerek támogatják a nyomon követést; a védelmi rendszerek az intézményekéivel összehangoltak."
+    ],
+    "roles": [
+      "RugbyWorks-mentorok: rögbi, mentorálás, életvezetési tanterv és az átmenet támogatása.",
+      "Oktatási és zárt intézmények: a résztvevők kiválasztása, helyszínek, védelem és oktatási háttér.",
+      "Munkáltatók: betekintés a munkahelyekre, a célok erősítése és gyakorlati utak.",
+      "Hatásmérési csapat: hosszú távú eredmények és a résztvevők nyomon követése.",
+      "Finanszírozók és partnerek: források egy többéves beavatkozáshoz."
+    ],
+    "barriers": [
+      "Kizárás a többségi oktatásból és gyenge elköteleződés a hagyományos tanulás iránt.",
+      "Alacsony önbizalom és kevés optimizmus a jövőt illetően.",
+      "Mentális egészségi és reziliencia-kihívások.",
+      "Gyenge hozzáférés a munkatapasztalathoz és a szakmai hálózatokhoz.",
+      "Megszakadt tanulmányok és nagyobb kockázata annak, hogy a fiatal sem nem dolgozik, sem nem tanul."
+    ],
+    "outcomes": [
+      "A 2023/24-es hatásjelentés több mint 2300 bevont fiatalt dokumentál 22 PRU-ban, 17 többségi iskolában és közösségi környezetben.",
+      "A programban részt vevő iskolaelhagyók 98,65%-a tanulásban, munkában vagy képzésben folytatta.",
+      "A résztvevők 87%-a optimistábbnak érzi magát a jövőt illetően, 78%-uk pedig jobban kezeli a kihívásokat.",
+      "A beavatkozás az Egyesült Királyság több régiójára és többféle intézménytípusra, köztük zárt intézményekre is kiterjedt."
+    ],
+    "recommendations": [
+      "Rövid rögbitanfolyam helyett hosszú távú mentorálásra kell építeni; a kapcsolat a fő hatásmechanizmus.",
+      "A résztvevők kiválasztásáról az alternatív oktatási intézmény vagy iskola munkatársaival közösen kell dönteni.",
+      "Strukturált változáselméletet kell alkalmazni, amely kiterjed az életvezetési készségekre, a célokra, a testi egészségre és a mentális jóllétre.",
+      "A résztvevők iskolaelhagyása előtt munkáltatói Career Taster Dayeket és átmeneti támogatást kell szervezni.",
+      "Érdemes használni a RugbyWorks tantervét és foglalkozástervezési anyagait, valamint megbízható védelmi és adatkezelési rendszereket."
+    ]
+  }
+}
