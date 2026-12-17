@@ -32,7 +32,7 @@
   const LOCALES = { sr: "sr-Latn", pt: "pt-PT" };
   const STORAGE_KEY = "sure-lang";
   // Bump when translation files change so browsers don't serve stale JSON.
-  const DATA_VERSION = "5";
+  const DATA_VERSION = "6";
 
   function readStored() {
     try {
@@ -83,10 +83,15 @@
     return value !== null && typeof value === "object" && !Array.isArray(value);
   }
 
-  // Objects merge key by key; strings and arrays from the overlay replace
-  // the English value outright.
+  // Objects merge key by key. Lists of objects (guideline groups, case
+  // examples) merge item by item, so untranslated fields such as a case's
+  // organisation or links survive and items without a translation stay
+  // English. Strings and lists of strings replace the English value outright.
   function deepMerge(base, over) {
     if (over === undefined || over === null || over === "") return base;
+    if (Array.isArray(base) && Array.isArray(over) && base.some(isPlainObject)) {
+      return base.map((item, i) => deepMerge(item, over[i]));
+    }
     if (!isPlainObject(base) || !isPlainObject(over)) return over;
     const out = { ...base };
     Object.keys(over).forEach((k) => {

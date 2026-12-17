@@ -162,12 +162,17 @@ if ($data) {
         $pdf->ListItems(txtList($data['cooperation_guidance']), false);
     }
 
-    $ce = (!empty($data['case_example']) && is_array($data['case_example'])) ? $data['case_example'] : [];
-    $hasContent = !empty($ce['organization']) || !empty($ce['context']) || !empty($ce['key_approaches']) || !empty($ce['quote']);
+    // case_examples is a list: one block per case.
+    $cases = [];
+    foreach ((is_array($data['case_examples'] ?? null) ? $data['case_examples'] : []) as $ce) {
+        if (is_array($ce) && (!empty($ce['organization']) || !empty($ce['context']) || !empty($ce['key_approaches']) || !empty($ce['quote']) || !empty($ce['outcome']))) {
+            $cases[] = $ce;
+        }
+    }
 
     // Mirror the modal's holding place: the section keeps its slot while the
     // action is still waiting on a case example from a project partner.
-    if (!$hasContent) {
+    if (!$cases) {
         $pdf->SectionLabel(sure_label($L, 'case_example'));
         $pdf->SetFont('DejaVu', 'I', 10);
         $pdf->SetTextColor(130, 130, 130);
@@ -175,9 +180,14 @@ if ($data) {
         $pdf->Ln(1);
     }
 
-    if ($hasContent) {
+    foreach ($cases as $ce) {
             $pdf->SectionLabel(sure_label($L, 'case_example'));
 
+            if (!empty($ce['title'])) {
+                $pdf->SetFont('DejaVu', 'B', 11.5);
+                $pdf->SetTextColor(40, 40, 40);
+                $pdf->MultiCell(0, 6.5, txt($ce['title']), 0, 'L');
+            }
             if (!empty($ce['organization'])) {
                 $orgLine = txt($ce['organization']) . (!empty($ce['location']) ? ' - ' . txt($ce['location']) : '');
                 $pdf->SetFont('DejaVu', 'B', 10.5);
@@ -205,9 +215,18 @@ if ($data) {
                 $pdf->SetTextColor(60, 60, 60);
                 $pdf->MultiCell(0, 6, '"' . txt($ce['quote']) . '"', 0, 'L');
             }
-            if (!empty($ce['bullets'])) {
+            if (!empty($ce['links']) && is_array($ce['links'])) {
                 $pdf->Ln(1);
-                $pdf->ListItems(txtList($ce['bullets']), false);
+                foreach ($ce['links'] as $link) {
+                    if (empty($link['url'])) continue;
+                    $pdf->SetFont('DejaVu', '', 9.5);
+                    $pdf->SetTextColor(40, 40, 40);
+                    $pdf->Write(5, txt($link['title'] ?? '') . ': ');
+                    $pdf->SetFont('DejaVu', 'U', 9.5);
+                    $pdf->SetTextColor(30, 90, 130);
+                    $pdf->Write(5, txt($link['url']), $link['url']);
+                    $pdf->Ln(6);
+                }
             }
     }
 

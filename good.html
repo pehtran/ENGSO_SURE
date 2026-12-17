@@ -232,40 +232,40 @@
                             </div>
 
                             <!-- Case Example: holding place until project partners supply one -->
-                            <div v-if="!hasCaseExample(modal_data.case_example)" class="modal-case-card is-pending">
+                            <div v-if="!caseExamples(modal_data.case_examples).length" class="modal-case-card is-pending">
                                 <div class="modal-section-label" style="color: #5a7d6a;">{{ t('guide.case_example') }}</div>
                                 <p class="modal-case-pending-lead">{{ t('guide.case_pending_lead') }}</p>
                                 <p class="modal-case-pending-text">{{ t('guide.case_pending_text') }}</p>
                             </div>
 
-                            <!-- Case Example -->
-                            <div v-else class="modal-case-card">
+                            <!-- Case Examples: one card each -->
+                            <div v-for="(ce, ci) in caseExamples(modal_data.case_examples)" :key="ci"
+                                class="modal-case-card">
                                 <div class="modal-section-label" style="color: #5a7d6a;">{{ t('guide.case_example') }}</div>
-                                <p v-if="modal_data.case_example.organization" class="fw-semibold mb-1"
-                                    style="color: #4a6358;">
-                                    {{ modal_data.case_example.organization }}
-                                    <span v-if="modal_data.case_example.location" class="fw-normal text-muted">
-                                        &mdash; {{ modal_data.case_example.location }}
+                                <h3 v-if="ce.title" class="modal-case-title">{{ ce.title }}</h3>
+                                <p v-if="ce.organization" class="fw-semibold mb-1" style="color: #4a6358;">
+                                    {{ ce.organization }}
+                                    <span v-if="ce.location" class="fw-normal text-muted">
+                                        &mdash; {{ ce.location }}
                                     </span>
                                 </p>
-                                <p v-if="modal_data.case_example.context" class="text-muted fst-italic mb-3">
-                                    {{ modal_data.case_example.context }}
+                                <p v-if="ce.context" class="text-muted fst-italic mb-3">
+                                    {{ ce.context }}
                                 </p>
-                                <ul class="modal-list">
-                                    <li v-for="tip in modal_data.case_example.key_approaches" :key="tip">
+                                <ul v-if="ce.key_approaches && ce.key_approaches.length" class="modal-list">
+                                    <li v-for="tip in ce.key_approaches" :key="tip">
                                         {{ tip }}
                                     </li>
                                 </ul>
-                                <p v-if="modal_data.case_example.outcome" class="text-muted fst-italic mt-3 mb-2">
-                                    {{ modal_data.case_example.outcome }}
+                                <p v-if="ce.outcome" class="text-muted fst-italic mt-3 mb-2">
+                                    {{ ce.outcome }}
                                 </p>
-                                <blockquote v-if="modal_data.case_example.quote" class="modal-quote">
-                                    "{{ modal_data.case_example.quote }}"
+                                <blockquote v-if="ce.quote" class="modal-quote">
+                                    "{{ ce.quote }}"
                                 </blockquote>
-                                <ul v-if="modal_data.case_example.bullets && modal_data.case_example.bullets.length"
-                                    class="modal-list mt-3">
-                                    <li v-for="bullet in modal_data.case_example.bullets" :key="bullet">
-                                        {{ bullet }}
+                                <ul v-if="ce.links && ce.links.length" class="modal-case-links">
+                                    <li v-for="link in ce.links" :key="link.url">
+                                        <a :href="link.url" target="_blank" rel="noopener">{{ link.title }}</a>
                                     </li>
                                 </ul>
                             </div>

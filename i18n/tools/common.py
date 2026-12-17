@@ -40,12 +40,15 @@ def action_text(action):
         ]
     if action.get("cooperation_guidance"):
         out["cooperation_guidance"] = list(action["cooperation_guidance"])
-    ce = action.get("case_example") or {}
-    case = {k: ce[k] for k in ("location", "context", "quote", "outcome") if ce.get(k)}
-    if ce.get("key_approaches"):
-        case["key_approaches"] = list(ce["key_approaches"])
-    if case:
-        out["case_example"] = case
+    # Organisation names and case links stay as published.
+    cases = []
+    for ce in action.get("case_examples") or []:
+        case = {k: ce[k] for k in ("title", "location", "context", "quote", "outcome") if ce.get(k)}
+        if ce.get("key_approaches"):
+            case["key_approaches"] = list(ce["key_approaches"])
+        cases.append(case)
+    if any(cases):
+        out["case_examples"] = cases
     sources = action.get("sources_and_resources") or []
     if sources:
         out["source_titles"] = [s.get("title", "") for s in sources]

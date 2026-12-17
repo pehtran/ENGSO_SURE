@@ -76,20 +76,23 @@
       "Picture of someone doing an online gym class",
       "Screenshot of a group chat where people are sharing photos or messages of their training"
     ],
-    "case_example": {
-      "organization": "Minor Ndako Sport",
-      "location": "Brussels, Belgium",
-      "context": "Minor Ndako Sport is a sports club in Brussels, Belgium that used digital engagement to keep their running group going during the COVID-19 pandemic.",
-      "key_approaches": [
-        "We used a private Strava club to help young refugees in Brussels see each other’s runs, give kudos, and feel connected during the COVID-19 pandemic.",
-        "We set simple challenges to encourage regular participation and routine when group training was not possible.",
-        "We celebrated effort, consistency, and personal milestones to keep motivation high during periods of restriction and isolation.",
-        "We shared routes, ideas, and suggested sessions around Brussels to inspire each other when running alone.",
-        "We used agreed virtual run days so participants feel they are running together, even when apart."
-      ],
-      "quote": "[During the pandemic], since we weren’t allowed to run in group anymore, we created a 50 km challenge: everyone ran individually and tried to complete 50 km during December 2020. Every time you went for a run, you either sent a photo in WhatsApp or posted it on Strava.",
-      "outcome": "This approach helped us stay motivated, engaged, and connected despite lockdowns and the lack of in-person activity."
-    },
+    "case_examples": [
+      {
+        "title": "Online Club",
+        "organization": "Minor Ndako Sport",
+        "location": "Brussels, Belgium",
+        "context": "Minor Ndako Sport is a sports club in Brussels, Belgium that used digital engagement to keep their running group going during the COVID-19 pandemic.",
+        "key_approaches": [
+          "We used a private Strava club to help young refugees in Brussels see each other’s runs, give kudos, and feel connected during the COVID-19 pandemic.",
+          "We set simple challenges to encourage regular participation and routine when group training was not possible.",
+          "We celebrated effort, consistency, and personal milestones to keep motivation high during periods of restriction and isolation.",
+          "We shared routes, ideas, and suggested sessions around Brussels to inspire each other when running alone.",
+          "We used agreed virtual run days so participants feel they are running together, even when apart."
+        ],
+        "quote": "[During the pandemic], since we weren’t allowed to run in group anymore, we created a 50 km challenge: everyone ran individually and tried to complete 50 km during December 2020. Every time you went for a run, you either sent a photo in WhatsApp or posted it on Strava.",
+        "outcome": "This approach helped us stay motivated, engaged, and connected despite lockdowns and the lack of in-person activity."
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "‘Best Practices for Hosting Workouts Over Zoom’ (May 2020)",
@@ -177,7 +180,34 @@
     "image_ideas": [
       "Diagram of mental health, e.g. hand of wellbeing"
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Mental health training through sport",
+        "organization": "Movember Ahead of the Game",
+        "location": "Ireland",
+        "context": "The Movember Ahead of the Game programme is an evidence-based mental health literacy initiative from Ireland.",
+        "key_approaches": [
+          "The programme offers interactive workshops for coaches, parents and volunteers, covering topics such as recognising signs of poor mental health, building resilience and mental fitness, and supporting someone who may be struggling.",
+          "Coaches gain practical tools to create positive, psychologically safe sporting environments.",
+          "It was developed by Movember and rolled out in Ireland in partnership with the Gaelic Athletic Association (GAA) and the Gaelic Players Association (GPA), and participation is free for clubs. The programme is now implemented across several countries in Europe and around the world."
+        ],
+        "outcome": "Evidence from participating clubs shows that coaches are more aware of behavioural signs that may indicate distress and more confident in responding appropriately. The programme ultimately aims to reduce stigma around mental health, strengthen support networks within sports clubs, and create a culture where wellbeing is valued alongside sporting performance.",
+        "links": [
+          {
+            "title": "Movember Ahead of the Game",
+            "url": "https://aheadofthegame.movember.com/"
+          },
+          {
+            "title": "GAA: clubs encouraged to participate in Ahead of the Game",
+            "url": "https://www.gaa.ie/article/clubs-encouraged-to-particpiate-in-movember-ahead-of-the-game-programme"
+          },
+          {
+            "title": "GAA: Ahead of the Game goes from strength to strength",
+            "url": "https://www.gaa.ie/article/movember-ahead-of-the-game-programme-goes-from-strength-to-strength"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Health promoting sports coach implementation guide (HPSCOACH-EDU)",
@@ -190,6 +220,10 @@
       {
         "title": "Recommendations for coach education and club management for mental wellbeing (SPIRIT)",
         "url": "https://www.engso-education.eu/wp-content/uploads/2022/02/SPIRIT-sport-coaching-for-mental-well-being-recommendations.pdf"
+      },
+      {
+        "title": "The Irish Life GAA Healthy Club Programme helps clubs assess their current practices and introduce new wellbeing initiatives tailored to local needs",
+        "url": "https://www.gaa.ie/my-gaa/community-and-health/healthy-club"
       },
       {
         "title": "Handbook of assessed training programmes for a fairer coaching in Europe (FAIRER COACHING)",
@@ -335,7 +369,35 @@
       "Photos or illustrations of people coaching or mentoring others.",
       "Scenes of group learning or certificate presentation to highlight upskilling."
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "A Volunteer Commission",
+        "organization": "AGJA Bordeaux Caudéran",
+        "location": "France",
+        "context": "AGJA Bordeaux Caudéran is an omnisport club in France. To invest in volunteers, it created a Volunteering Commission to mobilise and retain volunteers in club activities. The commission, made up of motivated club volunteers, has the following objectives:",
+        "key_approaches": [
+          "Recruit new volunteers through national platforms and partner networks.",
+          "Welcome new volunteers and define their missions with them, for a win-win cooperation.",
+          "Follow up regularly with volunteers to assess their satisfaction, and offer them training and opportunities to grow within the club.",
+          "Organise events for volunteers at the start and end of each season."
+        ],
+        "outcome": "The initiative was launched with the support of the French Federation of Omnisports Clubs (FFCO) and its Volunteer Toolbox, which offers practical resources such as volunteer welcome handbooks, onboarding materials, recognition and valorisation tools, and examples of successful volunteer initiatives from other clubs. The Gaelic Athletic Association in Ireland created a similar initiative, offering clubs training on leadership and volunteer management through its Club Leadership Development Programme.",
+        "links": [
+          {
+            "title": "AGJA’s Volunteering Commission (FFCO)",
+            "url": "https://www.ffco.org/wp-content/uploads/2024/10/Fiche-initiative-benevolat-AGJA.pdf"
+          },
+          {
+            "title": "FFCO Volunteer Toolbox",
+            "url": "https://www.ffco.org/la-boite-a-outil-du-benevolat/"
+          },
+          {
+            "title": "GAA Club Leadership Development Programme",
+            "url": "https://learning.gaa.ie/club_leadership"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Digital game on sport multiplier effect and inclusion (iSPORT)",
@@ -394,6 +456,10 @@
         "url": "https://engsoyouth.eu/wp-content/uploads/2022/12/HRE-MANUAL.pdf"
       },
       {
+        "title": "Board game to improve knowledge of human rights (Human Rights Education through Sport)",
+        "url": "https://engsoyouth.eu/fun-playful-way-to-improve-knowledge-on-human-rights-try-our-12-droit-board-game/"
+      },
+      {
         "title": "Study on women’s participation in sport across Europe (Sport4CERV)",
         "url": "https://www.engso-education.eu/wp-content/uploads/2023/11/WOMENS-PARTICIPATION-IN-SPORT-ACROSS-EUROPE-2023-EWS-research-november.pdf"
       },
@@ -404,6 +470,10 @@
       {
         "title": "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
         "url": ""
+      },
+      {
+        "title": "In Denmark, sport clubs can recruit new volunteers by posting announcements on the Sport in Denmark platform, which encourages clubs to welcome newcomers to the country",
+        "url": "https://sportindenmark.dk/"
       }
     ]
   },
@@ -478,7 +548,19 @@
     "image_ideas": [
       "An infographic that shows increasing revenue or multiple income streams."
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Developing business models",
+        "organization": "Triple ThreaT",
+        "context": "Triple ThreaT has deliberately developed a funding model that combines municipal support, grants, partnerships and income generated through their own social enterprises. This allows them to continue supporting young people, even when funding priorities change or external crises put pressure on traditional sources of income.",
+        "key_approaches": [
+          "They turn the talents and skills within their community into sustainable business opportunities. For example, they use in-house skills to provide professional photography and video production services for major organisations such as Rabobank and Connexxion.",
+          "They also operate their own barbershop, provide educational and sports activities in schools, and organise events.",
+          "These activities generate income while creating opportunities for young people to develop professional skills, gain work experience and discover their talents. In this way, social impact and entrepreneurial activity strengthen each other."
+        ],
+        "outcome": "For Triple ThreaT, diversifying funding offers more than financial stability: it protects their vision and independence. By generating their own income alongside grants and partnerships, they have greater freedom to develop projects they believe in, without having to wait for approval or funding from local authorities. Their work shows that community sports organisations can become more resilient by looking beyond traditional funding models, recognising the economic value of their own talents and building partnerships that benefit both the organisation and the wider community."
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
@@ -495,6 +577,14 @@
       {
         "title": "Overview of funding options in the EU and partner nations on engaging newly arrived migrants into local sports clubs (INAMOS)",
         "url": "https://inamos.org/home/learning/2-accessible-funding-options/"
+      },
+      {
+        "title": "Sport Easy: a guide for sports clubs launching crowdfunding campaigns",
+        "url": "https://www.sporteasy.net/fr/blog/gerer-mon-club/financer/comment-financer-son-club-de-sport-amateur-en-2025-le-guide-complet-avec-le-livre-blanc-du-financement/"
+      },
+      {
+        "title": "In Germany, the national Olympic committee (DOSB) runs an online platform with tools and guidelines for grassroots sports clubs to diversify funding",
+        "url": "https://www.dosb.de/sportvereine-und-verbaende"
       }
     ]
   },
@@ -556,7 +646,33 @@
     "image_ideas": [
       "A set of images of different stakeholders within a club receiving the same message, e.g. a coach, parent, athlete, administrator, caretaker"
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Digitally streamlined solution for paperwork",
+        "organization": "PVK Marsonia",
+        "location": "Slavonski Brod, Croatia",
+        "context": "The PVK Marsonia water polo club strengthened both its management and its community engagement by centralising all key tasks within the Treniraj Lako digital platform.",
+        "key_approaches": [
+          "The platform gave the club a wide range of tools to reduce administrative workload, simplify data management and improve communication between coaches, parents and athletes.",
+          "It also helped the club organise community-building events more efficiently."
+        ],
+        "outcome": "Although the transition required training and support to overcome resistance to change and technical challenges, the result was greater engagement, smoother operations and a stronger club community.",
+        "links": [
+          {
+            "title": "PVK Marsonia",
+            "url": "https://pvk-marsonia.hr/vaterpolski-klub/"
+          },
+          {
+            "title": "Treniraj Lako",
+            "url": "https://trenirajlako.com/"
+          },
+          {
+            "title": "Source: DIGIPLAY",
+            "url": "https://www.wemovebudapest.com/_files/ugd/f32509_6789c3ed872449219ae80e2a16ba5f8d.pdf"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
@@ -565,6 +681,10 @@
       {
         "title": "What Are WhatsApp Communities? Uses, Setup & Groups",
         "url": "https://dealism.ai/blog/what-are-whatsapp-communities-and-how-to-use-them-in-2026"
+      },
+      {
+        "title": "DIGIPLAY tool: key digital platforms used in the sport movement across Europe, such as Sportlink, Viber, SportMember or Heja",
+        "url": "https://www.wemovebudapest.com/_files/ugd/f32509_6789c3ed872449219ae80e2a16ba5f8d.pdf"
       }
     ]
   },
@@ -641,7 +761,39 @@
     "image_ideas": [
       "‘Blue sky thinking’ image of organisation staff and members thinking or having ideas or daydreaming"
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Simple tools to start working strategically",
+        "key_approaches": [
+          "Self-assessment: the Sports Union of Slovenia developed the Quality Mark Healthy Club, which has since been implemented in Bulgaria and Malta. The tool guides grassroots organisations towards key information and opportunities to develop their strategy and leadership.",
+          "Stakeholder assessment: the Latvian city of Liepāja built a sport ecosystem strategy with local stakeholders, enabling clubs to anticipate future challenges, diversify participants and make evidence-based decisions.",
+          "Conversations about change: the Mind the Gap / Mend the Gap card deck helps grassroots sport organisations translate complex insights about change-readiness into simple, engaging prompts. It can be used in 15-minute segments during board meetings to spark structured, meaningful dialogue, make change visible, encourage honest conversations and help organisations take manageable steps toward improvement.",
+          "Planning tools: sportscotland, the national agency for sport in Scotland, developed an online resource hub for sport clubs to develop their organisational strategy, and the Scottish Football Association provides templates for clubs to create their long-term strategy."
+        ],
+        "links": [
+          {
+            "title": "Quality Mark Healthy Club self-assessment",
+            "url": "https://healthyclub.isca.org/self-assessment/"
+          },
+          {
+            "title": "Liepāja sport ecosystem strategy (URBACT)",
+            "url": "https://urbact.eu/sites/default/files/2024-12/iap_liepaja_final.pdf"
+          },
+          {
+            "title": "CHANGE deck of cards",
+            "url": "https://www.engso-education.eu/change/#facilitator-cards"
+          },
+          {
+            "title": "sportscotland resource hub",
+            "url": "https://sportscotland.org.uk/clubs/help-for-clubs/organised"
+          },
+          {
+            "title": "Scottish FA club resources",
+            "url": "https://www.scottishfa.co.uk/en/club-services/club-accreditation/club-resources"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
@@ -672,6 +824,10 @@
         "url": "https://engsoyouth.eu/hooray-quiz/"
       },
       {
+        "title": "Templates for clubs to create their long-term strategy (Scottish Football Association)",
+        "url": "https://www.scottishfa.co.uk/en/club-services/club-accreditation/club-resources"
+      },
+      {
         "title": "Report with practical recommendations for engaging newly arrived migrants into local sports clubs (INAMOS)",
         "url": "https://inamos.org/wp-content/uploads/2023/04/WP_7_Summary_of_main_findings_and_practical_recommendations.pdf"
       },
@@ -688,12 +844,24 @@
         "url": "https://www.engso-education.eu/wp-content/uploads/2022/02/SPIRIT-sport-coaching-for-mental-well-being-recommendations.pdf"
       },
       {
+        "title": "Toolkit on mental well-being and inclusion in grassroots sport (SPIRIT)",
+        "url": "https://www.engso-education.eu/wp-content/uploads/2022/10/SPIRIT-coaching-toolkit.pdf"
+      },
+      {
+        "title": "Map of good practices in Europe promoting mental well-being in sports clubs (SPIRIT)",
+        "url": "https://www.engso-education.eu/wp-content/uploads/2021/08/6acfa9_39dd18e2850f4842bbcf5fd4cb663cf2.pdf"
+      },
+      {
         "title": "Guide for sport clubs on mental health (HOORAY)",
         "url": "https://engsoyouth.eu/wp-content/uploads/2024/10/HOORAY-guidelines-for-sport-clubs-2.pdf"
       },
       {
         "title": "Equality Action Plan design guide (EQUIP)",
         "url": "https://www.engso-education.eu/wp-content/uploads/2023/10/IO3-EQUIP-Equality-Action-Plan-Design-Guide.pdf"
+      },
+      {
+        "title": "Workshop delivery guide on improving equality in sport in Europe (EQUIP)",
+        "url": "https://www.engso-education.eu/wp-content/uploads/2024/01/IO2-EQUIP-Workshop-Delivery-Guide.pdf"
       },
       {
         "title": "Guidelines for inclusion at the grassroots level (COMEin)",
@@ -716,12 +884,20 @@
         "url": "https://www.uvmis-eu.org/_files/ugd/3ec99c_754ed19da0d442eeb933f8479c91bcb2.pdf"
       },
       {
+        "title": "Guide on the role of sports volunteer managers in facilitating culturally sensitive and inclusive sport engagement (UVMIS)",
+        "url": "https://www.uvmis-eu.org/_files/ugd/3ec99c_ee9a4a067d3e4ff9a2371e0b8d171266.pdf"
+      },
+      {
         "title": "Report on innovative offers in sport and outside the field of traditional sport (CHAMP)",
         "url": "https://www.engso-education.eu/wp-content/uploads/2021/08/Intellectual-output-2.pdf"
       },
       {
         "title": "Sustainable guidelines to promote value in sport (SPORT AS A VALUE)",
         "url": "https://www.engso-education.eu/wp-content/uploads/2024/04/V2-Sustainable-guidelines-for-the-organisation-implementation-and-evaluation-of-a-joint-program-to-promote-value-in-sport.pdf"
+      },
+      {
+        "title": "Good practices to promote value in sport (SPORT AS A VALUE)",
+        "url": "https://www.engso-education.eu/wp-content/uploads/2024/03/Final-good-pratices-Sport-as-value-22.03.24-AZ-Sort.pdf"
       },
       {
         "title": "Guidelines to inspire young people to respect and protect the environment while being active in nature (Dare2Move4Nature)",
@@ -807,7 +983,46 @@
       "Image of teammates with their arms around each other’s shoulders to represent team work",
       "Image of teammates carrying one person in the air to represent support"
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Open Club",
+        "organization": "Open Club De Nevelhorst",
+        "location": "Netherlands",
+        "context": "The NOC of the Netherlands launched the Open Club initiative, encouraging clubs to be embedded in their environment.",
+        "outcome": "In De Nevelhorst, several clubs developed common partnerships with schools, municipalities and neighbourhood groups by joining forces for facilities, sport programmes and community activities.",
+        "links": [
+          {
+            "title": "Open Club: the philosophy",
+            "url": "https://clubbase.sport.nl/kennisbank/samenwerking/open-club/open-club-de-filosofie"
+          },
+          {
+            "title": "Open Club initiatives",
+            "url": "https://clubbase.sport.nl/kennisbank/samenwerking/open-club/open-club-initiatieven"
+          },
+          {
+            "title": "Open Club De Nevelhorst",
+            "url": "https://openclubdenevelhorst.nl/"
+          }
+        ]
+      },
+      {
+        "title": "Connected Communities",
+        "organization": "South Shields Cricket Club",
+        "location": "United Kingdom",
+        "context": "In the UK, Sported’s Connected Communities programme guides clubs to build relationships and increase their capacity to work with local partners, by identifying local needs and developing joint solutions with them.",
+        "outcome": "Thanks to the programme, South Shields Cricket Club works closely with local primary schools, delivering free cricket coaching during school hours and creating pathways for children to join the club’s free holiday camp.",
+        "links": [
+          {
+            "title": "Sported: Connected Communities key learnings",
+            "url": "https://sported.org.uk/wp-content/uploads/2025/11/Connected-Communities-Sporteds-key-learnings-for-delivering-impact-in-place-based-working.pdf"
+          },
+          {
+            "title": "South Shields Cricket Club",
+            "url": "https://southshieldswestoeclub.co.uk/south-shields-cricket-club/"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Doherty, A., Misener, K., & Cuskelly, G. (2014). Toward a Multidimensional Framework of Capacity in Community Sport Clubs.",
@@ -891,12 +1106,39 @@
     "image_ideas": [
       "An image that shows a child/children and their parent being welcomed into a sports environment"
     ],
-    "case_example": {
-      "organization": "LWK association",
-      "location": "Pavillon-sous-Bois, France",
-      "context": "LWK association created a Mums football team at Pavillon-sous-Bois, France, reaching mothers of children already involved in the club and opening a route into sport for the whole family.",
-      "key_approaches": []
-    },
+    "case_examples": [
+      {
+        "organization": "LWK association",
+        "location": "Pavillon-sous-Bois, France",
+        "context": "LWK association created a Mums football team at Pavillon-sous-Bois, France, reaching mothers of children already involved in the club and opening a route into sport for the whole family.",
+        "key_approaches": []
+      },
+      {
+        "title": "Intermediaries who guide families to funding",
+        "organization": "Leergeld Venlo",
+        "location": "Venlo, Netherlands",
+        "context": "In the Netherlands, the national Jeugdfonds Sport & Cultuur fund pays the membership fees and participation costs for children from low-income households.",
+        "outcome": "To help families navigate this funding system, the Venlo branch of the Leergeld association trained over 113 intermediary volunteers, who helped 864 families access financial support. This success was built on local partnership working between sports clubs, schools, municipalities and refugee support services.",
+        "links": [
+          {
+            "title": "Jeugdfonds Sport & Cultuur",
+            "url": "https://jeugdfondssportencultuur.nl/"
+          },
+          {
+            "title": "Leergeld Venlo",
+            "url": "https://www.leergeldvenlo.nl/"
+          },
+          {
+            "title": "Leergeld",
+            "url": "https://www.leergeld.nl/"
+          },
+          {
+            "title": "Leergeld Venlo annual report 2023",
+            "url": "https://prod1-plate-attachments.s3.amazonaws.com/attachments/a2138da1e1/Jaarverslag%202023.pdf"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Watch the LWK Mums football team in action",
@@ -909,6 +1151,10 @@
       {
         "title": "van Leeuwen, L., Ruiter, A., Visser, K., Lesscher, H. M. B., & Jonker, M. (2023). Acquiring Financial Support for Children’s Sports Participation: Co-Creating a Socially Safe Environment for Parents from Low-Income Families.",
         "url": "https://www.mdpi.com/2227-9067/10/5/872"
+      },
+      {
+        "title": "Family Engagement Project: StreetGames involves parents in sports club life from the start (Wales, UK)",
+        "url": "https://www.streetgames.org/wp-content/uploads/2026/08/Family-Engagement-Project-Learning-Report-2023.pdf"
       }
     ]
   },
@@ -960,7 +1206,39 @@
       "Consider partnering with other non-profit or humanitarian organisations for joint programming that balances physical activity with broader support needs."
     ],
     "image_ideas": [],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Build connections with local people and places",
+        "organization": "Sportunity",
+        "location": "Luxembourg",
+        "context": "Sportunity uses free community sport to support the inclusion of refugees and displaced people.",
+        "key_approaches": [
+          "The organisation delivers regular sport sessions in refugee accommodation centres and accessible community venues.",
+          "It connects participants with local volunteers as ‘buddies’ based on common interests, as well as with mentors and community events.",
+          "Activities are designed around participants’ needs."
+        ],
+        "outcome": "This helps newcomers build confidence, social networks and a sense of belonging in their new community.",
+        "links": [
+          {
+            "title": "Sportunity",
+            "url": "https://sportunity.org/"
+          }
+        ]
+      },
+      {
+        "title": "Proactive outreach and inclusion of young refugees",
+        "organization": "CSM Dunarea Galati",
+        "location": "Romania",
+        "context": "Following the arrival of Ukrainian refugees, the CSM Dunarea Galati ice hockey club partnered with a refugee service centre and adapted its activities to welcome refugee children directly into training sessions alongside Romanian participants.",
+        "outcome": "Coaches recognised that refugee children were facing separation and war trauma, so hockey was used intentionally as a tool for psychosocial recovery and integration.",
+        "links": [
+          {
+            "title": "Hockey helps Ukrainian refugee children in Romania (HIAS)",
+            "url": "https://hias.org/news/hockey-helps-ukrainian-refugee-children-romania/"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Free, culturally responsive and trauma-informed physical activity service for people experiencing social disadvantage in Sydney, Australia: the ‘Addi Moves’ initiative (British Journal of Sports Medicine, 2025)",
@@ -969,6 +1247,10 @@
       {
         "title": "Read about the work, methodology and resources of the Centre for Healing and Justice through Sport",
         "url": "https://chjs.org/how-we-work/"
+      },
+      {
+        "title": "WELLcome model: a toolkit for including refugees in sports club activities (Finlands Svenska Idrott)",
+        "url": "https://idrott.fi/wellcome-model/"
       }
     ]
   },
@@ -1039,7 +1321,26 @@
       "A photograph of sports club representatives and local government officials sitting together in a municipal meeting room reviewing a community development proposal.",
       "A clean stakeholder network infographic displaying how a sports club serves as a central hub connecting municipal health, education, and social welfare departments."
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Joint advocacy work",
+        "organization": "Bündnis für Sport (Alliance for Sport)",
+        "location": "Heidelberg, Germany",
+        "context": "Sports clubs in Heidelberg established a cross-party ‘Alliance for Sport’ (Bündnis für Sport) with local councillors.",
+        "key_approaches": [
+          "The alliance collects evidence and priorities from local clubs.",
+          "It maintains regular dialogue with political decision-makers.",
+          "It advocates collectively for sport-related investments."
+        ],
+        "outcome": "The alliance has strengthened local clubs’ influence on municipal policies and, among other things, successfully supported major sport infrastructure projects.",
+        "links": [
+          {
+            "title": "Sportkreis Heidelberg networks",
+            "url": "https://www.sportkreis-heidelberg.de/ueber-uns/netzwerke/"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Marques, D. L., Martineau, J. T., Ostiguy-Coupal, S., & Brunelle, E. (2025). Sport organisations under tension: dynamic capabilities and resilience building during the COVID-19 pandemic.",
@@ -1050,28 +1351,32 @@
         "url": "https://erasmus-plus.ec.europa.eu/opportunities/organisations/sport-actions"
       },
       {
+        "title": "Joint statement on sport in the next EU budget, signed by 117 national and European organisations",
+        "url": "https://fesi-sport.org/wp-content/uploads/2025/12/MFF-sport-joint-statement-December-2025.pdf"
+      },
+      {
         "title": "Mapping of context, policies and programmes in engaging newly arrived migrants into local sports clubs, with a summary of practical recommendations (INAMOS)",
-        "url": ""
+        "url": "https://inamos.org/wp-content/uploads/2022/08/INAMOS_Mapping_Context_WP2.pdf"
       },
       {
         "title": "Policy brief to empower sports coaches in promoting health, for national sports federations and universities (HPSCOACH-EDU)",
-        "url": ""
+        "url": "https://healthpromotingsportscoach.org/wp-content/uploads/2026/03/HPSCoach-Edu-Policy-Brief-2.pdf"
       },
       {
         "title": "Guidelines and recommendations for national and European sport decision and policy makers for fairer coaching (FAIRER COACHING)",
-        "url": ""
+        "url": "https://afc.assistitaly.eu/wp-content/uploads/2026/06/D7_ENGLISH_Guidelines-and-Recommendations.pdf"
       },
       {
         "title": "Mapping of youth participation in decisions (EUYOUSPORT)",
-        "url": ""
+        "url": "https://engsoyouth.eu/youth-participation/"
       },
       {
         "title": "Recommendations on inclusion of LGBTIQ+ people in sport (Sport4CERV)",
-        "url": ""
+        "url": "https://engso.eu/recommendations-on-the-inclusion-of-lgbtqi-people-in-grassroots-sport-now-available-in-10-languages/"
       },
       {
         "title": "Position paper highlighting the impact sport initiatives can have on the inclusion and lives of refugees (Human Rights Education through Sport)",
-        "url": ""
+        "url": "https://engsoyouth.eu/sport-as-a-human-right/"
       }
     ]
   },
@@ -1129,18 +1434,20 @@
     "image_ideas": [
       "Picture of athletes continuing practice in heavy rain"
     ],
-    "case_example": {
-      "organization": "World Athletics — ‘Running for Clean Air’",
-      "location": "Global",
-      "context": "World Athletics uses city marathons as a platform to measure and raise awareness of urban air pollution. With more than a million marathon participants globally each year, the project leverages existing running communities to spark positive transformations within cities and increase awareness of air quality issues. Frequent runners are disproportionately exposed to air pollution — they spend more time outdoors, breathe more air, and tend to mouth-breathe during exertion, bypassing the nose’s natural filtration, so more pollutants reach the lungs, heart, and brain.",
-      "key_approaches": [
-        "World Athletics installs air quality monitoring devices in selected cities for six months, gathering hyperlocal data specifically reflecting the air exercising individuals are exposed to — measured at around 2 metres in height, unlike most existing sensors which focus on traffic monitoring or regulatory compliance.",
-        "For six months before the marathon, a fixed device records background pollution trends at a location chosen with local stakeholders and informed by running-app data, targeting existing outdoor exercise hotspots like parks, riversides, or promenades.",
-        "During the marathon itself, a device attached to a bicycle follows the route in real time to capture fluctuations along the course and at the finish line.",
-        "Pollutant gases and particulates, alongside climate data (temperature, humidity, dew point, wind direction, wet bulb globe temperature), are translated into an Air Quality Index and Heat Stress Index that are reported live online for local stakeholders."
-      ],
-      "outcome": "Key cooperations: Clean Air Fund (funding), Kunak Technologies (air monitoring equipment) and Strava Metro (monitoring data)."
-    },
+    "case_examples": [
+      {
+        "organization": "World Athletics — ‘Running for Clean Air’",
+        "location": "Global",
+        "context": "World Athletics uses city marathons as a platform to measure and raise awareness of urban air pollution. With more than a million marathon participants globally each year, the project leverages existing running communities to spark positive transformations within cities and increase awareness of air quality issues. Frequent runners are disproportionately exposed to air pollution — they spend more time outdoors, breathe more air, and tend to mouth-breathe during exertion, bypassing the nose’s natural filtration, so more pollutants reach the lungs, heart, and brain.",
+        "key_approaches": [
+          "World Athletics installs air quality monitoring devices in selected cities for six months, gathering hyperlocal data specifically reflecting the air exercising individuals are exposed to — measured at around 2 metres in height, unlike most existing sensors which focus on traffic monitoring or regulatory compliance.",
+          "For six months before the marathon, a fixed device records background pollution trends at a location chosen with local stakeholders and informed by running-app data, targeting existing outdoor exercise hotspots like parks, riversides, or promenades.",
+          "During the marathon itself, a device attached to a bicycle follows the route in real time to capture fluctuations along the course and at the finish line.",
+          "Pollutant gases and particulates, alongside climate data (temperature, humidity, dew point, wind direction, wet bulb globe temperature), are translated into an Air Quality Index and Heat Stress Index that are reported live online for local stakeholders."
+        ],
+        "outcome": "Key cooperations: Clean Air Fund (funding), Kunak Technologies (air monitoring equipment) and Strava Metro (monitoring data)."
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Read about the Running for Clean Air project",
@@ -1155,16 +1462,20 @@
         "url": "https://www.monash.edu/news/articles/worlds-largest-study-of-global-climate-related-mortality-links-5-million-deaths-a-year-to-abnormal-temperatures"
       },
       {
+        "title": "Green Sports Hub Europe",
+        "url": "https://greensportshub.eu/"
+      },
+      {
         "title": "Sustainability cost estimation tool with its support guide (Sustainable Sport Management project)",
-        "url": ""
+        "url": "https://docs.google.com/spreadsheets/d/1Wrg6JWC2Mxg7eBaDWqzWe-CAcjrDAMAlyjx6NR7eHQ8/copy"
       },
       {
         "title": "Good practices from outdoor youth camps across Europe to respect and protect the environment while being active in nature (Dare2Move4Nature)",
-        "url": ""
+        "url": "https://engsoyouth.eu/our-work/projects/dare2move4nature/"
       },
       {
         "title": "Toolkit to support organisations in helping camp participants to connect with nature while being active (Dare2Move4Nature)",
-        "url": ""
+        "url": "https://engsoyouth.eu/our-work/projects/dare2move4nature/"
       }
     ]
   },
@@ -1212,19 +1523,22 @@
       "An inspiring photograph showing a diverse team of community sports club volunteers working together to clear debris and clean a sports hall after a localized flood event.",
       "A structured business continuity diagram mapping out backup facility partners, diversified funding pillars, and volunteer coordination streams."
     ],
-    "case_example": {
-      "organization": "Glenmore Lodge — Scotland’s National Outdoor Training Centre",
-      "location": "Cairngorms National Park, Scotland",
-      "context": "In July 2026, a major wildfire broke out in the Cairngorms National Park in Scotland, putting Glenmore Lodge — the national outdoor training centre — inside the evacuation zone for several weeks. The multi-agency response successfully protected the lodge itself, and the facility officially reopened despite the loss of ancient woodland and landscapes.",
-      "key_approaches": [
-        "The sport centre referred to emergency services rather than making independent safety calls. They told clients not to travel to the area and to follow official fire service advice.",
-        "Staff from Glenmore Lodge stayed on-site during the closure to assist emergency crews and coordinate customer communications.",
-        "They accepted an extended, open-ended closure rather than committing to a fixed reopening date, as safety conditions — not a set schedule — determined when it was safe to reopen.",
-        "They managed a high volume of cancellations and refunds transparently, keeping clients updated as the situation evolved.",
-        "They reopened only once a multi-agency safety assessment confirmed it was safe, over three weeks after the fire began.",
-        "They supported the emergency services and local community by providing shelter and meals for those fighting the fires."
-      ]
-    },
+    "case_examples": [
+      {
+        "title": "Outdoor training centre’s response to local wildfires",
+        "organization": "Glenmore Lodge — Scotland’s National Outdoor Training Centre",
+        "location": "Cairngorms National Park, Scotland",
+        "context": "In July 2026, a major wildfire broke out in the Cairngorms National Park in Scotland, putting Glenmore Lodge — the national outdoor training centre — inside the evacuation zone for several weeks. The multi-agency response successfully protected the lodge itself, and the facility officially reopened despite the loss of ancient woodland and landscapes.",
+        "key_approaches": [
+          "The sport centre referred to emergency services rather than making independent safety calls. They told clients not to travel to the area and to follow official fire service advice.",
+          "Staff from Glenmore Lodge stayed on-site during the closure to assist emergency crews and coordinate customer communications.",
+          "They accepted an extended, open-ended closure rather than committing to a fixed reopening date, as safety conditions — not a set schedule — determined when it was safe to reopen.",
+          "They managed a high volume of cancellations and refunds transparently, keeping clients updated as the situation evolved.",
+          "They reopened only once a multi-agency safety assessment confirmed it was safe, over three weeks after the fire began.",
+          "They supported the emergency services and local community by providing shelter and meals for those fighting the fires."
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Glenmore Lodge open following wildfire in the Cairngorms",
@@ -1309,7 +1623,27 @@
     "image_ideas": [
       "Mixed group and ages laughing while doing handstands or other playful activity"
     ],
-    "case_example": {},
+    "case_examples": [
+      {
+        "title": "Play and fun through circus skills",
+        "organization": "Monokyklo",
+        "location": "Thessaloniki, Greece",
+        "context": "Monokyklo is a non-profit organisation established in 2017, dedicated to fostering personal growth, community connection and creative expression through social circus and movement arts.",
+        "key_approaches": [
+          "At the core of their methodology is learning through play. They see play as a fundamental human instinct and a primary driver of culture, creativity and social bonding: when adults and children alike step into a playful mindset, barriers dissolve, stress fades and authentic learning takes root.",
+          "Every class, whatever the age group or skill level, includes social games, from lively icebreakers and energisers to short body-drumming sessions and traditional children’s games, so every training either begins with or centres around play.",
+          "To create a relaxed, non-hierarchical atmosphere, coaches go by their first names and stay in touch with their own whimsical side.",
+          "They prioritise inclusivity by always offering adaptable alternatives, so participants of varying abilities have genuine choices and never feel pressured or stressed."
+        ],
+        "outcome": "Combined with supportive peer feedback, vibrant, colourful props and music that participants genuinely love, this approach turns every workshop into a celebratory, energising experience.",
+        "links": [
+          {
+            "title": "Monokyklo on Instagram",
+            "url": "https://www.instagram.com/monokyklo/"
+          }
+        ]
+      }
+    ],
     "sources_and_resources": [
       {
         "title": "Learning through Play: Sport and Play-based Early Childhood Development",

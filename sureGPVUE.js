@@ -153,17 +153,18 @@ I18N.init("guide").then(() => createApp({
     getHeaderImage(category) {
       return this.categoryHeaderImages[category?.toUpperCase()] || null;
     },
-    // Several actions in actions.json have no case example yet - hide the whole
-    // card rather than showing an empty "Case Example" heading.
-    hasCaseExample(ce) {
-      if (!ce) return false;
-      return Boolean(
-        ce.organization ||
-          ce.context ||
-          ce.quote ||
-          ce.outcome ||
-          (ce.key_approaches && ce.key_approaches.length) ||
-          (ce.bullets && ce.bullets.length)
+    // The case examples of an action that have something to show. An action
+    // with none gets the "coming soon" card instead of an empty one.
+    caseExamples(list) {
+      if (!Array.isArray(list)) return [];
+      return list.filter(
+        (ce) =>
+          ce &&
+          (ce.organization ||
+            ce.context ||
+            ce.quote ||
+            ce.outcome ||
+            (ce.key_approaches && ce.key_approaches.length))
       );
     },
     async loadActions() {
